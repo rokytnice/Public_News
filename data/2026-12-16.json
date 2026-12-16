@@ -292,20 +292,6 @@
 "image": "img/2026-12-16-fbfd1f7507.jpg"
 },
 {
-"key": "2026-12-16-ffd5918765",
-"day": "2026-12-16",
-"kind": "news",
-"category": "KI",
-"link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-"source": "ZDNet",
-"title": "Googles kostenloser Gemini-Agent tritt gegen Meta Muse und OpenAI Dots an",
-"title_original": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-"published": "2026-12-15T21:23:38+00:00",
-"summary": "Google startet in den USA einen kostenlosen Gemini-Agenten, der E-Mails liest, Termine verwaltet, einkauft und Geschäfte anruft.",
-"text": "Google hat einen neuen, kostenlosen KI-Agenten in Gemini gestartet. Er kann E-Mails lesen, den Kalender verwalten, Einkäufe tätigen und einfache Besorgungen erledigen. Der Agent wird mit Nutzungsgrenzen für US-Nutzer auf Android, iOS, im Web, unter macOS und Windows eingeführt und lebt in einem eigenen Tab, der sich mit Docs, Sheets, Kalender und Gmail verbinden lässt.\n\nStatt vieler einzelner Chats gibt es eine fortlaufende Unterhaltung, die den Tag begleitet. Gemini soll nicht nur Wissen liefern, sondern handeln: etwa drei Klempner in der Nähe finden und deren Preise erfragen. Der Agent entwirft E-Mails, trägt Termine aus Mails ein, warnt vor Überschneidungen und kann Geschäfte anrufen, um Öffnungszeiten, Verfügbarkeit oder freie Termine zu erfragen. Aufgaben laufen weiter, auch wenn man die App wechselt oder das Telefon sperrt.\n\nGoogle betont, Gemini werde ohne Bestätigung keine Nachricht senden, keinen Termin ändern, keinen Anruf tätigen und nichts bezahlen; jeder Vorgang lässt sich übernehmen. Gemini Live bekommt ebenfalls Agentenfunktionen: Was die Kamera zeigt, kann etwa in eine Tabelle oder Wunschliste übernommen werden, Preise lassen sich vergleichen und Preisalarme setzen; bezahlt wird über Google Pay.\n\nAnders als bei Meta Muse, Anthropics Claude Duet oder OpenAI Dots ist Gemini nativ mit Gmail und Kalender verbunden statt über Plugins. Für Workspace-Konten hatte Google vergangene Woche eine ähnliche Funktion vorgestellt.",
-"image": "img/2026-12-16-ffd5918765.jpg"
-},
-{
 "key": "2026-12-16-4c8e7aa07b",
 "day": "2026-12-16",
 "kind": "news",

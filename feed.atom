@@ -4,7 +4,7 @@
 <link href="https://rokytnice.github.io/Public_News/"/>
 <link rel="self" href="https://rokytnice.github.io/Public_News/feed.atom"/>
 <id>https://rokytnice.github.io/Public_News/</id>
-<updated>2026-12-16T04:55:03+00:00</updated>
+<updated>2026-12-16T04:55:27+00:00</updated>
 <entry>
 <title>Silvester: Berliner Polizei lockt illegale Böllerhändler mit Scheinkäufen in die Falle</title>
 <link href="https://www.tagesspiegel.de/berlin/dpa-silvester-polizei-lockt-illegale-bollerhandler-in-die-falle-16413981.html"/>
@@ -172,14 +172,6 @@
 <updated>2026-12-15T21:30:00+00:00</updated>
 <category term="Aktien"/>
 <summary>Nvidia schloss am 15. Dezember bei 119,22 Dollar (-3,56 %); seit Jahresbeginn liegt die Aktie über 35 Prozent im Minus.</summary>
-</entry>
-<entry>
-<title>Googles kostenloser Gemini-Agent tritt gegen Meta Muse und OpenAI Dots an</title>
-<link href="https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"/>
-<id>https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/</id>
-<updated>2026-12-15T21:23:38+00:00</updated>
-<category term="KI"/>
-<summary>Google startet in den USA einen kostenlosen Gemini-Agenten, der E-Mails liest, Termine verwaltet, einkauft und Geschäfte anruft.</summary>
 </entry>
 <entry>
 <title>New York Times schließt KI-Lizenzdeal mit Google</title>
@@ -1204,5 +1196,13 @@
 <updated>2026-12-14T07:40:50+01:00</updated>
 <category term="Polizei &amp; Fahndung"/>
 <summary>In der Nacht zu Montag brannten nahe dem teilbesetzten Haus in Friedrichshain vier Autos. Für die Räumung am Dienstag sperrt die Polizei das Umfeld großräumig ab.</summary>
+</entry>
+<entry>
+<title>Hackerangriff: Auch Daten aus der Senatskanzlei abgeflossen</title>
+<link href="https://www.rbb24.de/politik/beitrag/2026/12/berlin-hackerangriff-senatskanzlei-daten-verwaltung-rhysida.html"/>
+<id>https://www.rbb24.de/politik/beitrag/2026/12/berlin-hackerangriff-senatskanzlei-daten-verwaltung-rhysida.html</id>
+<updated>2026-12-14T07:37:00+01:00</updated>
+<category term="Berlin-Politik"/>
+<summary>Der Angriff auf das Berliner Landesnetz im August trifft auch die Senatskanzlei: Betroffen sind Einträge aus dem digitalen Postbuch von 2018 bis August 2026.</summary>
 </entry>
 </feed>
