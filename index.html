@@ -135,8 +135,13 @@ $('q').addEventListener('input',render);
 $('pv').onclick=()=>show(cur-1);$('nx').onclick=()=>show(cur+1);$('cl').onclick=()=>$('dlg').close();
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
 $('dlg').addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
-let x0=null;$('dlg').addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
-$('dlg').addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>60)show(cur+(dx<0?1:-1));x0=null});
+// Wischen zum Blättern nur bei klar waagerechter Geste; jede senkrechte Bewegung (Scrollen) sperrt sie.
+let sw=null;
+$('dlg').addEventListener('touchstart',e=>{const t=e.touches[0];sw=e.touches.length===1?{x:t.clientX,y:t.clientY,t:Date.now(),v:false}:null},{passive:true});
+$('dlg').addEventListener('touchmove',e=>{if(!sw)return;if(e.touches.length>1){sw=null;return}if(Math.abs(e.touches[0].clientY-sw.y)>20)sw.v=true},{passive:true});
+$('dlg').addEventListener('touchcancel',()=>{sw=null});
+$('dlg').addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y,s=sw;sw=null;
+  if(!s.v&&Math.abs(dx)>=90&&Math.abs(dx)>3*Math.abs(dy)&&Date.now()-s.t<800&&!String(getSelection()))show(cur+(dx<0?1:-1))});
 addEventListener('hashchange',()=>{day=pick();cat='';render()});
 function set(ds){
   days=ds.sort((a,b)=>a.id<b.id?1:-1);day=pick();
