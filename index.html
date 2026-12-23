@@ -28,6 +28,7 @@ h1{font:700 clamp(32px,5.5vw,52px)/1.05 "Inter Tight",sans-serif;margin:4px 0 0;
 nav.cats{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule)}
 nav.cats .w{display:flex;gap:8px;overflow-x:auto;padding-block:10px}
 nav.cats .w[hidden]{display:none}
+.more{display:block;margin:32px auto 0;min-height:44px;padding:10px 22px;border-radius:8px;border:1px solid var(--rule);background:none;cursor:pointer;font-weight:600}
 nav.cats #sub{padding-top:0}
 .cats button{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--rule);background:none;cursor:pointer;font-size:14px}
 .cats button span{color:var(--mut);margin-left:4px}
@@ -72,7 +73,7 @@ footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px;padding-
 <label class="search"><input id="q" type="search" placeholder="In allen Tagen suchen" aria-label="In allen Tagen suchen"></label></div>
 <div class="days" id="days" role="group" aria-label="Ausgabe wählen"></div>
 </div></header>
-<nav class="cats" aria-label="Rubriken"><div class="w" id="cats"></div><div class="w" id="sub" role="group" aria-label="Rubriken in Lisa" hidden></div></nav>
+<nav class="cats" aria-label="Rubriken"><div class="w" id="cats"></div><div class="w" id="sub" role="group" aria-label="Unterrubriken" hidden></div></nav>
 <main class="w"><p class="note" id="note" hidden></p><div id="out"><p class="empty">Ausgabe wird geladen …</p></div></main>
 <footer><div class="w">KI, Agentic Engineering, Cloud, Java, China und Experten-Radar · täglich frisch, ohne Wiederholungen vom Vortag. Jede Meldung verlinkt aufs Original.</div></footer>
 <dialog id="dlg" aria-label="Meldung"><div class="rd"><div class="rbar"><span class="pos" id="pos"></span><button id="pv" aria-label="Vorherige Meldung">‹</button><button id="nx" aria-label="Nächste Meldung">›</button><button id="cl" aria-label="Schließen">✕</button></div><div class="rbody" id="rb"></div></div></dialog>
@@ -99,6 +100,10 @@ const LISA=['Politik','Klatsch','Familiengericht','Aktien','Polizei & Fahndung']
 const catOf=it=>it.category||'Allgemein',inLisa=c=>c==='Lisa'||LISA.includes(c);
 // Frühere Namen aus der Zeit, als die Rubriken nur Berlin umfassten (Ausgaben bis 23.12.2026)
 const REN={'Berlin-Politik':'Politik','Berlin-Klatsch':'Klatsch'};
+// Tab „arXiv“: alle Papiere eines Tages, eigene Datei data/<Tag>-arxiv.json, erst beim Öffnen geladen. cat = 'arXiv' oder 'arXiv:<Fachgebiet>'
+const inAx=c=>/^arXiv(:|$)/.test(c),papers={},PAGE=60;let lim=PAGE;
+const field=s=>({'cs.AI':'KI','cs.LG':'Maschinelles Lernen','cs.RO':'Robotik','cs.SE':'Software','cs.DC':'Verteilte Systeme',math:'Mathematik',physics:'Physik'}[String(s).split(' ')[1]]||s);
+function needAx(id){if(papers[id])return;papers[id]={wait:1,list:[]};getJSON(`data/${id}-arxiv.json`).then(a=>{papers[id]={list:a.map(it=>({...it,category:field(it.source),_d:id}))};render()}).catch(()=>{papers[id]={fail:1,list:[]};render()})}
 const its=id=>byDay[id]||[];
 const byPub=(a,b)=>String(b.published||'').localeCompare(String(a.published||''));
 async function getJSON(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()}
@@ -119,17 +124,29 @@ function render(){
   $('h').textContent=q?`Suche: ${q}`:day?long(day):'Tech-News des Tages';
   const p=pool();
   const cats=[...new Set(p.map(catOf))].filter(c=>!LISA.includes(c));
-  if(cat&&!inLisa(cat)&&!cats.includes(cat))cat='';
+  const nAx=days.find(d=>d.id===day)?.arxiv||0,ax=inAx(cat)&&nAx>0;
+  if(cat&&!ax&&!inLisa(cat)&&!cats.includes(cat))cat='';
   const lisa=inLisa(cat),count=c=>p.filter(it=>!c||(c==='Lisa'?LISA.includes(catOf(it)):catOf(it)===c)).length;
   const chip=(c,on,label)=>`<button data-c="${esc(c)}" aria-pressed="${on}">${esc(label||c)}<span>${count(c)}</span></button>`;
-  $('cats').innerHTML=chip('',!cat,'Alle')+chip('Lisa',lisa)+cats.map(c=>chip(c,c===cat)).join('');
+  $('cats').innerHTML=chip('',!cat,'Alle')+chip('Lisa',lisa)+cats.map(c=>chip(c,c===cat)).join('')+(nAx?`<button data-c="arXiv" aria-pressed="${ax}">arXiv<span>${nAx}</span></button>`:'');
   $('sub').hidden=!lisa;
   $('sub').innerHTML=lisa?chip('Lisa',cat==='Lisa','Alles für Lisa')+LISA.map(c=>chip(c,c===cat)).join(''):'';
   list=cat==='Lisa'?p.filter(it=>LISA.includes(catOf(it))):cat?p.filter(it=>catOf(it)===cat):p;
+  $('note').hidden=!ax;
+  if(ax){
+    needAx(day);
+    const lq=q.toLowerCase(),all=papers[day].list.filter(it=>!lq||(it.title+' '+it.text).toLowerCase().includes(lq)),subs=[...new Set(all.map(catOf))];
+    const s=cat.slice(6),b=(c,on,label,n)=>`<button data-c="${esc(c)}" aria-pressed="${on}">${esc(label)}<span>${n}</span></button>`;
+    $('note').textContent=`Neue Forschungspapiere vom ${short(day)}, mit der Kurzfassung der Autoren im englischen Original.${q?' Gesucht wird nur in diesem Tag.':''}`;
+    $('sub').hidden=false;
+    $('sub').innerHTML=b('arXiv',!s,'Alle Papiere',all.length)+subs.map(c=>b('arXiv:'+c,c===s,c,all.filter(it=>catOf(it)===c).length)).join('');
+    list=s?all.filter(it=>catOf(it)===s):all;
+    if(!list.length){$('out').innerHTML=`<p class="empty">${papers[day].wait?'Papiere werden geladen …':papers[day].fail?'Die Papiere konnten nicht geladen werden.':'Keine Papiere gefunden.'}</p>`;return}
+  }
   if(!list.length){$('out').innerHTML=`<p class="empty">${days.length?(!q&&!byDay[day]?'Ausgabe wird geladen …':'Keine Meldungen gefunden.'):'Noch keine Ausgabe. Der tägliche Lauf legt die erste an.'}</p>`;return}
   const card=(it,i)=>{const u=img(it);return`<article data-i="${i}" tabindex="0">${u?pic(u,it,1):''}<span class="kick">${esc(it.person||it.category||'')}${q?' · '+esc(short(it._d)):''}</span><h3>${esc(it.title||it.title_original)}</h3><p>${esc(sum(it))}</p><span class="meta">${meta(it)}</span></article>`};
   const l=list[0],lu=img(l);
-  $('out').innerHTML=`<section class="lead${lu?'':' noimg'}" data-i="0" tabindex="0">${lu?pic(lu,l):''}<div><span class="kick">${esc(l.person||l.category||'')}</span><h2>${esc(l.title||l.title_original)}</h2><p>${esc(sum(l))}</p><p class="meta" style="margin-top:10px">${meta(l)}</p></div></section><div class="grid">${list.slice(1).map((it,i)=>card(it,i+1)).join('')}</div>`;
+  $('out').innerHTML=`<section class="lead${lu?'':' noimg'}" data-i="0" tabindex="0">${lu?pic(lu,l):''}<div><span class="kick">${esc(l.person||l.category||'')}</span><h2>${esc(l.title||l.title_original)}</h2><p>${esc(sum(l))}</p><p class="meta" style="margin-top:10px">${meta(l)}</p></div></section><div class="grid">${list.slice(1,ax?lim:undefined).map((it,i)=>card(it,i+1)).join('')}</div>${ax&&list.length>lim?`<button class="more" id="more">Weitere Papiere anzeigen (${(list.length-lim).toLocaleString('de-DE')})</button>`:''}`;
 }
 function show(i){
   cur=Math.max(0,Math.min(i,list.length-1));const it=list[cur],u=img(it),h=link(it);
@@ -140,10 +157,10 @@ function show(i){
   if(!$('dlg').open)$('dlg').showModal();
 }
 $('days').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('q').value='';location.hash=b.dataset.d}});
-for(const id of ['cats','sub'])$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;render()}});
-$('out').addEventListener('click',e=>{const a=e.target.closest('[data-i]');if(a)show(+a.dataset.i)});
+for(const id of ['cats','sub'])$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;lim=PAGE;render()}});
+$('out').addEventListener('click',e=>{if(e.target.id==='more'){const n=lim;lim+=PAGE;render();$('out').querySelector(`[data-i="${n}"]`)?.focus({preventScroll:true});return}const a=e.target.closest('[data-i]');if(a)show(+a.dataset.i)});
 $('out').addEventListener('keydown',e=>{const a=e.target.closest('[data-i]');if(a&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+a.dataset.i)}});
-$('q').addEventListener('input',render);
+$('q').addEventListener('input',()=>{lim=PAGE;render()});
 $('pv').onclick=()=>show(cur-1);$('nx').onclick=()=>show(cur+1);$('cl').onclick=()=>$('dlg').close();
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
 $('dlg').addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
@@ -154,7 +171,7 @@ $('dlg').addEventListener('touchmove',e=>{if(!sw)return;if(e.touches.length>1){s
 $('dlg').addEventListener('touchcancel',()=>{sw=null});
 $('dlg').addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y,s=sw;sw=null;
   if(!s.v&&Math.abs(dx)>=90&&Math.abs(dx)>3*Math.abs(dy)&&Date.now()-s.t<800&&!String(getSelection()))show(cur+(dx<0?1:-1))});
-addEventListener('hashchange',()=>{day=pick();if(!inLisa(cat))cat='';render()});
+addEventListener('hashchange',()=>{day=pick();lim=PAGE;if(!inLisa(cat)&&!inAx(cat))cat='';render()});
 function set(ds){
   days=ds.sort((a,b)=>a.id<b.id?1:-1);day=pick();
   $('stand').textContent=days.length?(days.length===1?'1 Ausgabe im Archiv':`${days.length} Ausgaben im Archiv`):'';
