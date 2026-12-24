@@ -29,7 +29,7 @@ nav.cats{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px 
 nav.cats .w{display:flex;gap:8px;overflow-x:auto;padding-block:10px}
 nav.cats .w[hidden]{display:none}
 .more{display:block;margin:32px auto 0;min-height:44px;padding:10px 22px;border-radius:8px;border:1px solid var(--rule);background:none;cursor:pointer;font-weight:600}
-nav.cats #sub{padding-top:0}
+nav.cats :is(#sub,#fields){padding-top:0}
 .cats button{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--rule);background:none;cursor:pointer;font-size:14px}
 .cats button span{color:var(--mut);margin-left:4px}
 .cats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -61,9 +61,19 @@ dialog::backdrop{background:#00110dcc}
 .rbody{overflow-y:auto;padding:22px clamp(16px,4vw,36px) 32px}
 .rbody img{width:100%;max-height:420px;object-fit:cover;border-radius:10px;display:block;margin-bottom:18px}
 .rbody h2{font:700 clamp(24px,3.4vw,34px)/1.12 "Inter Tight",sans-serif;margin:6px 0 10px}
+.refs{margin-top:22px;border-top:1px solid var(--rule);padding-top:6px;max-width:68ch}
+.refs summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
+.refs ol{margin:0;padding-left:26px}.refs li{margin:0 0 12px;overflow-wrap:anywhere}
+.refs a{color:inherit}.refs small{display:block;color:var(--mut);font-size:14px}
 .rbody .txt p{margin:0 0 14px;font-size:17px;max-width:68ch}
 .orig{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:8px;background:var(--hd);color:#fff;text-decoration:none;font-weight:600;margin-top:8px}
 .orig:hover{background:#00604f}
+.src h2{font:700 24px/1.2 "Inter Tight",sans-serif;margin:32px 0 4px;padding-top:12px;border-top:2px solid var(--ink)}
+.src h3{font-size:14px;font-weight:600;color:var(--mut);margin:14px 0 2px}
+.src ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));column-gap:24px}
+.src li{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;border-bottom:1px solid var(--rule);font-size:15px;overflow-wrap:anywhere}
+.src li a{color:inherit;text-underline-offset:3px;padding-block:8px}
+.src li span{flex:none;color:var(--mut);font-size:13px}
 footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px;padding-block:20px}
 @media(max-width:700px){.lead{grid-template-columns:minmax(0,1fr);gap:14px}.search{flex:1 1 100%}}
 @media(prefers-reduced-motion:no-preference){article img,.lead img{transition:opacity .2s}}
@@ -73,7 +83,7 @@ footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px;padding-
 <label class="search"><input id="q" type="search" placeholder="In allen Tagen suchen" aria-label="In allen Tagen suchen"></label></div>
 <div class="days" id="days" role="group" aria-label="Ausgabe wählen"></div>
 </div></header>
-<nav class="cats" aria-label="Rubriken"><div class="w" id="cats"></div><div class="w" id="sub" role="group" aria-label="Unterrubriken" hidden></div></nav>
+<nav class="cats" aria-label="Rubriken"><div class="w" id="cats"></div><div class="w" id="sub" role="group" aria-label="Unterrubriken" hidden></div><div class="w" id="fields" role="group" aria-label="Fachgebiete auf arXiv" hidden></div></nav>
 <main class="w"><p class="note" id="note" hidden></p><div id="out"><p class="empty">Ausgabe wird geladen …</p></div></main>
 <footer><div class="w">KI, Agentic Engineering, Cloud, Java, China und Experten-Radar · täglich frisch, ohne Wiederholungen vom Vortag. Jede Meldung verlinkt aufs Original.</div></footer>
 <dialog id="dlg" aria-label="Meldung"><div class="rd"><div class="rbar"><span class="pos" id="pos"></span><button id="pv" aria-label="Vorherige Meldung">‹</button><button id="nx" aria-label="Nächste Meldung">›</button><button id="cl" aria-label="Schließen">✕</button></div><div class="rbody" id="rb"></div></div></dialog>
@@ -95,9 +105,9 @@ const views=it=>+it.views?`${(+it.views).toLocaleString('de-DE')} Aufrufe`:'';
 const meta=it=>[it.source,when(it),vid(it)?dur(it):'',vid(it)?views(it):''].filter(Boolean).map(esc).join(' · ');
 const pic=(u,it,lazy)=>`<span class="pic${vid(it)?' vid':''}"><img src="${esc(u)}" alt=""${lazy?' loading="lazy"':''}></span>`;
 let days=[],day=null,cat='',list=[],cur=-1,preview=false,all=false;const byDay={},asked={};
-// Spalte „Lisa“ fasst diese Rubriken zusammen; sie stehen nur dort in der Rubrikenleiste (unter „Alle“ weiterhin dabei).
+// Spalte „Lisa“ fasst diese Rubriken zusammen, Spalte „André“ alle übrigen. In der Leiste stehen sie nur dort (unter „Alle“ weiterhin dabei).
 const LISA=['Politik','Klatsch','Familiengericht','Aktien','Polizei & Fahndung'];
-const catOf=it=>it.category||'Allgemein',inLisa=c=>c==='Lisa'||LISA.includes(c);
+const catOf=it=>it.category||'Allgemein',inLisa=c=>c==='Lisa'||LISA.includes(c),ANDRE='André';
 // Frühere Namen aus der Zeit, als die Rubriken nur Berlin umfassten (Ausgaben bis 23.12.2026)
 const REN={'Berlin-Politik':'Politik','Berlin-Klatsch':'Klatsch'};
 // Tab „arXiv“: alle Papiere eines Tages, eigene Datei data/<Tag>-arxiv.json, erst beim Öffnen geladen. cat = 'arXiv' oder 'arXiv:<Fachgebiet>'
@@ -118,6 +128,14 @@ function pool(){
   if(q)p=p.filter(it=>[it.title,it.title_original,it.source,it.category,txt(it)].join(' ').toLowerCase().includes(q));
   return p;
 }
+// Rubrik „Quellen“: alle Medien je Rubrik, vom täglichen Lauf geschrieben (scripts/web/sources.py)
+const SRC='Quellen';let sources=null;
+const srcList=(label,a)=>a?.length?`<h3>${label}</h3><ul>${a.map(s=>`<li>${link({link:s.url})?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:`<b style="font-weight:400">${esc(s.name)}</b>`}<span>${+s.n||0}</span></li>`).join('')}</ul>`:'';
+function renderSources(){
+  $('h').textContent='Quellen';list=[];
+  if(!sources?.groups){$('out').innerHTML=`<p class="empty">${sources?'Die Quellenliste ist noch nicht da. Der nächste tägliche Lauf legt sie an.':'Quellen werden geladen …'}</p>`;return}
+  $('out').innerHTML=`<div class="src"><p class="note">${+sources.media} Medien und ${+sources.videos} YouTube-Kanäle, nach Rubrik sortiert. Die Zahl zeigt, wie viele Meldungen der Quelle im Archiv stehen. Manche Medien liefern für mehrere Rubriken.</p>${sources.groups.map(g=>`<section><h2>${esc(g.category)}</h2>${srcList('Täglich abgerufen',g.feeds)}${srcList('Aus der Websuche',g.research)}${srcList('YouTube-Kanäle',g.channels)}</section>`).join('')}</div>`;
+}
 function render(){
   $('days').innerHTML=days.map(d=>`<button data-d="${esc(d.id)}" aria-pressed="${d.id===day}">${esc(short(d.id))}<small>${d.n??its(d.id).length} Meldungen</small></button>`).join('');
   const q=$('q').value.trim();
@@ -125,21 +143,21 @@ function render(){
   const p=pool();
   const cats=[...new Set(p.map(catOf))].filter(c=>!LISA.includes(c));
   const nAx=days.find(d=>d.id===day)?.arxiv||0,ax=inAx(cat)&&nAx>0;
-  if(cat&&!ax&&!inLisa(cat)&&!cats.includes(cat))cat='';
-  const lisa=inLisa(cat),count=c=>p.filter(it=>!c||(c==='Lisa'?LISA.includes(catOf(it)):catOf(it)===c)).length;
+  if(p.length&&cat&&cat!==SRC&&!ax&&!inLisa(cat)&&!cats.includes(cat))cat=ANDRE; // Rubrik fehlt an diesem Tag
+  const lisa=inLisa(cat),andre=!!cat&&!lisa&&cat!==SRC,hit=(it,c)=>!c||(c==='Lisa'?LISA.includes(catOf(it)):c===ANDRE?!LISA.includes(catOf(it)):catOf(it)===c),count=c=>p.filter(it=>hit(it,c)).length;
   const chip=(c,on,label)=>`<button data-c="${esc(c)}" aria-pressed="${on}">${esc(label||c)}<span>${count(c)}</span></button>`;
-  $('cats').innerHTML=chip('',!cat,'Alle')+chip('Lisa',lisa)+cats.map(c=>chip(c,c===cat)).join('')+(nAx?`<button data-c="arXiv" aria-pressed="${ax}">arXiv<span>${nAx}</span></button>`:'');
-  $('sub').hidden=!lisa;
-  $('sub').innerHTML=lisa?chip('Lisa',cat==='Lisa','Alles für Lisa')+LISA.map(c=>chip(c,c===cat)).join(''):'';
-  list=cat==='Lisa'?p.filter(it=>LISA.includes(catOf(it))):cat?p.filter(it=>catOf(it)===cat):p;
-  $('note').hidden=!ax;
+  $('cats').innerHTML=chip('',!cat,'Alle')+chip('Lisa',lisa)+chip(ANDRE,andre)+`<button data-c="${SRC}" aria-pressed="${cat===SRC}">${SRC}${sources?.media?`<span>${+sources.media}</span>`:''}</button>`;
+  $('note').hidden=$('fields').hidden=!ax;
+  $('sub').hidden=!lisa&&!andre;
+  $('sub').innerHTML=lisa?chip('Lisa',cat==='Lisa','Alles für Lisa')+LISA.map(c=>chip(c,c===cat)).join(''):andre?chip(ANDRE,cat===ANDRE,'Alles für André')+cats.map(c=>chip(c,c===cat)).join('')+(nAx?`<button data-c="arXiv" aria-pressed="${ax}">arXiv<span>${nAx}</span></button>`:''):'';
+  if(cat===SRC)return renderSources();
+  list=p.filter(it=>hit(it,cat));
   if(ax){
     needAx(day);
     const lq=q.toLowerCase(),all=papers[day].list.filter(it=>!lq||(it.title+' '+it.text).toLowerCase().includes(lq)),subs=[...new Set(all.map(catOf))];
     const s=cat.slice(6),b=(c,on,label,n)=>`<button data-c="${esc(c)}" aria-pressed="${on}">${esc(label)}<span>${n}</span></button>`;
     $('note').textContent=`Neue Forschungspapiere vom ${short(day)}, mit der Kurzfassung der Autoren im englischen Original.${q?' Gesucht wird nur in diesem Tag.':''}`;
-    $('sub').hidden=false;
-    $('sub').innerHTML=b('arXiv',!s,'Alle Papiere',all.length)+subs.map(c=>b('arXiv:'+c,c===s,c,all.filter(it=>catOf(it)===c).length)).join('');
+    $('fields').innerHTML=b('arXiv',!s,'Alle Papiere',all.length)+subs.map(c=>b('arXiv:'+c,c===s,c,all.filter(it=>catOf(it)===c).length)).join('');
     list=s?all.filter(it=>catOf(it)===s):all;
     if(!list.length){$('out').innerHTML=`<p class="empty">${papers[day].wait?'Papiere werden geladen …':papers[day].fail?'Die Papiere konnten nicht geladen werden.':'Keine Papiere gefunden.'}</p>`;return}
   }
@@ -148,19 +166,21 @@ function render(){
   const l=list[0],lu=img(l);
   $('out').innerHTML=`<section class="lead${lu?'':' noimg'}" data-i="0" tabindex="0">${lu?pic(lu,l):''}<div><span class="kick">${esc(l.person||l.category||'')}</span><h2>${esc(l.title||l.title_original)}</h2><p>${esc(sum(l))}</p><p class="meta" style="margin-top:10px">${meta(l)}</p></div></section><div class="grid">${list.slice(1,ax?lim:undefined).map((it,i)=>card(it,i+1)).join('')}</div>${ax&&list.length>lim?`<button class="more" id="more">Weitere Papiere anzeigen (${(list.length-lim).toLocaleString('de-DE')})</button>`:''}`;
 }
+// Arbeiten, auf die sich ein Papier oder Forschungsbeitrag stützt: [{title, link?, by?, inst?}]
+const refs=it=>{const r=Array.isArray(it.refs)?it.refs:[];return r.length?`<details class="refs"><summary>Zitierte und zugehörige Arbeiten (${r.length})</summary><ol>${r.map(x=>{const h=link(x),s=[x.by,x.inst].filter(Boolean).join(' · ');return`<li>${h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}${s?`<small>${esc(s)}</small>`:''}</li>`}).join('')}</ol></details>`:''};
 function show(i){
   cur=Math.max(0,Math.min(i,list.length-1));const it=list[cur],u=img(it),h=link(it);
   $('pos').textContent=`${cur+1} von ${list.length}`;
   $('pv').disabled=cur===0;$('nx').disabled=cur===list.length-1;
-  $('rb').innerHTML=`${u?pic(u,it):''}<span class="kick">${esc([it.person,it.category].filter(Boolean).join(' · '))}</span><h2>${esc(it.title||it.title_original)}</h2><p class="meta">${meta(it)}</p><div class="txt">${txt(it).split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>${h?`<a class="orig" href="${esc(h)}" target="_blank" rel="noopener">${vid(it)?'Auf YouTube ansehen':'Zum Original'} ↗</a>`:''}`;
+  $('rb').innerHTML=`${u?pic(u,it):''}<span class="kick">${esc([it.person,it.category].filter(Boolean).join(' · '))}</span><h2>${esc(it.title||it.title_original)}</h2><p class="meta">${meta(it)}</p><div class="txt">${txt(it).split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>${h?`<a class="orig" href="${esc(h)}" target="_blank" rel="noopener">${vid(it)?'Auf YouTube ansehen':'Zum Original'} ↗</a>`:''}${refs(it)}`;
   $('rb').scrollTop=0;
   if(!$('dlg').open)$('dlg').showModal();
 }
-$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('q').value='';location.hash=b.dataset.d}});
-for(const id of ['cats','sub'])$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;lim=PAGE;render()}});
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('q').value='';if(cat===SRC){cat='';render()}location.hash=b.dataset.d}});
+for(const id of ['cats','sub','fields'])$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;if(cat===SRC)$('q').value='';lim=PAGE;render()}});
 $('out').addEventListener('click',e=>{if(e.target.id==='more'){const n=lim;lim+=PAGE;render();$('out').querySelector(`[data-i="${n}"]`)?.focus({preventScroll:true});return}const a=e.target.closest('[data-i]');if(a)show(+a.dataset.i)});
 $('out').addEventListener('keydown',e=>{const a=e.target.closest('[data-i]');if(a&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+a.dataset.i)}});
-$('q').addEventListener('input',()=>{lim=PAGE;render()});
+$('q').addEventListener('input',()=>{if(cat===SRC)cat='';lim=PAGE;render()});
 $('pv').onclick=()=>show(cur-1);$('nx').onclick=()=>show(cur+1);$('cl').onclick=()=>$('dlg').close();
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
 $('dlg').addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
@@ -171,12 +191,13 @@ $('dlg').addEventListener('touchmove',e=>{if(!sw)return;if(e.touches.length>1){s
 $('dlg').addEventListener('touchcancel',()=>{sw=null});
 $('dlg').addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],dx=t.clientX-sw.x,dy=t.clientY-sw.y,s=sw;sw=null;
   if(!s.v&&Math.abs(dx)>=90&&Math.abs(dx)>3*Math.abs(dy)&&Date.now()-s.t<800&&!String(getSelection()))show(cur+(dx<0?1:-1))});
-addEventListener('hashchange',()=>{day=pick();lim=PAGE;if(!inLisa(cat)&&!inAx(cat))cat='';render()});
+addEventListener('hashchange',()=>{day=pick();lim=PAGE;render()});
 function set(ds){
   days=ds.sort((a,b)=>a.id<b.id?1:-1);day=pick();
   $('stand').textContent=days.length?(days.length===1?'1 Ausgabe im Archiv':`${days.length} Ausgaben im Archiv`):'';
   render();
 }
+getJSON('data/sources.json').catch(()=>({})).then(s=>{sources=s;if(days.length)render()});
 getJSON('data/days.json').then(set).catch(()=>{$('stand').textContent='';$('out').innerHTML='<p class="empty">Noch keine Ausgabe.</p>'});
 }</script>
 </body></html>
