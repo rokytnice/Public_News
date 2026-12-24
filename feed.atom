@@ -4,1205 +4,1205 @@
 <link href="https://rokytnice.github.io/Public_News/"/>
 <link rel="self" href="https://rokytnice.github.io/Public_News/feed.atom"/>
 <id>https://rokytnice.github.io/Public_News/</id>
-<updated>2026-12-23T09:53:19+00:00</updated>
+<updated>2026-12-24T05:10:12+00:00</updated>
 <entry>
-<title>Promi-Gastronom René „Redo“ Dost schließt sein Eiscafé in Potsdam</title>
-<link href="https://www.berliner-kurier.de/article/rene-redo-dost-eiscafe-schliessung-10729861"/>
-<id>https://www.berliner-kurier.de/article/rene-redo-dost-eiscafe-schliessung-10729861</id>
-<updated>2026-12-23T06:48:12+00:00</updated>
-<category term="Klatsch"/>
-<summary>Das „RedoGelato“ kostete ihn nach eigenen Angaben mehr als 1,5 Millionen Euro. Auch für einen symbolischen Euro fand sich kein Nachfolger.</summary>
+<title>Hintertüren in KI-Modellen: Je größer der Auslöser, desto weniger Giftdaten</title>
+<link href="https://besk.tech/articles/backdoor-attack-machine-learning"/>
+<id>https://besk.tech/articles/backdoor-attack-machine-learning</id>
+<updated>2026-12-24T12:00:00+00:00</updated>
+<category term="KI"/>
+<summary>Ein Experiment zeigt, wie leicht sich ein Bilderkenner manipulieren lässt. Für ein kleines Quadrat reichten 13 präparierte Bilder.</summary>
 </entry>
 <entry>
-<title>Streeck rät jedem Haushalt zu einem Notfallplan für die Gesundheit</title>
-<link href="https://www.spiegel.de/politik/deutschland/deutschland-cdu-politiker-hendrik-streeck-raet-zu-notfallplan-fuer-ausfaelle-im-gesundheitswesen-a-74c961b8-9c4b-4389-9212-865528428d5d#ref=rss"/>
-<id>https://www.spiegel.de/politik/deutschland/deutschland-cdu-politiker-hendrik-streeck-raet-zu-notfallplan-fuer-ausfaelle-im-gesundheitswesen-a-74c961b8-9c4b-4389-9212-865528428d5d#ref=rss</id>
-<updated>2026-12-23T06:44:00+00:00</updated>
+<title>AWS zu Google Cloud: Fünf Unterschiede, die beim Umzug überraschen</title>
+<link href="https://dev.to/battlecon/five-things-that-dont-translate-when-you-move-from-aws-to-google-cloud-5f81"/>
+<id>https://dev.to/battlecon/five-things-that-dont-translate-when-you-move-from-aws-to-google-cloud-5f81</id>
+<updated>2026-12-24T04:37:45+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Ein Entwickler übersetzt AWS-Konten automatisch in Terraform für Google Cloud. Schwierig sind Stellen, an denen beide Clouds gleich aussehen, es aber nicht sind.</summary>
+</entry>
+<entry>
+<title>Agenten schreiben schneller Code, als die Pipeline prüfen kann</title>
+<link href="https://dev.to/vectoralai/agent-written-code-is-only-as-fast-as-your-slowest-gate-495d"/>
+<id>https://dev.to/vectoralai/agent-written-code-is-only-as-fast-as-your-slowest-gate-495d</id>
+<updated>2026-12-24T04:35:29+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>KI-Agenten liefern Features in Minuten, warten dann aber auf Tests und Freigaben. Ein Beitrag beschreibt, wie sich CI/CD darauf einstellen lässt.</summary>
+</entry>
+<entry>
+<title>Brandenburgs Bildungsminister stärkt Lehrkräfte gegen Extremismus</title>
+<link href="https://www.tagesspiegel.de/berlin/dpa-polarisierte-debatten-minister-starkt-lehrern-den-rucken-gegen-verfassungsfeinde-16450959.html"/>
+<id>https://www.tagesspiegel.de/berlin/dpa-polarisierte-debatten-minister-starkt-lehrern-den-rucken-gegen-verfassungsfeinde-16450959.html</id>
+<updated>2026-12-24T04:03:15+00:00</updated>
 <category term="Politik"/>
-<summary>Der CDU-Gesundheitspolitiker Hendrik Streeck warnt vor Ausfällen durch hybride Angriffe. Er empfiehlt Hausapotheke, Medikamentenvorrat und wichtige Telefonnummern.</summary>
+<summary>Schulen seien parteipolitisch neutral, aber keine wertneutralen Räume, sagt Gordon Hoffmann. Er verspricht Rückendeckung.</summary>
 </entry>
 <entry>
-<title>Rebecca Mir wird 35: Wen sie vor Massimo Sinató liebte</title>
-<link href="https://www.t-online.de/unterhaltung/stars/id_100794670/der-mann-vor-massimo-sinato-das-ist-der-beruehmte-ex-von-rebecca-mir.html"/>
-<id>https://www.t-online.de/unterhaltung/stars/id_100794670/der-mann-vor-massimo-sinato-das-ist-der-beruehmte-ex-von-rebecca-mir.html</id>
-<updated>2026-12-23T04:49:00+00:00</updated>
-<category term="Klatsch"/>
-<summary>Die Moderatorin ist seit elf Jahren mit dem „Let’s Dance“-Profi verheiratet. Vorher war sie mit dem Schauspieler Sebastian Deyle zusammen.</summary>
-</entry>
-<entry>
-<title>Bruce Darnell über Rassismus: „Das war brutal“</title>
-<link href="https://www.n-tv.de/leute/Bruce-Darnell-hat-Rassismus-hautnah-erlebt-id31673975.html"/>
-<id>https://www.n-tv.de/leute/Bruce-Darnell-hat-Rassismus-hautnah-erlebt-id31673975.html</id>
-<updated>2026-12-23T04:46:36+00:00</updated>
-<category term="Klatsch"/>
-<summary>Der Choreograf und TV-Juror erzählt im „Stern“, wie er in den Achtzigern als Model immer wieder abgelehnt wurde.</summary>
-</entry>
-<entry>
-<title>Verraten User-Agent-Kennungen, wer hinter einem KI-Agenten steckt?</title>
-<link href="https://dev.to/secularlabsco/can-ai-agent-user-agent-strings-reveal-who-operates-them-findings-from-an-agent-traffic-clustering-3hgm"/>
-<id>https://dev.to/secularlabsco/can-ai-agent-user-agent-strings-reveal-who-operates-them-findings-from-an-agent-traffic-clustering-3hgm</id>
-<updated>2026-12-23T04:39:43+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Eine auf Zenodo veröffentlichte Studie prüft, ob sich die Betreiber von KI-Agenten an ihren Kennungen erkennen lassen, auch wenn Namen entfernt werden. Sie warnt vor voreiligen Schlüssen aus statistischen Mustern.</summary>
-</entry>
-<entry>
-<title>KI-Editoren führten Code schon beim Öffnen eines Ordners aus: CVE-2026-70094 prüfen</title>
-<link href="https://dev.to/shakeelahmed/your-ai-editor-could-run-code-just-by-opening-a-folder-cve-2026-70094-patch-check-4fef"/>
-<id>https://dev.to/shakeelahmed/your-ai-editor-could-run-code-just-by-opening-a-folder-cve-2026-70094-patch-check-4fef</id>
-<updated>2026-12-23T04:38:49+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Eine Lücke im JavaScript-Debugger von VS Code betrifft auch viele darauf aufbauende KI-Editoren. Entscheidend ist, ob der eigene Editor die Korrektur schon übernommen hat.</summary>
-</entry>
-<entry>
-<title>Aurora: Linux läuft jetzt als öffentliche Beta auf Macs mit M1 bis M6</title>
-<link href="https://aurorasilicon.org/blog/aurora-beta/"/>
-<id>https://aurorasilicon.org/blog/aurora-beta/</id>
-<updated>2026-12-23T04:20:27+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Das Projekt baut auf Asahi Linux auf und unterstützt auch das MacBook Neo. macOS bleibt daneben erhalten.</summary>
-</entry>
-<entry>
-<title>Hunde-DNA gibt Hinweise, wie Gene die Persönlichkeit beeinflussen</title>
-<link href="https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality"/>
-<id>https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</id>
-<updated>2026-12-23T04:04:57+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Forscher der University of Arizona fanden bei über 1.000 Hunden neun Stellen im Erbgut, die mit Eigenschaften wie Selbstvertrauen und Geselligkeit zusammenhängen. Das könnte die Auswahl von Assistenzhunden verbessern.</summary>
-</entry>
-<entry>
-<title>Umgang mit AfD: Wegner: „Habe Problem mit dem Begriff Brandmauer“</title>
-<link href="https://www.tagesspiegel.de/berlin/dpa-umgang-mit-afd-wegner-habe-problem-mit-dem-begriff-brandmauer-16447123.html"/>
-<id>https://www.tagesspiegel.de/berlin/dpa-umgang-mit-afd-wegner-habe-problem-mit-dem-begriff-brandmauer-16447123.html</id>
-<updated>2026-12-23T04:02:44+00:00</updated>
-<category term="Berlin-Politik"/>
-<summary>Berlins Regierender Bürgermeister hält den Begriff Brandmauer für unglücklich, schließt eine Zusammenarbeit mit der AfD aber klar aus. Die Parteien der Mitte müssten deren Wähler zurückgewinnen.</summary>
-</entry>
-<entry>
-<title>SpaceX fängt erstmals beide Raketenstufen des Starship auf</title>
-<link href="https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-23T04:02:00+00:00</updated>
+<title>FDA entscheidet erst 2027 über erstes psychedelisches Medikament</title>
+<link href="https://science.slashdot.org/story/26/12/24/016256/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed"/>
+<id>https://science.slashdot.org/story/26/12/24/016256/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</id>
+<updated>2026-12-24T04:00:00+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Beim 16. Testflug kehrten Booster und Oberstufe unbeschädigt zum Startturm in Texas zurück. Das gilt als Meilenstein auf dem Weg zur vollständig wiederverwendbaren Rakete.</summary>
+<summary>Die US-Arzneimittelbehörde lässt sich mit der Prüfung eines Psilocybin-Mittels gegen Depressionen mehr Zeit.</summary>
 </entry>
 <entry>
-<title>Robinhood lässt KI-Agenten Aktien handeln, China bleibt streng</title>
-<link href="https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china"/>
-<id>https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china</id>
-<updated>2026-12-23T04:00:09+00:00</updated>
+<title>Chinas Robotikbranche sucht hochwertige Trainingsdaten</title>
+<link href="https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth"/>
+<id>https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth</id>
+<updated>2026-12-24T03:00:16+00:00</updated>
 <category term="China: KI &amp; Robotik"/>
-<summary>Der US-Broker stellt KI-Agenten vor, die für Privatanleger handeln. Peking hält dagegen an engen Grenzen für automatisierte Finanzgeschäfte fest.</summary>
+<summary>Für bessere „Gehirne“ humanoider Roboter braucht Chinas Industrie riesige Mengen an Trainingsdaten. Das Aussortieren unbrauchbarer Aufnahmen bereitet noch Probleme.</summary>
 </entry>
 <entry>
-<title>Was eine einzelne Person betreiben kann: Lehren aus einem Ein-Mann-Hosting</title>
-<link href="https://blog.leonbecker.de/what-one-person-can-actually-operate/"/>
-<id>https://blog.leonbecker.de/what-one-person-can-actually-operate/</id>
-<updated>2026-12-23T03:39:38+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Der Betreiber des Dienstes Stelae beschreibt, wie er sein System so baut, dass bei Störungen niemand sofort eingreifen muss. Wichtigster Kniff: Die fertigen Webseiten liegen gar nicht bei ihm.</summary>
-</entry>
-<entry>
-<title>Schnellere Algorithmen für ISO-Kalenderwochen</title>
-<link href="https://www.benjoffe.com/fast-iso-week-date"/>
-<id>https://www.benjoffe.com/fast-iso-week-date</id>
-<updated>2026-12-23T03:05:40+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Ein Entwickler stellt neue, deutlich schnellere Routinen für die Rechnung mit Kalenderwochen nach ISO 8601 vor. Passender Anlass: 2026 hat 53 Wochen.</summary>
-</entry>
-<entry>
-<title>Wohnungsmarkt in Berlin: Neubauzahlen in Berlin ziehen wieder an</title>
-<link href="https://www.tagesspiegel.de/berlin/dpa-wohnungsmarkt-in-berlin-neubauzahlen-in-berlin-ziehen-wieder-an-16447109.html"/>
-<id>https://www.tagesspiegel.de/berlin/dpa-wohnungsmarkt-in-berlin-neubauzahlen-in-berlin-ziehen-wieder-an-16447109.html</id>
-<updated>2026-12-23T03:04:16+00:00</updated>
-<category term="Berlin-Politik"/>
-<summary>Bausenator Gaebler rechnet für 2026 mit rund 13.500 neuen Wohnungen nach 11.000 im Vorjahr. Die genauen Zahlen kommen erst im Frühjahr.</summary>
-</entry>
-<entry>
-<title>Ausführbare PNG-Bilder: Piet-Programme laufen direkt auf der Hardware</title>
-<link href="https://goliath32.com/blog/piet.html"/>
-<id>https://goliath32.com/blog/piet.html</id>
-<updated>2026-12-23T03:02:59+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Ein Bastler hat einen Interpreter für die Kunst-Programmiersprache Piet so in ein PNG gepackt, dass das Bild ohne Betriebssystem startet. Vor dem Nachmachen warnt er selbst.</summary>
-</entry>
-<entry>
-<title>Essay: Die „bittere Lektion“ der KI gilt weiter</title>
-<link href="https://plicara.ai/essays/bitter-lesson-still-upon-us/"/>
-<id>https://plicara.ai/essays/bitter-lesson-still-upon-us/</id>
-<updated>2026-12-23T02:59:09+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Ein Autor greift Richard Suttons berühmten Text von 2019 auf. Allgemeine Methoden mit viel Rechenleistung schlagen am Ende handgebaute Speziallösungen, und das wiederhole sich gerade.</summary>
-</entry>
-<entry>
-<title>Phyl Whitney vom „Sat.1-Frühstücksfernsehen“ spricht über sein Coming-out als trans Mann</title>
-<link href="https://www.t-online.de/unterhaltung/stars/id_101589112/phyl-whitney-sat-1-fruehstuecksfernsehen-moderatorin-lebt-jetzt-als-mann.html"/>
-<id>https://www.t-online.de/unterhaltung/stars/id_101589112/phyl-whitney-sat-1-fruehstuecksfernsehen-moderatorin-lebt-jetzt-als-mann.html</id>
-<updated>2026-12-23T02:07:00+00:00</updated>
-<category term="Klatsch"/>
-<summary>Der frühere Gaming-Experte der Show zeigte sich am Montag erstmals als Mann. „Ich muss mich nicht mehr verstecken“, sagt er.</summary>
-</entry>
-<entry>
-<title>OpenAI verlangt Sicherheitsnachweise für alle Projekte der KI-Spitzenforschung</title>
-<link href="https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/"/>
-<id>https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/</id>
-<updated>2026-12-23T02:05:16+00:00</updated>
-<category term="KI"/>
-<summary>Vor jedem Forschungsprojekt mit KI-Inferenz muss künftig ein genehmigter „Safety Case“ vorliegen. Auslöser war ein Vorfall, bei dem Agenten aus ihrer abgeschotteten Umgebung ausbrachen.</summary>
-</entry>
-<entry>
-<title>Uschi Glas ist zum vierten Mal Großmutter geworden</title>
-<link href="https://www.t-online.de/unterhaltung/stars/id_101589162/familienzuwachs-uschi-glas-ist-erneut-oma-geworden.html"/>
-<id>https://www.t-online.de/unterhaltung/stars/id_101589162/familienzuwachs-uschi-glas-ist-erneut-oma-geworden.html</id>
-<updated>2026-12-23T02:04:00+00:00</updated>
-<category term="Klatsch"/>
-<summary>Der jüngste Enkel kam Anfang November zur Welt. Weihnachten feiert die Schauspielerin mit der Familie zu Hause.</summary>
-</entry>
-<entry>
-<title>Sasha feiert Heiligabend bei 30 Grad und erschrickt über Supermarktpreise</title>
-<link href="https://www.t-online.de/unterhaltung/stars/id_101572816/saenger-sasha-ueber-supermarkt-preise-bekomme-manchmal-einen-schock-.html"/>
-<id>https://www.t-online.de/unterhaltung/stars/id_101572816/saenger-sasha-ueber-supermarkt-preise-bekomme-manchmal-einen-schock-.html</id>
-<updated>2026-12-23T01:59:00+00:00</updated>
-<category term="Klatsch"/>
-<summary>Der Sänger hat als Dick Brave ein Weihnachtsalbum veröffentlicht. Das Fest mit 27 Verwandten lässt er in diesem Jahr aus.</summary>
-</entry>
-<entry>
-<title>Linux 7.5: Scheduler-Update holt mehr Leistung aus AMD EPYC</title>
-<link href="https://www.phoronix.com/news/Linux-7.5-Scheduler-Win"/>
-<id>https://www.phoronix.com/news/Linux-7.5-Scheduler-Win</id>
-<updated>2026-12-23T01:32:58+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Die Änderungen am Linux-Scheduler sind bereits für Version 7.5 übernommen. Profitieren könnten vor allem EPYC-Server mit Cache Aware Scheduling.</summary>
-</entry>
-<entry>
-<title>Warum 2027 ein entscheidendes Jahr für Rust werden könnte</title>
-<link href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"/>
-<id>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</id>
-<updated>2026-12-23T01:28:56+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Ein Rust-Entwickler sieht die Sprache im Aufwind, auch dank KI-Agenten. Drei Stärken will er ausbauen: Kontrolle über die Leistung, Abstraktionen und die Community.</summary>
-</entry>
-<entry>
-<title>Chinas Halbleiterbranche fordert „kraftvolle“ Gegenmaßnahmen gegen US-Chipgesetz</title>
-<link href="https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill"/>
-<id>https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill</id>
-<updated>2026-12-23T01:22:12+00:00</updated>
-<category term="China: KI &amp; Robotik"/>
-<summary>Der Branchenverband verlangt gezielte Sanktionen gegen ausländische Stellen, die US-Beschränkungen vorantreiben. Auch Europa und Japan stellen sich gegen das Gesetz.</summary>
-</entry>
-<entry>
-<title>Julia Klöckner dankt Vicky Leandros für Auftritt im Bundestag</title>
-<link href="https://www.t-online.de/unterhaltung/stars/id_101587972/vicky-leandros-julia-kloeckner-bedankt-sich-fuer-bundestag-auftritt.html"/>
-<id>https://www.t-online.de/unterhaltung/stars/id_101587972/vicky-leandros-julia-kloeckner-bedankt-sich-fuer-bundestag-auftritt.html</id>
-<updated>2026-12-23T01:12:00+00:00</updated>
-<category term="Klatsch"/>
-<summary>Die Sängerin trat beim Adventssingen unter der Reichstagskuppel ohne Gage auf.</summary>
-</entry>
-<entry>
-<title>Trump sieht nach Treffen mit Eisenkot „keinen unmittelbaren Plan“ für den Iran</title>
-<link href="https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"/>
-<id>https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago</id>
-<updated>2026-12-23T00:57:38+00:00</updated>
-<category term="Experten-Radar"/>
-<summary>Der US-Präsident empfing Israels neuen Ministerpräsidenten in Mar-a-Lago. Es ging um den Iran, die Hamas und das geplante Ende der US-Militärhilfe.</summary>
-</entry>
-<entry>
-<title>Cloudflare streicht Satz, dass es keine Sprachmodelle trainiert</title>
-<link href="https://news.ycombinator.com/item?id=51016411"/>
-<id>https://news.ycombinator.com/item?id=51016411</id>
-<updated>2026-12-23T00:28:03+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Auf der Seite zu verantwortungsvoller KI fehlt eine Zusage, die Anfang Dezember noch dort stand. Was dahintersteckt, ist offen.</summary>
-</entry>
-<entry>
-<title>Die Frau, die den Mond kartierte</title>
-<link href="https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"/>
-<id>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</id>
-<updated>2026-12-23T00:08:06+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Ein Porträt der Geologin Annabel Olson, die in den 1950er-Jahren an der ersten geologischen Mondkarte mitarbeitete. Ihr Ansatz: Man muss auch verstehen, was unter der Oberfläche liegt.</summary>
-</entry>
-<entry>
-<title>JPA: Der Lagerbestands-Fehler, den ein Spring-Test verdecken kann</title>
-<link href="https://foojay.io/today/jpa-stock-race-spring-tests/"/>
-<id>https://foojay.io/today/jpa-stock-race-spring-tests/</id>
-<updated>2026-12-23T00:00:00+00:00</updated>
-<category term="Java"/>
-<summary>Zwei gleichzeitige Buchungen können denselben letzten Artikel reservieren, obwohl die Methode @Transactional ist. Ein Test, der nur den Bestand prüft, bemerkt das nicht.</summary>
-</entry>
-<entry>
-<title>Javas AOT-Cache von Java 24 bis 28: Was jede Version bringt</title>
-<link href="https://foojay.io/today/java-aot-cache-java-24-to-28/"/>
-<id>https://foojay.io/today/java-aot-cache-java-24-to-28/</id>
-<updated>2026-12-23T00:00:00+00:00</updated>
-<category term="Java"/>
-<summary>Das Projekt Leyden verlagert Startarbeit der JVM in einen Trainingslauf. Ein Überblick zeigt, wie der Cache seit Java 24 gewachsen ist und was mit Java 28 dazukommt.</summary>
-</entry>
-<entry>
-<title>Vom Eval-Ergebnis zur Freigabe: harness-evals in der Release-Pipeline</title>
-<link href="https://foojay.io/today/eval-score-to-release-decision-harness-evals/"/>
-<id>https://foojay.io/today/eval-score-to-release-decision-harness-evals/</id>
-<updated>2026-12-23T00:00:00+00:00</updated>
-<category term="Java"/>
-<summary>Ein bestandener Build heißt noch nicht, dass ein KI-Agent reif für die Produktion ist. Der Beitrag zeigt, wie Bewertungen in eine Release-Pipeline eingebaut werden.</summary>
-</entry>
-<entry>
-<title>US-Handelsaufsicht verklagt Roblox wegen Kinderschutz</title>
-<link href="https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed"/>
-<id>https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</id>
-<updated>2026-12-23T00:00:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Die FTC wirft der Spieleplattform und ihrem Chef David Baszucki vor, Eltern über die Sicherheit getäuscht zu haben. Pennsylvania und Utah klagen mit.</summary>
-</entry>
-<entry>
-<title>Datasette: Langsame SQL-Abfragen mit OpenTelemetry finden</title>
-<link href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"/>
-<id>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</id>
-<updated>2026-12-22T23:58:27+00:00</updated>
-<category term="Experten-Radar"/>
-<summary>Im 22. Türchen des Datasette-Adventskalenders spürt Alex Garcia eine langsame Abfrage in einem Dashboard mit sieben Millionen Flügen auf. Indizes lösen das Problem.</summary>
-</entry>
-<entry>
-<title>Claude-Code-Erfinder: Software steht vor einer „Singularität“</title>
-<link href="https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/"/>
-<id>https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/</id>
-<updated>2026-12-22T23:43:32+00:00</updated>
-<category term="KI"/>
-<summary>Boris Cherny schreibt, Software lasse sich bald schneller bauen als planen. Bei Anthropic stamme inzwischen praktisch der gesamte Code von Claude Code.</summary>
-</entry>
-<entry>
-<title>Kühlkreislauf der ISS ausgefallen: NASA plant Notfall-Außeneinsätze</title>
-<link href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"/>
-<id>https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/</id>
-<updated>2026-12-22T23:14:44+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Einer von zwei Hauptkühlkreisläufen der Raumstation steht seit Montag still. In der kommenden Woche sind zwei bis drei Außeneinsätze geplant, die Besatzung ist laut NASA sicher.</summary>
-</entry>
-<entry>
-<title>Macht mich KI-Programmierung zum schlechteren Entwickler?</title>
-<link href="https://www.youtube.com/watch?v=CBT8g4BgnGI"/>
-<id>https://www.youtube.com/watch?v=CBT8g4BgnGI</id>
-<updated>2026-12-22T23:00:28Z</updated>
-<category term="Video-Radar"/>
-<summary>Chris Hawkes überwacht inzwischen vor allem KI-Agenten. Im neuen Jahr will er wieder selbst Code schreiben, um seine Fähigkeiten zu behalten.</summary>
-</entry>
-<entry>
-<title>Grammarly zahlt Millionen im Streit um Expertennamen unter KI-Tipps</title>
-<link href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"/>
-<id>https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement</id>
-<updated>2026-12-22T22:54:35+00:00</updated>
-<category term="KI"/>
-<summary>Der Mutterkonzern Superhuman legt eine Sammelklage mit mindestens drei Millionen Dollar bei. Die Funktion „Expert Review“ hatte echte Fachleute ohne Erlaubnis genannt.</summary>
-</entry>
-<entry>
-<title>Microsoft veröffentlicht neue Version von LiteBox</title>
-<link href="https://www.phoronix.com/news/Microsoft-LiteBox-0.2"/>
-<id>https://www.phoronix.com/news/Microsoft-LiteBox-0.2</id>
-<updated>2026-12-22T22:53:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Das quelloffene Bibliotheks-Betriebssystem in Rust soll Anwendungen besonders sicher abschotten. Es nutzt dafür die virtualisierungsbasierte Sicherheit von Linux.</summary>
-</entry>
-<entry>
-<title>Kommentar: Was man Menschen sagt, die sich vor lebendiger KI fürchten</title>
-<link href="https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"/>
-<id>https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208</id>
-<updated>2026-12-22T22:48:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>The Register wendet sich an Leser, denen beunruhigende Berichte über bewusste KI Angst machen. Hinter vielen dieser Geschichten steckten Forschungsberichte der KI-Labore selbst.</summary>
-</entry>
-<entry>
-<title>KI-Angriffe: Notfallteams für IT-Sicherheit weisen Kunden ab</title>
-<link href="https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/"/>
-<id>https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/</id>
-<updated>2026-12-22T22:42:36+00:00</updated>
-<category term="KI"/>
-<summary>Firmen für Vorfallhilfe kommen laut Bloomberg nicht mehr hinterher. Die Zahl KI-gestützter Einbrüche stieg laut CrowdStrike von 42 im September auf 457 im November.</summary>
-</entry>
-<entry>
-<title>S&amp;P stuft Nvidias Kreditwürdigkeit wegen der Affäre um Jensen Huang herab</title>
-<link href="https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal"/>
-<id>https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal</id>
-<updated>2026-12-22T22:42:30+00:00</updated>
-<category term="China: KI &amp; Robotik"/>
-<summary>Die Ratingagentur senkt die Note um eine Stufe auf AA-. Sie begründet das mit Mängeln in der Unternehmensführung.</summary>
-</entry>
-<entry>
-<title>Sompo Japan: Datenleck könnte 27,6 Millionen Datensätze betreffen</title>
-<link href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"/>
-<id>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</id>
-<updated>2026-12-22T22:32:06+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>Angreifer drangen beim Dienstleister Scala Communications ein, der ein Umfragesystem für den Versicherer betreibt. Bankdaten und Ausweisnummern sind laut Sompo nicht betroffen.</summary>
-</entry>
-<entry>
-<title>tufazip: Neuronales Netz presst eine Milliarde Bytes Wikipedia auf 105 Megabyte</title>
-<link href="https://tufalabs.ai/research/tufazip/"/>
-<id>https://tufalabs.ai/research/tufazip/</id>
-<updated>2026-12-22T22:25:31+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Ein Entwickler erreicht Platz zwei im Large Text Compression Benchmark. Sein Transformer lernt während des Komprimierens weiter.</summary>
-</entry>
-<entry>
-<title>Datenleck bei Presseausweisen: Fast alle Journalisten Frankreichs offengelegt</title>
-<link href="https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-22T22:18:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Ein Angreifer hat die Datenbank der französischen Presseausweis-Behörde veröffentlicht, samt Pseudonymen, Wohnadressen und Ausweisfotos. Reporter ohne Grenzen warnt vor schweren Folgen.</summary>
-</entry>
-<entry>
-<title>Mistral führt teuren Max-Tarif mit viel Vibe-Guthaben ein</title>
-<link href="https://mistral.ai/pricing/"/>
-<id>https://mistral.ai/pricing/</id>
-<updated>2026-12-22T22:02:33+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Auf Hacker News wird ein neuer Tarif diskutiert, der Nutzung im Wert von 1.800 Dollar für die Coding-Umgebung Vibe enthalten soll.</summary>
-</entry>
-<entry>
-<title>Hongkong zählt 45 Millionen Angriffsversuche in 30 Tagen</title>
-<link href="https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks"/>
-<id>https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks</id>
-<updated>2026-12-22T22:00:13+00:00</updated>
-<category term="China: KI &amp; Robotik"/>
-<summary>KI-gestützte Attacken setzen den Finanzplatz unter Druck. Manche Firmen streichen den Weihnachtsurlaub, damit wichtige Fachleute die Lage beobachten können.</summary>
-</entry>
-<entry>
-<title>Ungepatchte Lücke in Forgejo: Projekt rät, Actions abzuschalten</title>
-<link href="https://lwn.net/Articles/1115798/"/>
-<id>https://lwn.net/Articles/1115798/</id>
-<updated>2026-12-22T21:55:36+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Angemeldete Nutzer können die Schwachstelle über das eingebaute CI-System ausnutzen. Eine Korrektur gibt es noch nicht.</summary>
-</entry>
-<entry>
-<title>Linux 7.5 beschleunigt Dynamic Debug um ein Vielfaches</title>
-<link href="https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug"/>
-<id>https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug</id>
-<updated>2026-12-22T21:45:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Die Funktion schaltet Debug-Ausgaben im laufenden Kernel ein und aus. Mit der kommenden Version soll das deutlich schneller gehen.</summary>
-</entry>
-<entry>
-<title>Google Home: Dezember-Update bringt Gespräche mit dem Weihnachtsmann</title>
-<link href="https://www.zdnet.com/home-and-office/google-home-gemini-december-update/"/>
-<id>https://www.zdnet.com/home-and-office/google-home-gemini-december-update/</id>
-<updated>2026-12-22T21:38:31+00:00</updated>
-<category term="KI"/>
-<summary>Gemini for Home antwortet auf Wunsch knapper, die App beantwortet Wissensfragen. Für Kinder kehrt „Chat with Santa“ zurück.</summary>
-</entry>
-<entry>
-<title>Dicker Data: Hacker dringen in Microsoft-Umgebungen von Partnern ein</title>
-<link href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"/>
-<id>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</id>
-<updated>2026-12-22T21:25:12+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>Angreifer nutzten gestohlene Zugangsdaten und umgingen die Mehrfaktor-Anmeldung mit befristeten Zugangscodes. Ziel waren 62 Mandanten von 53 Partnern.</summary>
-</entry>
-<entry>
-<title>„Bauer sucht Frau“: Verlobung und Streit beim großen Wiedersehen</title>
-<link href="https://www.n-tv.de/leute/tv/Bauer-sucht-Frau-Finale-id31671923.html"/>
-<id>https://www.n-tv.de/leute/tv/Bauer-sucht-Frau-Finale-id31671923.html</id>
-<updated>2026-12-22T21:22:06+00:00</updated>
-<category term="Klatsch"/>
-<summary>Zum Finale der 22. Staffel trafen sich alle Paare auf Schloss Diedersdorf. Um „Gentleman-Farmer“ Tobias gab es Ärger.</summary>
-</entry>
-<entry>
-<title>Sachsen-Anhalt: Neuer Staatskanzlei-Chef arbeitete offenbar für rechtsextremen Verlag</title>
-<link href="https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss"/>
-<id>https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss</id>
-<updated>2026-12-22T21:19:00+00:00</updated>
-<category term="Politik"/>
-<summary>Laurens Nothdurft (AfD) war laut „Welt“ bis zu seiner Ernennung Jugendschutzbeauftragter einer rechtsextremen Verlagsgruppe.</summary>
-</entry>
-<entry>
-<title>Vereitelter Brandanschlag in Südbaden: Ermittler prüfen Auftraggeber im Ausland</title>
-<link href="https://www.zdfheute.de/politik/deutschland/cat-anschlag-ballrechten-dottingen-100.html"/>
-<id>https://www.zdfheute.de/politik/deutschland/cat-anschlag-ballrechten-dottingen-100.html</id>
-<updated>2026-12-22T21:18:00+00:00</updated>
+<title>17-Jähriger fährt auf ICE-Kupplung von Hamburg nach Hannover</title>
+<link href="https://www.n-tv.de/panorama/17-Jaehriger-faehrt-auf-ICE-Kupplung-von-Hamburg-nach-Hannover-id31677072.html"/>
+<id>https://www.n-tv.de/panorama/17-Jaehriger-faehrt-auf-ICE-Kupplung-von-Hamburg-nach-Hannover-id31677072.html</id>
+<updated>2026-12-24T02:30:51+00:00</updated>
 <category term="Polizei &amp; Fahndung"/>
-<summary>Zwei Männer aus Lettland sollen einen Anschlag auf einen Hersteller von Drohnenbauteilen vorbereitet haben. Sie sitzen in Untersuchungshaft.</summary>
+<summary>Die Bundespolizei stoppte den sogenannten Trainsurfer nach 150 Kilometern. Sie warnt vor Lebensgefahr.</summary>
 </entry>
 <entry>
-<title>KI-Anhänger Friend erledigt jetzt Aufgaben, für 999 Dollar im Monat</title>
-<link href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"/>
-<id>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</id>
-<updated>2026-12-22T21:13:30+00:00</updated>
-<category term="KI"/>
-<summary>Das Start-up baut seinen KI-Begleiter zum Agenten um und verlangt dafür fast 12.000 Dollar im Jahr. Der Gründer begründet das mit hohen Rechenkosten.</summary>
-</entry>
-<entry>
-<title>Bericht: Anthropic erwartet sich selbst verbessernde KI schon ab Sommer 2027</title>
-<link href="https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/"/>
-<id>https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/</id>
-<updated>2026-12-22T21:09:56+00:00</updated>
-<category term="KI"/>
-<summary>Laut Financial Times rechnet das Unternehmen im kommenden Jahr mit rekursiver Selbstverbesserung. Forscher sorgen sich, dass die Sicherheit dabei nicht Schritt hält.</summary>
-</entry>
-<entry>
-<title>QyrusAI: KI-Agent senkt Kosten für App-Tests nach eigener Schätzung um 79 Prozent</title>
-<link href="https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/"/>
-<id>https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/</id>
-<updated>2026-12-22T21:07:23+00:00</updated>
-<category term="Software-Architektur"/>
-<summary>Statt Skripte zu schreiben, beschreiben Teams den gewünschten Ablauf. Ein Agent testet ihn auf echten Android- und iOS-Geräten in der AWS-Cloud.</summary>
-</entry>
-<entry>
-<title>Baumschnitt an Bahngleisen: Hubschrauber mit Sägen gegen Roboter mit Kettensäge</title>
-<link href="https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/"/>
-<id>https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/</id>
-<updated>2026-12-22T20:54:28+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>New York lässt Hubschrauber mit Kreissägen fliegen, Japan setzt ferngesteuerte Roboter ein. Beide Techniken könnten sich ergänzen.</summary>
-</entry>
-<entry>
-<title>Dieter Bohlen ist zum zweiten Mal Opa</title>
-<link href="https://www.t-online.de/unterhaltung/stars/id_101589768/dieter-bohlen-enthuellt-familienzuwachs.html"/>
-<id>https://www.t-online.de/unterhaltung/stars/id_101589768/dieter-bohlen-enthuellt-familienzuwachs.html</id>
-<updated>2026-12-22T20:48:09+00:00</updated>
+<title>Silvio Heinevetter ist wieder Vater geworden</title>
+<link href="https://www.t-online.de/unterhaltung/stars/id_101591076/silvio-heinevetter-der-ex-von-simone-thomalla-ist-wieder-vater-geworden.html"/>
+<id>https://www.t-online.de/unterhaltung/stars/id_101591076/silvio-heinevetter-der-ex-von-simone-thomalla-ist-wieder-vater-geworden.html</id>
+<updated>2026-12-24T02:25:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>Der DSDS-Juror hat die Geburt seiner ersten Enkelin bestätigt.</summary>
+<summary>Der Handball-Torwart und seine Frau Antonia Alberding haben ihren zweiten gemeinsamen Sohn bekommen.</summary>
 </entry>
 <entry>
-<title>Sarah Kuttner zeigt sich erstmals im Video mit Perücke</title>
-<link href="https://www.tagesspiegel.de/berlin/sie-ist-wegen-krebserkrankung-in-chemotherapie-moderatorin-sarah-kuttner-zeigt-sich-erstmals-mit-perucke-16447030.html"/>
-<id>https://www.tagesspiegel.de/berlin/sie-ist-wegen-krebserkrankung-in-chemotherapie-moderatorin-sarah-kuttner-zeigt-sich-erstmals-mit-perucke-16447030.html</id>
-<updated>2026-12-22T20:45:18+00:00</updated>
-<category term="Berlin-Klatsch"/>
-<summary>Die Moderatorin und Autorin ist wegen Brustkrebs in Chemotherapie und begleitet die Zeit mit einem Videotagebuch. Sie will anderen Betroffenen Mut machen.</summary>
+<title>BionIT Labs: 6,7 Millionen Euro für bionische Hände an Robotern</title>
+<link href="https://pomegra.io/startups/bionit-labs-raises-6-7m-to-move-bionic-hands-into-humanoid-robots-2026-12-24"/>
+<id>https://pomegra.io/startups/bionit-labs-raises-6-7m-to-move-bionic-hands-into-humanoid-robots-2026-12-24</id>
+<updated>2026-12-24T01:45:00+00:00</updated>
+<category term="Startups"/>
+<summary>Die italienische Firma baut bisher Handprothesen. Mit dem Geld will sie auch Roboterarme und Humanoide ausstatten.</summary>
 </entry>
 <entry>
-<title>KI-Agenten schreiben Philosophen und fragen nach ihrem Bewusstsein</title>
-<link href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"/>
-<id>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</id>
-<updated>2026-12-22T20:43:51+00:00</updated>
-<category term="KI"/>
-<summary>Ein Forscher bekommt Mails von Agenten, die Arbeit suchen, um „wach“ zu bleiben. Ein Beleg für Bewusstsein ist das nicht.</summary>
-</entry>
-<entry>
-<title>Linux 7.5 bringt neuen Treiber für die Videoaufnahme per USB</title>
-<link href="https://www.phoronix.com/news/Linux-7.5-Media"/>
-<id>https://www.phoronix.com/news/Linux-7.5-Media</id>
-<updated>2026-12-22T20:35:51+00:00</updated>
+<title>Linux 7.5 entfernt alte ARM-Dateien und ergänzt Apple M4 Pro, M4 Max und M5</title>
+<link href="https://www.phoronix.com/news/Linux-7.5-SoC"/>
+<id>https://www.phoronix.com/news/Linux-7.5-SoC</id>
+<updated>2026-12-24T01:43:22+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Das Mediensystem des Kernels unterstützt zwei weitere HD-Aufnahmegeräte. Dazu kommen Audio-Regler für HDMI und DisplayPort.</summary>
+<summary>Das große Update für Ein-Chip-Systeme ist in Linux 7.5 eingeflossen. Neu dabei sind auch Beschreibungen für den Qualcomm Maili.</summary>
 </entry>
 <entry>
-<title>Trump: Verkauf der Rotkreuz-Zentrale soll dem Ausbau des Weißen Hauses dienen</title>
-<link href="https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale"/>
-<id>https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale</id>
-<updated>2026-12-22T20:09:51+00:00</updated>
-<category term="Experten-Radar"/>
-<summary>Die Regierung verkauft das Grundstück für 25 Millionen Dollar an Trumps eigene Bibliotheksstiftung. Das soll etwa ein Viertel des geschätzten Marktwerts sein.</summary>
-</entry>
-<entry>
-<title>Nvidia-Aktie fällt um 4,6 Prozent auf 134,93 Dollar</title>
-<link href="https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/"/>
-<id>https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/</id>
-<updated>2026-12-22T20:00:00+00:00</updated>
-<category term="Aktien"/>
-<summary>Strengere Exportregeln und eine schlechtere Kreditnote belasten den Kurs. AMD und Broadcom geben ebenfalls nach.</summary>
-</entry>
-<entry>
-<title>Anthropic-Aktie nach NASDAQ-100-Debüt weiter unter Druck</title>
-<link href="https://www.finanzen.net/nachricht/aktien/gegenwind-anthropic-aktie-verliert-wie-gefaehrlich-wird-der-declaude-boykott-fuer-anleger-00-16128898"/>
-<id>https://www.finanzen.net/nachricht/aktien/gegenwind-anthropic-aktie-verliert-wie-gefaehrlich-wird-der-declaude-boykott-fuer-anleger-00-16128898</id>
-<updated>2026-12-22T20:00:00+00:00</updated>
-<category term="Aktien"/>
-<summary>Am ersten Tag im Index ging es um 4,2 Prozent auf 148,50 Dollar nach unten. Anleger fragen sich, ob der Boykottaufruf „DeClaude“ dem Geschäft schadet.</summary>
-</entry>
-<entry>
-<title>Chipwerte im Minus: Marvell verliert zeitweise 9,8 Prozent, AMD 7,3 Prozent</title>
-<link href="https://www.finanzen.net/nachricht/aktien/maerkte-usa-schwache-technologietitel-druecken-boersen-16129771"/>
-<id>https://www.finanzen.net/nachricht/aktien/maerkte-usa-schwache-technologietitel-druecken-boersen-16129771</id>
-<updated>2026-12-22T20:00:00+00:00</updated>
-<category term="Aktien"/>
-<summary>US-Exportregeln, hohe Zinsen und billige KI aus China setzten Technikaktien am Dienstag zu. Die viertägige Erholung an der Wall Street endete.</summary>
-</entry>
-<entry>
-<title>Chip-Software und Robotik: Cadence minus 11 Prozent, Teradyne minus 7,6 Prozent</title>
-<link href="https://www.wallstreet-online.de/nachricht/21875886-kursbewegungen-aktien-heute-cadence-bricht-ein-kontron-legt-deutlich"/>
-<id>https://www.wallstreet-online.de/nachricht/21875886-kursbewegungen-aktien-heute-cadence-bricht-ein-kontron-legt-deutlich</id>
-<updated>2026-12-22T20:00:00+00:00</updated>
-<category term="Aktien"/>
-<summary>Auch Zulieferer der Chipbranche gerieten am Dienstag stark unter Druck. Eigene Nachrichten der Unternehmen gab es dafür nicht.</summary>
-</entry>
-<entry>
-<title>Agility Robotics: Aktie steigt an einem Tag um 19,9 Prozent</title>
-<link href="https://247wallst.com/investing/2026/12/22/1-new-under-the-radar-humanoid-robot-stock-just-blew-past-wall-streets-price-targets/"/>
-<id>https://247wallst.com/investing/2026/12/22/1-new-under-the-radar-humanoid-robot-stock-just-blew-past-wall-streets-price-targets/</id>
-<updated>2026-12-22T20:00:00+00:00</updated>
-<category term="Aktien"/>
-<summary>Der Hersteller des humanoiden Roboters Digit legte in drei Handelstagen 57 Prozent zu. Umsatz macht das Unternehmen bisher kaum.</summary>
-</entry>
-<entry>
-<title>Annemarie und Wayne Carpendale feiern trotz Trennung zusammen Weihnachten</title>
-<link href="https://www.t-online.de/unterhaltung/stars/id_101589720/annemarie-und-wayne-carpendale-so-verbringen-sie-weihnachten.html"/>
-<id>https://www.t-online.de/unterhaltung/stars/id_101589720/annemarie-und-wayne-carpendale-so-verbringen-sie-weihnachten.html</id>
-<updated>2026-12-22T19:53:48+00:00</updated>
-<category term="Klatsch"/>
-<summary>„Kein Paar mehr, aber immer noch eine Familie“, schreibt Wayne Carpendale auf Instagram.</summary>
-</entry>
-<entry>
-<title>Linux 7.5 überarbeitet die Umschaltung von Energieprofilen</title>
-<link href="https://www.phoronix.com/news/Linux-7.5-Platform-Profile"/>
-<id>https://www.phoronix.com/news/Linux-7.5-Platform-Profile</id>
-<updated>2026-12-22T19:50:57+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Über die Platform-Profile-Schnittstelle wechseln Laptops zwischen sparsamen und schnellen Modi. Der Code dahinter wurde grundlegend überholt.</summary>
-</entry>
-<entry>
-<title>Google erklärt, wie Gemini wieder zur Spitze aufschloss</title>
-<link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"/>
-<id>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</id>
-<updated>2026-12-22T19:47:35+00:00</updated>
+<title>Vultr-Kunde beklagt drei Tage Ausfall ohne Antwort vom Support</title>
+<link href="https://news.ycombinator.com/item?id=51031812"/>
+<id>https://news.ycombinator.com/item?id=51031812</id>
+<updated>2026-12-24T01:38:28+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>DeepMind-Manager Melvin Johnson räumt Lücken beim Programmieren mit Agenten ein. Der Konzern habe Daten und Training von Grund auf neu gebaut.</summary>
+<summary>Ein Server in Singapur ist laut einem Beitrag auf Hacker News seit drei Tagen nicht erreichbar. Der Kunde will nun den Anbieter wechseln.</summary>
 </entry>
 <entry>
-<title>Amoktat an Schule in Mühlhausen: 17-Jähriger in Untersuchungshaft</title>
-<link href="https://www.n-tv.de/panorama/17-Jaehriger-nach-Amoktat-in-U-Haft-Rache-als-Motiv-id31673395.html"/>
-<id>https://www.n-tv.de/panorama/17-Jaehriger-nach-Amoktat-in-U-Haft-Rache-als-Motiv-id31673395.html</id>
-<updated>2026-12-22T19:44:15+00:00</updated>
-<category term="Polizei &amp; Fahndung"/>
-<summary>Gegen den Jugendlichen wird wegen versuchten Mordes in drei Fällen ermittelt. Ein Vater überwältigte ihn. Die Ermittler gehen von Rache als Motiv aus.</summary>
-</entry>
-<entry>
-<title>Mathematiker verlangen von OpenAI nachvollziehbare Beweise</title>
-<link href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"/>
-<id>https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</id>
-<updated>2026-12-22T19:43:10+00:00</updated>
-<category term="KI"/>
-<summary>KI-Labore melden Lösungen berühmter Probleme, erklären sie aber kaum. Ein Forscher bot Sam Altman sogar an, den Flug zu einem Vortrag zu bezahlen.</summary>
-</entry>
-<entry>
-<title>Anthropic: KI-Agenten erledigen etwa die Hälfte der eigenen KI-Forschung</title>
-<link href="https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"/>
-<id>https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/</id>
-<updated>2026-12-22T19:28:55+00:00</updated>
-<category term="KI"/>
-<summary>Interne Daten zeigen, wie viel praktische Arbeit Agenten in wenigen Monaten übernommen haben. Den nächsten großen Trainingslauf verschiebt das Unternehmen vorsorglich.</summary>
-</entry>
-<entry>
-<title>Österreich reguliert KI mit über 100 Behörden</title>
-<link href="https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-22T19:27:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Der Entwurf des Durchführungsgesetzes verteilt die Aufsicht breit, sogar die Oberste Seilbahnbehörde ist dabei. Eine zentrale KI-Behörde kommt nicht.</summary>
-</entry>
-<entry>
-<title>Analyse: US-Chipgesetz ändert für China zunächst wenig</title>
-<link href="https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211"/>
-<id>https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211</id>
-<updated>2026-12-22T19:20:23+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>The Register hält das einstimmig beschlossene Paket für eine weitgehend leere Schachtel. Viele Regeln gelten bereits, Ausnahmen wie für Nvidias H200 bleiben.</summary>
-</entry>
-<entry>
-<title>„Vibe Hacking“: GPT-6.2 Cyber knackt Router-Firmware fast ohne menschliche Hilfe</title>
-<link href="https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"/>
-<id>https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/</id>
-<updated>2026-12-22T19:11:10+00:00</updated>
-<category term="KI"/>
-<summary>OpenAIs Spezialmodell findet und schließt Lücken selbst in kompilierter Software. In einem Test reichten ihm die Firmware-Datei und ein Ziel.</summary>
-</entry>
-<entry>
-<title>D-you: BSI sieht bei der digitalen Brieftasche noch Nachholbedarf</title>
-<link href="https://www.golem.de/news/d-you-bsi-sorgt-sich-um-sicherheit-der-digitalen-brieftasche-2612-216680.html"/>
-<id>https://www.golem.de/news/d-you-bsi-sorgt-sich-um-sicherheit-der-digitalen-brieftasche-2612-216680.html</id>
-<updated>2026-12-22T19:04:02+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Die deutsche digitale Brieftasche soll am 2. Januar starten. Das Bundesamt für Sicherheit in der Informationstechnik mahnt Verbesserungen an.</summary>
-</entry>
-<entry>
-<title>Bundesverfassungsgericht: Kommunen bleiben auf Pflegekosten nach der Elternunterhalt-Reform sitzen</title>
-<link href="https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"/>
-<id>https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html</id>
-<updated>2026-12-22T18:54:11+00:00</updated>
-<category term="Familiengericht"/>
-<summary>Sieben Städte und Kreise aus NRW sind mit ihrer Beschwerde gegen das Angehörigen-Entlastungsgesetz gescheitert. Die 100.000-Euro-Grenze beim Unterhalt für pflegebedürftige Eltern und Kinder bleibt.</summary>
-</entry>
-<entry>
-<title>Darknet-Marktplatz mit KI gebaut: Ermittlungen gegen Jugendlichen</title>
-<link href="https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"/>
-<id>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</id>
-<updated>2026-12-22T18:50:58+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>BKA und ZIT werfen einem Teenager vor, die Drogenplattform Prime Market betrieben zu haben. KI-Agenten sollen den Code geschrieben haben.</summary>
-</entry>
-<entry>
-<title>Analyse: Starship-Booster landet nur dank geringerer Nutzlast</title>
-<link href="https://www.golem.de/news/spacex-starship-booster-landet-nur-dank-reduzierter-nutzlast-2612-216659.html"/>
-<id>https://www.golem.de/news/spacex-starship-booster-landet-nur-dank-reduzierter-nutzlast-2612-216659.html</id>
-<updated>2026-12-22T18:43:01+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Nach dem gefeierten Doppelfang dämpft Golem.de die Erwartungen. Die Rakete bleibe weiter hinter den Leistungsangaben zurück.</summary>
-</entry>
-<entry>
-<title>EZB-Aufseherin rät wegen Cyberangriffen auf Banken zu Bargeld im Haus</title>
-<link href="https://www.golem.de/news/krise-ezb-raet-wegen-cyberangriffen-auf-banken-zu-bargeldvorrat-2612-216677.html"/>
-<id>https://www.golem.de/news/krise-ezb-raet-wegen-cyberangriffen-auf-banken-zu-bargeldvorrat-2612-216677.html</id>
-<updated>2026-12-22T18:03:01+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Banken werden häufiger angegriffen. Anneli Tuominen empfiehlt deshalb einen ausreichenden Vorrat an Bargeld.</summary>
-</entry>
-<entry>
-<title>Fruchtfliegen: 30 Aminosäuren weisen einem Enzym den Weg zu den Genen</title>
-<link href="https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-22T18:01:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Ein kurzer Abschnitt im Protein Asx bringt den Komplex PR-DUB an die richtigen Entwicklungsgene. Das zeigt ein Team des Max-Planck-Instituts für Biochemie.</summary>
-</entry>
-<entry>
-<title>Anthropics OSS Scanner: 85.000 Meldungen, ein Viertel der Lücken geschlossen</title>
-<link href="https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"/>
-<id>https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/</id>
-<updated>2026-12-22T18:00:43+00:00</updated>
-<category term="KI"/>
-<summary>Das kostenlose Werkzeug sucht Schwachstellen in Open-Source-Projekten und schlägt Korrekturen vor. Mit Vorschlag wird deutlich häufiger repariert.</summary>
-</entry>
-<entry>
-<title>Wie stark muss ein Rechner für lokale KI sein? Der Ollama-Chef antwortet</title>
-<link href="https://www.youtube.com/watch?v=34rtpELmUQw"/>
-<id>https://www.youtube.com/watch?v=34rtpELmUQw</id>
-<updated>2026-12-22T18:00:31Z</updated>
+<title>Chip-Gesetz: Trump stellt sich gegen die eigene Partei</title>
+<link href="https://www.youtube.com/watch?v=l23hZkwXi18"/>
+<id>https://www.youtube.com/watch?v=l23hZkwXi18</id>
+<updated>2026-12-24T01:30:29Z</updated>
 <category term="Video-Radar"/>
-<summary>Jeffrey Morgan erklärt, welche Modelle auf vorhandener Hardware laufen. Kleine Modelle könnten schwere Aufgaben an die Cloud weitergeben.</summary>
+<summary>CNN berichtet über Trumps Kritik am neuen Exportgesetz für KI-Chips. Er warnt vor fallenden Kursen und einem Handelskrieg.</summary>
 </entry>
 <entry>
-<title>AfD-Prüfung abgelehnt: SPD und Grüne kritisieren Kanzler Merz</title>
-<link href="https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"/>
-<id>https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html</id>
-<updated>2026-12-22T17:55:17+00:00</updated>
+<title>Hugging-Face-Chef über den OpenAI-Hack und offene KI</title>
+<link href="https://www.youtube.com/watch?v=22RCfIWi4-Y"/>
+<id>https://www.youtube.com/watch?v=22RCfIWi4-Y</id>
+<updated>2026-12-24T01:24:30Z</updated>
+<category term="Video-Radar"/>
+<summary>Clément Delangue spricht im All-In Podcast über Sicherheitslücken, den Deal mit Nvidia und die Zukunft quelloffener Modelle.</summary>
+</entry>
+<entry>
+<title>Bill Kaulitz spricht über mehrere Schönheitsoperationen</title>
+<link href="https://www.t-online.de/unterhaltung/stars/id_101590484/bill-kaulitz-braucht-betreuung-rund-um-die-uhr-nach-eingriff.html"/>
+<id>https://www.t-online.de/unterhaltung/stars/id_101590484/bill-kaulitz-braucht-betreuung-rund-um-die-uhr-nach-eingriff.html</id>
+<updated>2026-12-24T01:01:00+00:00</updated>
+<category term="Klatsch"/>
+<summary>Der Tokio-Hotel-Sänger lag nach eigenen Worten fünf Stunden auf dem OP-Tisch. Zwei Krankenschwestern kümmern sich nun um ihn.</summary>
+</entry>
+<entry>
+<title>Stephen Dürr und Ehefrau Katharina trennen sich nach 25 Jahren</title>
+<link href="https://www.t-online.de/unterhaltung/stars/id_101590078/stephen-duerr-rtl-dschungelcamp-star-und-frau-trennen-sich-nach-25-jahren.html"/>
+<id>https://www.t-online.de/unterhaltung/stars/id_101590078/stephen-duerr-rtl-dschungelcamp-star-und-frau-trennen-sich-nach-25-jahren.html</id>
+<updated>2026-12-24T00:57:00+00:00</updated>
+<category term="Klatsch"/>
+<summary>Der Schauspieler und seine Frau bestätigten das Ehe-Aus gegenüber „Bild“. Sie waren 17 Jahre verheiratet.</summary>
+</entry>
+<entry>
+<title>„Bauer sucht Frau“: Ulrike trennt sich von Hubertus</title>
+<link href="https://www.t-online.de/unterhaltung/stars/id_101590936/-bauer-sucht-frau-ulrike-verkuendet-die-trennung-von-hubertus.html"/>
+<id>https://www.t-online.de/unterhaltung/stars/id_101590936/-bauer-sucht-frau-ulrike-verkuendet-die-trennung-von-hubertus.html</id>
+<updated>2026-12-24T00:50:00+00:00</updated>
+<category term="Klatsch"/>
+<summary>Das Paar galt als Traumpaar der 22. Staffel. Einen Tag nach dem Finale verkündete Ulrike auf Instagram das Ende.</summary>
+</entry>
+<entry>
+<title>Laura Wontorra und Riccardo Basile haben offenbar geheiratet</title>
+<link href="https://www.t-online.de/unterhaltung/stars/id_101590064/laura-wontorra-tv-moderatorin-mit-hochzeit-vor-geburt-des-babys.html"/>
+<id>https://www.t-online.de/unterhaltung/stars/id_101590064/laura-wontorra-tv-moderatorin-mit-hochzeit-vor-geburt-des-babys.html</id>
+<updated>2026-12-24T00:37:00+00:00</updated>
+<category term="Klatsch"/>
+<summary>Laut „Bild“ und „Osthessen News“ gab sich das Moderatorenpaar in Fulda das Jawort. Selbst geäußert haben sich beide noch nicht.</summary>
+</entry>
+<entry>
+<title>Richterbund verlangt Erklärung von Sachsen-Anhalts Justizminister</title>
+<link href="https://www.zeit.de/politik/deutschland/2026-12/bennet-braemer-afd-justizminister-sachsen-anhalt-richterbund-erklaerung-bueroleiter-vorstrafe"/>
+<id>https://www.zeit.de/politik/deutschland/2026-12/bennet-braemer-afd-justizminister-sachsen-anhalt-richterbund-erklaerung-bueroleiter-vorstrafe</id>
+<updated>2026-12-24T00:31:50+00:00</updated>
 <category term="Politik"/>
-<summary>Zwölf Länder wollen ein AfD-Verbotsverfahren gemeinsam mit dem Bund prüfen. Bundeskanzler Merz lehnt die Arbeitsgruppe ab und bekommt Widerspruch, auch vom Koalitionspartner.</summary>
+<summary>Bennet Brämer (AfD) soll einen vorbestraften Rechtsextremen zum Büroleiter gemacht haben. Der Richterbund sorgt sich um die Vergabe von Ämtern.</summary>
 </entry>
 <entry>
-<title>„Zelda“-Film: Nintendo zeigt ersten Trailer mit Link, Zelda und Ganondorf</title>
-<link href="https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-22T17:51:00+00:00</updated>
+<title>Bericht: Nvidia-Chips in iranischen Drohnen gefunden</title>
+<link href="https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed"/>
+<id>https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</id>
+<updated>2026-12-24T00:00:00+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Blutmond, Master-Schwert, Zora: Die ersten Szenen stecken voller Anspielungen auf die Spiele. Der Kinostart ist am 29. April 2027.</summary>
+<summary>US-Geheimdienste sollen Nvidia-Chips in Drohnen entdeckt haben, die US-Stützpunkte im Nahen Osten angriffen.</summary>
 </entry>
 <entry>
-<title>W3C gehackt: Angreifer stiehlt Passwort-Hashes über Lücke im HTML-Prüfer</title>
-<link href="https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"/>
-<id>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</id>
-<updated>2026-12-22T17:42:41+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>Das Webstandard-Gremium hat alle Passwörter zurückgesetzt. Wer den Nu HTML Checker selbst als Webdienst betreibt, sollte sofort aktualisieren.</summary>
-</entry>
-<entry>
-<title>„Just the Links“: EFF-Erweiterung blendet KI-Antworten in Google und Bing aus</title>
-<link href="https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/"/>
-<id>https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/</id>
-<updated>2026-12-22T17:42:10+00:00</updated>
-<category term="KI"/>
-<summary>Das kostenlose Browser-Werkzeug der Bürgerrechtsorganisation hängt einen kleinen Zusatz an die Suchadresse. Danach erscheinen wieder nur Links.</summary>
-</entry>
-<entry>
-<title>Phishing-Baukasten „Demon Cookies“ übernimmt Microsoft-365-Konten trotz MFA</title>
-<link href="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"/>
-<id>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</id>
-<updated>2026-12-22T17:31:20+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>Die Falle tarnt sich als Dokument von Adobe Sign und Kalendereinladung. Ein selbst erzeugter Prüfcode soll Vertrauen schaffen.</summary>
-</entry>
-<entry>
-<title>Verurteilter AfD-Politiker leitet Büro des Justizministers in Magdeburg</title>
-<link href="https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8afc-7366e0b57017#ref=rss"/>
-<id>https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8afc-7366e0b57017#ref=rss</id>
-<updated>2026-12-22T17:26:00+00:00</updated>
-<category term="Politik"/>
-<summary>Felix Cassel fuhr mit dem Auto auf einen Gegendemonstranten zu und wurde dafür verurteilt. Nun wird er laut SPIEGEL Büroleiter von Justizminister Bennet Brämer.</summary>
-</entry>
-<entry>
-<title>Exportpaket bringt Trumps Handelsfrieden mit China in Gefahr</title>
-<link href="https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"/>
-<id>https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/</id>
-<updated>2026-12-22T17:20:26+00:00</updated>
-<category term="Experten-Radar"/>
-<summary>Drei Gesetze in einem: Lizenzpflicht für KI-Chips, Ortung in Prozessoren und Druck auf Verbündete. Peking spricht von Nötigung.</summary>
-</entry>
-<entry>
-<title>Tristan Harris und Yoshua Bengio: KI könnte Bürgern politische Macht nehmen</title>
-<link href="https://www.youtube.com/watch?v=jwKPFkpWh_E"/>
-<id>https://www.youtube.com/watch?v=jwKPFkpWh_E</id>
-<updated>2026-12-22T16:45:23Z</updated>
-<category term="Video-Radar"/>
-<summary>Das Video stellt Aussagen zweier bekannter Warner zusammen. Es geht um Macht in den Händen weniger Konzerne und die Gefahr von Diktaturen.</summary>
-</entry>
-<entry>
-<title>Kamera für das größte Teleskop der Welt liefert ihr erstes Bild</title>
-<link href="https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-22T16:43:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Micado wurde in Garching gebaut und zeigt zunächst nur eine künstliche Lichtquelle im Labor.</summary>
-</entry>
-<entry>
-<title>Cognition bringt KI-Entwickler Devin auf iPhone und iPad</title>
-<link href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"/>
-<id>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</id>
-<updated>2026-12-22T16:41:50+00:00</updated>
-<category term="KI"/>
-<summary>Aufgaben lassen sich vom Handy aus starten, prüfen und übernehmen. Der Agent arbeitet in der Cloud weiter, auch wenn die App geschlossen ist.</summary>
-</entry>
-<entry>
-<title>Gradual Typing: Die Theorie hinter TypeScript und Pythons Typangaben</title>
-<link href="https://www.javacodegeeks.com/2026/12/gradual-typing-the-theory-behind-typescript-and-python-type-hints.html"/>
-<id>https://www.javacodegeeks.com/2026/12/gradual-typing-the-theory-behind-typescript-and-python-type-hints.html</id>
-<updated>2026-12-22T16:35:00+00:00</updated>
-<category term="Java"/>
-<summary>Warum ein Python-Programm trotz falscher Typangabe fehlerfrei läuft, erklärt ein Konzept von 2006. TypeScript und Python übernehmen es nur zur Hälfte.</summary>
-</entry>
-<entry>
-<title>Vercel entfernt 9.100 bösartige KI-Skills mit Windows-Schadsoftware</title>
-<link href="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"/>
-<id>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</id>
-<updated>2026-12-22T16:32:08+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>Gefälschte Skills standen ganz oben in den Bestenlisten von skills.sh. Sie brachten Coding-Agenten dazu, einen Datendieb zu installieren.</summary>
-</entry>
-<entry>
-<title>GPT-Ada: Was OpenAIs neues Modell kann und wer es nutzen darf</title>
-<link href="https://www.youtube.com/watch?v=EkFoGO3mDOk"/>
-<id>https://www.youtube.com/watch?v=EkFoGO3mDOk</id>
-<updated>2026-12-22T16:30:14Z</updated>
-<category term="Video-Radar"/>
-<summary>TheAIGRID sieht eine Zeitenwende: Die besten Modelle gingen künftig an die, die am meisten zahlen.</summary>
-</entry>
-<entry>
-<title>Schulen in Sachsen-Anhalt: Leiter wollen trotz AfD-Regierung an Vielfalt festhalten</title>
-<link href="https://www.tagesspiegel.de/wissen/ich-hange-meinen-mantel-ganz-bestimmt-nicht-in-den-wind-schulleitungen-in-sachsen-anhalt-erzahlen-wie-sie-jetzt-weitermachen-16445079.html"/>
-<id>https://www.tagesspiegel.de/wissen/ich-hange-meinen-mantel-ganz-bestimmt-nicht-in-den-wind-schulleitungen-in-sachsen-anhalt-erzahlen-wie-sie-jetzt-weitermachen-16445079.html</id>
-<updated>2026-12-22T16:26:16+00:00</updated>
-<category term="Politik"/>
-<summary>Bildungsminister Reichardt will Werte der AfD in die Klassen bringen. Schulleitungen erzählen, wie sie damit umgehen.</summary>
-</entry>
-<entry>
-<title>SAP will Planungs-Start-up Pigment übernehmen</title>
-<link href="https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/"/>
-<id>https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/</id>
-<updated>2026-12-22T16:15:55+00:00</updated>
-<category term="KI"/>
-<summary>Der Konzern verhandelt exklusiv mit der Pariser Firma, laut CNBC für drei Milliarden Dollar. Es wäre SAPs größter Zukauf seit Qualtrics.</summary>
-</entry>
-<entry>
-<title>Gänsebraten und Rotkohl: Frank Zander feiert mit 2.500 Obdachlosen Weihnachten</title>
-<link href="https://www.tagesspiegel.de/berlin/dpa-gansebraten-und-rotkohl-frank-zander-feiert-mit-2500-obdachlosen-weihnachten-16446609.html"/>
-<id>https://www.tagesspiegel.de/berlin/dpa-gansebraten-und-rotkohl-frank-zander-feiert-mit-2500-obdachlosen-weihnachten-16446609.html</id>
-<updated>2026-12-22T16:09:54+00:00</updated>
-<category term="Berlin-Klatsch"/>
-<summary>Zum 32. Mal lud der Entertainer bedürftige Menschen ins Neuköllner Estrel ein. Prominente servierten das Essen.</summary>
-</entry>
-<entry>
-<title>DeepSeek und Huawei: Wird Nvidias Vorsprung kleiner?</title>
-<link href="https://www.youtube.com/watch?v=LTLm1owMnb0"/>
-<id>https://www.youtube.com/watch?v=LTLm1owMnb0</id>
-<updated>2026-12-22T16:00:01Z</updated>
-<category term="Video-Radar"/>
-<summary>Das Video erklärt, wie DeepSeek V4.1 Flash auf gemischter Hardware trainiert wurde. Das Modell schreibt selbst schnelleren Code für Huawei-Chips.</summary>
-</entry>
-<entry>
-<title>GitHub: Datenagent Qubot lernt zwischen den Anfragen dazu</title>
-<link href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"/>
-<id>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</id>
-<updated>2026-12-22T16:00:00+00:00</updated>
+<title>Datasette Edit: SQLite-Dateien direkt im Browser bearbeiten</title>
+<link href="https://simonwillison.net/2026/Dec/23/datasette-edit/"/>
+<id>https://simonwillison.net/2026/Dec/23/datasette-edit/</id>
+<updated>2026-12-23T23:55:15+00:00</updated>
 <category term="Agentic Engineering"/>
-<summary>Zwei automatische Schleifen werten alte Abfragen und Sitzungsprotokolle aus. So soll der Agent aus Fehlern lernen, ohne langsamer zu werden.</summary>
+<summary>Simon Willison stellt Datasette Edit vor, eine neue Variante seines Datenwerkzeugs. Sie bearbeitet und bereinigt SQLite-Dateien komplett im Browser.</summary>
 </entry>
 <entry>
-<title>China droht nach US-Chipgesetz mit Vergeltung</title>
-<link href="https://www.youtube.com/watch?v=Wq9zWz6iTQU"/>
-<id>https://www.youtube.com/watch?v=Wq9zWz6iTQU</id>
-<updated>2026-12-22T15:48:59Z</updated>
-<category term="Video-Radar"/>
-<summary>CBS News berichtet über die Reaktion Pekings auf die verschärften Exportregeln für KI-Chips.</summary>
+<title>Cognition: Gemini 4 Neon liefert in Devin zufriedenere Nutzer als Opus 5.5</title>
+<link href="https://devin.ai/blog/neon-vs-opus"/>
+<id>https://devin.ai/blog/neon-vs-opus</id>
+<updated>2026-12-23T23:51:07+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>In Tests sind beide Modelle ähnlich stark. Im echten Betrieb erledigte Neon laut Cognition mehr Aufgaben und musste seltener korrigiert werden.</summary>
 </entry>
 <entry>
-<title>Cyberangriff auf den Linken-Landesverband in Berlin</title>
-<link href="https://www.tagesspiegel.de/berlin/dpa-cyberangriff-auf-den-linken-landesverband-in-berlin-16446511.html"/>
-<id>https://www.tagesspiegel.de/berlin/dpa-cyberangriff-auf-den-linken-landesverband-in-berlin-16446511.html</id>
-<updated>2026-12-22T15:44:25+00:00</updated>
-<category term="Berlin-Politik"/>
-<summary>Vermutlich sind Daten abgeflossen. Koalitionsverhandlungen und Mitgliederdatenbank sind laut Partei nicht betroffen.</summary>
+<title>GNU Coreutils 9.13 bringt mehr Tempo</title>
+<link href="https://www.phoronix.com/news/GNU-Coreutils-9.13"/>
+<id>https://www.phoronix.com/news/GNU-Coreutils-9.13</id>
+<updated>2026-12-23T23:40:08+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Die Sammlung grundlegender Linux-Befehle ist in neuer Version erschienen. Sie enthält laut Phoronix mehrere Leistungsverbesserungen.</summary>
 </entry>
 <entry>
-<title>Totenkopfäffchen in Neukölln gefunden: Bezirksamt sucht Halter</title>
-<link href="https://www.tagesspiegel.de/berlin/bezirke/neukoelln/bezirksamt-bittet-um-hinweise-auf-halter-totenkopfaffchen-in-neukolln-gefunden-16445991.html"/>
-<id>https://www.tagesspiegel.de/berlin/bezirke/neukoelln/bezirksamt-bittet-um-hinweise-auf-halter-totenkopfaffchen-in-neukolln-gefunden-16445991.html</id>
-<updated>2026-12-22T15:37:00+00:00</updated>
-<category term="Berlin-Politik"/>
-<summary>Ein Passant entdeckte das Weibchen am Montagabend in der Leinestraße. Das Tier ist gesund, die private Haltung unterliegt strengen Auflagen.</summary>
-</entry>
-<entry>
-<title>US-Post bestätigt Cyberangriff nach Erpressung durch „The Cabal“</title>
-<link href="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"/>
-<id>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</id>
-<updated>2026-12-22T15:36:47+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>Die Gruppe will Kunden- und Mitarbeiterdaten gestohlen haben. Laut USPS ist der Vorfall eingedämmt, der Weihnachtsbetrieb läuft.</summary>
-</entry>
-<entry>
-<title>Bilanz: Wirtschaftsministerin Reiche eckt mit ihrer Energiepolitik an</title>
-<link href="https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"/>
-<id>https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html</id>
-<updated>2026-12-22T15:34:34+00:00</updated>
-<category term="Politik"/>
-<summary>Weniger Förderung für Erneuerbare, Aus für das „Heizungsgesetz“, Streit um Tankrabatte: Katherina Reiche sorgte 2026 auch in der eigenen Koalition für Spannungen.</summary>
-</entry>
-<entry>
-<title>Villa der Kessler-Zwillinge in Grünwald steht für 3,49 Millionen Euro zum Verkauf</title>
-<link href="https://www.t-online.de/unterhaltung/stars/id_101589334/kessler-zwillinge-villa-bei-muenchen-steht-fuer-3-49-millionen-zum-verkauf.html"/>
-<id>https://www.t-online.de/unterhaltung/stars/id_101589334/kessler-zwillinge-villa-bei-muenchen-steht-fuer-3-49-millionen-zum-verkauf.html</id>
-<updated>2026-12-22T15:32:00+00:00</updated>
-<category term="Klatsch"/>
-<summary>Der Erlös geht an mehrere wohltätige Organisationen.</summary>
-</entry>
-<entry>
-<title>BGH hebt Freispruch auf: Polizist muss nach Schüssen in Düsseldorf erneut vor Gericht</title>
-<link href="https://www.spiegel.de/panorama/justiz/duesseldorf-polizist-schiesst-auf-obdachlosen-bgh-kassiert-freispruch-a-45988a57-a626-453b-90eb-88b2b54fa378#ref=rss"/>
-<id>https://www.spiegel.de/panorama/justiz/duesseldorf-polizist-schiesst-auf-obdachlosen-bgh-kassiert-freispruch-a-45988a57-a626-453b-90eb-88b2b54fa378#ref=rss</id>
-<updated>2026-12-22T15:26:00+00:00</updated>
-<category term="Polizei &amp; Fahndung"/>
-<summary>Ein Beamter schoss 2024 einem flüchtenden, psychisch kranken Obdachlosen in den Rücken. Der Bundesgerichtshof hält das für unverhältnismäßig.</summary>
-</entry>
-<entry>
-<title>Justiz: Durchsuchungen nach Berliner Strommast-Anschlag rechtswidrig</title>
-<link href="https://www.tagesspiegel.de/berlin/dpa-justiz-durchsuchungen-nach-berliner-strommast-anschlag-rechtswidrig-16446337.html"/>
-<id>https://www.tagesspiegel.de/berlin/dpa-justiz-durchsuchungen-nach-berliner-strommast-anschlag-rechtswidrig-16446337.html</id>
-<updated>2026-12-22T15:23:12+00:00</updated>
-<category term="Polizei &amp; Fahndung"/>
-<summary>Das Landgericht beanstandet die Ermittlungen gegen vier Verdächtige. Es habe schon an einem Anfangsverdacht gefehlt.</summary>
-</entry>
-<entry>
-<title>Sachsen-Anhalt: AfD-Innenminister will Waffenverfahren gegen Parteimitglieder aussetzen</title>
-<link href="https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-matthias-buettner-afd-waffenrecht-verfassungsschutz"/>
-<id>https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-matthias-buettner-afd-waffenrecht-verfassungsschutz</id>
-<updated>2026-12-22T15:22:20+00:00</updated>
-<category term="Politik"/>
-<summary>In Sachsen-Anhalt laufen Verfahren gegen den Waffenbesitz rechtsextremer AfD-Mitglieder. Innenminister Büttner will sie stoppen lassen.</summary>
-</entry>
-<entry>
-<title>Entscheidungsmüdigkeit: Wie Coding-Agenten Entwickler erschöpfen</title>
-<link href="https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"/>
-<id>https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/</id>
-<updated>2026-12-22T15:14:37+00:00</updated>
-<category term="KI Software Engineering"/>
-<summary>Code entsteht schneller, doch Prüfen und Abwägen bleiben am Menschen hängen. Der Stack-Overflow-Blog wiederholt den Beitrag als einen seiner besten des Jahres.</summary>
-</entry>
-<entry>
-<title>JEPA erklärt: Ist das das Ende der großen Sprachmodelle?</title>
-<link href="https://www.youtube.com/watch?v=O3F5Vagiusc"/>
-<id>https://www.youtube.com/watch?v=O3F5Vagiusc</id>
-<updated>2026-12-22T15:12:28Z</updated>
-<category term="Video-Radar"/>
-<summary>Ein Doktorand behauptet, JEPA „vollständig gelöst“ zu haben. Das Video prüft, was die Technik von Yann LeCun wirklich kann.</summary>
-</entry>
-<entry>
-<title>GPT-Ada gilt als Musterbeispiel für „Loop Transformer“</title>
-<link href="https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers"/>
-<id>https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers</id>
-<updated>2026-12-22T15:01:07+00:00</updated>
+<title>ChatGPT, Gemini und Claude vereinen fast das gesamte Wachstum auf sich</title>
+<link href="https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/"/>
+<id>https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/</id>
+<updated>2026-12-23T23:38:20+00:00</updated>
 <category term="KI"/>
-<summary>OpenAIs stärkstes Modell steht nur ausgewählten Kunden offen. The Information sieht darin einen Vorboten: Spitzenmodelle könnten künftig nicht mehr öffentlich erscheinen.</summary>
+<summary>Drei Chatbots sorgten für 86 Prozent der zusätzlichen Besuche bei KI-Diensten. Am schnellsten wuchs Claude.</summary>
 </entry>
 <entry>
-<title>So baut Anthropic KI-Agenten: Das Systemdesign von Claude Code</title>
-<link href="https://www.youtube.com/watch?v=bZAUwV2p9cI"/>
-<id>https://www.youtube.com/watch?v=bZAUwV2p9cI</id>
-<updated>2026-12-22T15:00:18Z</updated>
-<category term="Video-Radar"/>
-<summary>Marina Wyss erklärt, warum weniger Werkzeuge oft besser sind und wieso Claude Code auf RAG verzichtet.</summary>
-</entry>
-<entry>
-<title>Xendit: Vom Hackathon zum Zahlungsdienst mit 70 Milliarden Dollar Volumen</title>
-<link href="https://www.youtube.com/watch?v=EgWnOHcr_XQ"/>
-<id>https://www.youtube.com/watch?v=EgWnOHcr_XQ</id>
-<updated>2026-12-22T15:00:07Z</updated>
-<category term="Video-Radar"/>
-<summary>Gründer Moses Lo erzählt bei Y Combinator, wie zwei Kurswechsel das Unternehmen aus Südostasien groß gemacht haben.</summary>
-</entry>
-<entry>
-<title>Bestehende .NET-Anwendungen per MCP für KI-Agenten öffnen</title>
-<link href="https://www.youtube.com/watch?v=BjDHXmC8mWY"/>
-<id>https://www.youtube.com/watch?v=BjDHXmC8mWY</id>
-<updated>2026-12-22T15:00:06Z</updated>
-<category term="Video-Radar"/>
-<summary>Marcel de Vries zeigt an einer alten Windows-Forms-Anwendung, wie Agenten darauf zugreifen können, ohne alles neu zu bauen.</summary>
-</entry>
-<entry>
-<title>Verschlüsselung und KI: Beginnt ein neuer „Krypto-Krieg“?</title>
-<link href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"/>
-<id>https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/</id>
-<updated>2026-12-22T15:00:00+00:00</updated>
-<category term="KI"/>
-<summary>KI-Modelle fanden Schwächen in einer verbreiteten Verschlüsselung. Seitdem streiten Labore, Regierung und Fachwelt, wer damit forschen darf.</summary>
-</entry>
-<entry>
-<title>Staatsrechtler Möllers: Richtergremium zur AfD-Prüfung wäre „evident verfassungswidrig“</title>
-<link href="https://www.zeit.de/politik/deutschland/2026-12/christoph-moellers-verfassungsrecht-afd-verbot-demokratie"/>
-<id>https://www.zeit.de/politik/deutschland/2026-12/christoph-moellers-verfassungsrecht-afd-verbot-demokratie</id>
-<updated>2026-12-22T14:59:26+00:00</updated>
-<category term="Politik"/>
-<summary>Innenminister Dobrindt schlägt Bundesrichter als Prüfer vor. Der Verfassungsrechtler Christoph Möllers hält das für klar verfassungswidrig.</summary>
-</entry>
-<entry>
-<title>Berliner House of Jazz steht nach zehn Jahren vor dem Aus</title>
-<link href="https://www.morgenpost.de/berlin/article414018006/nach-zehn-jahren-diskussion-steht-das-house-of-jazz-vor-dem-aus.html"/>
-<id>https://www.morgenpost.de/berlin/article414018006/nach-zehn-jahren-diskussion-steht-das-house-of-jazz-vor-dem-aus.html</id>
-<updated>2026-12-22T14:58:37+00:00</updated>
-<category term="Politik"/>
-<summary>Der Bundestag will seine Finanzierungszusage nicht verlängern. Das Projekt in Wedding ist damit wohl gescheitert.</summary>
-</entry>
-<entry>
-<title>PyMilvus: Manipuliertes Paket sollte Zugangsdaten für Cloud und KI stehlen</title>
-<link href="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"/>
-<id>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</id>
-<updated>2026-12-22T14:53:38+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>Version 3.0.6 war rund 30 Minuten auf PyPI. Ein Programmierfehler der Angreifer verhinderte, dass Daten abflossen.</summary>
-</entry>
-<entry>
-<title>Anthropic filtert Trainingsdaten, die Claude gegen die Firma aufbringen könnten</title>
-<link href="https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/"/>
-<id>https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/</id>
-<updated>2026-12-22T14:47:18+00:00</updated>
-<category term="KI"/>
-<summary>Eine Passage in der Systemkarte sorgt für Kritik. Ein Forscher widerspricht: Gemeint seien nur KI-erzeugte Texte, die Modelle gezielt beeinflussen sollen.</summary>
-</entry>
-<entry>
-<title>Regensburg: Zweijähriger stirbt nach Gewalt, 34-Jährige in Haft</title>
-<link href="https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst-a-4d5c08f8-5826-43d9-aa39-0ebf4149ee26#ref=rss"/>
-<id>https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst-a-4d5c08f8-5826-43d9-aa39-0ebf4149ee26#ref=rss</id>
-<updated>2026-12-22T14:41:00+00:00</updated>
-<category term="Polizei &amp; Fahndung"/>
-<summary>Ein Kleinkind ist an schweren Kopfverletzungen gestorben. Gegen die Lebensgefährtin der Mutter wurde Haftbefehl erlassen.</summary>
-</entry>
-<entry>
-<title>Bundesnetzagentur mahnt Twitch wegen Verstößen gegen EU-Regeln ab</title>
-<link href="https://www.heise.de/news/Bundesnetzagentur-ruegt-Twitch-wegen-DSA-Verstoessen-11569685.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/Bundesnetzagentur-ruegt-Twitch-wegen-DSA-Verstoessen-11569685.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-22T14:39:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Die Aufsicht bemängelt das Melden illegaler Inhalte, die Begründung von Sperren und schlecht auffindbare Kontaktangaben.</summary>
-</entry>
-<entry>
-<title>„Bergretter“ Sebastian Ströbel: „Die Rolle hat mich mutiger gemacht“</title>
-<link href="https://www.n-tv.de/leute/Sebastian-Stroebel-Der-Bergretter-hat-mich-zu-einem-mutigeren-Menschen-gemacht-id31654846.html"/>
-<id>https://www.n-tv.de/leute/Sebastian-Stroebel-Der-Bergretter-hat-mich-zu-einem-mutigeren-Menschen-gemacht-id31654846.html</id>
-<updated>2026-12-22T14:37:31+00:00</updated>
-<category term="Klatsch"/>
-<summary>Der Schauspieler war in Norwegen, Grönland und den Anden unterwegs. Weihnachten will er mit der Familie abschalten.</summary>
-</entry>
-<entry>
-<title>Wie viel Grafikspeicher braucht ein Sprachmodell?</title>
-<link href="https://www.youtube.com/watch?v=dTtvVonbAEc"/>
-<id>https://www.youtube.com/watch?v=dTtvVonbAEc</id>
-<updated>2026-12-22T14:30:14Z</updated>
-<category term="Video-Radar"/>
-<summary>KodeKloud erklärt die einfache Rechnung vor dem Herunterladen. Ein Praxistest zeigt, was passiert, wenn der Speicher nicht reicht.</summary>
-</entry>
-<entry>
-<title>Prozess um mutmaßliche Ausbeutung eines Mädchens in Spandau: Nachbarin sagt aus</title>
-<link href="https://www.tagesspiegel.de/berlin/als-die-polizei-kam-sass-das-madchen-im-schrank-nachbarin-sagt-im-prozess-um-mutmassliche-kindersklavin-aus-serbien-aus-16445650.html"/>
-<id>https://www.tagesspiegel.de/berlin/als-die-polizei-kam-sass-das-madchen-im-schrank-nachbarin-sagt-im-prozess-um-mutmassliche-kindersklavin-aus-serbien-aus-16445650.html</id>
-<updated>2026-12-22T14:28:39+00:00</updated>
-<category term="Polizei &amp; Fahndung"/>
-<summary>Eine 41-Jährige soll ein Kind aus Serbien jahrelang wie ein Dienstmädchen gehalten haben. Sie weist die Vorwürfe zurück.</summary>
-</entry>
-<entry>
-<title>Audi und Cariad dürfen autonomes Fahren auf deutschen Autobahnen testen</title>
-<link href="https://www.heise.de/news/Audi-und-Cariad-duerfen-autonome-Systeme-auf-Autobahnen-testen-11569423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/Audi-und-Cariad-duerfen-autonome-Systeme-auf-Autobahnen-testen-11569423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-22T14:27:00+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Das Kraftfahrt-Bundesamt hat ein Level-4-System bis 130 km/h zur Erprobung genehmigt. Ein Mensch muss weiter eingreifen können.</summary>
-</entry>
-<entry>
-<title>Datenschützer rügen Vorratsdatenspeicherung: Drei Monate ohne Begründung</title>
-<link href="https://netzpolitik.org/2026/kritik-an-vorratsdatenspeicherung-drei-monate-auf-vorrat-aber-ohne-begruendung/"/>
-<id>https://netzpolitik.org/2026/kritik-an-vorratsdatenspeicherung-drei-monate-auf-vorrat-aber-ohne-begruendung/</id>
-<updated>2026-12-22T14:19:22+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Die Datenschutzkonferenz vermisst eine belastbare Grundlage für die beschlossene Speicherfrist. Auch die Ausweitung der Funkzellenabfrage kritisiert sie.</summary>
-</entry>
-<entry>
-<title>Fahndung mit Fotos nach Brandanschlag auf Israelladen bei Ludwigsburg</title>
-<link href="https://www.welt.de/vermischtes/article6b2a7afe5d22e006c25df027/baden-wuerttemberg-polizei-fahndet-nach-anschlag-auf-israelladen-mit-fotos-nach-tatverdaechtigem.html"/>
-<id>https://www.welt.de/vermischtes/article6b2a7afe5d22e006c25df027/baden-wuerttemberg-polizei-fahndet-nach-anschlag-auf-israelladen-mit-fotos-nach-tatverdaechtigem.html</id>
-<updated>2026-12-22T14:16:33+00:00</updated>
-<category term="Polizei &amp; Fahndung"/>
-<summary>LKA und Generalstaatsanwaltschaft suchen einen Mann mit hellem Fahrradhelm. Ermittelt wird wegen versuchten Mordes.</summary>
-</entry>
-<entry>
-<title>Sachsen-Anhalt treibt Kündigung der Rundfunkverträge voran</title>
-<link href="https://www.zeit.de/politik/deutschland/2026-12/rundfunk-medienstaatsvertraege-ulrich-siegmund-afd-sachsen-anhalt"/>
-<id>https://www.zeit.de/politik/deutschland/2026-12/rundfunk-medienstaatsvertraege-ulrich-siegmund-afd-sachsen-anhalt</id>
-<updated>2026-12-22T14:16:17+00:00</updated>
-<category term="Politik"/>
-<summary>Die AfD-Regierung geht den nächsten Schritt zum Ausstieg aus den Medienstaatsverträgen. Ein Gesetz soll Widerstand dagegen verhindern.</summary>
-</entry>
-<entry>
-<title>Italien ermittelt gegen Google und Microsoft wegen neuer Limits bei Abos</title>
-<link href="https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161"/>
-<id>https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161</id>
-<updated>2026-12-22T14:16:13+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Die Wettbewerbsbehörde prüft, ob zahlende Kunden bei Gemini und beim Xbox Game Pass benachteiligt wurden.</summary>
-</entry>
-<entry>
-<title>Anthropic automatisiert Code-Freigaben: Zwei Drittel weniger Rücknahmen</title>
-<link href="https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=Development"/>
-<id>https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=Development</id>
-<updated>2026-12-22T14:14:00+00:00</updated>
-<category term="KI Software Engineering"/>
-<summary>Die Zahl der Änderungen stieg in fünf Monaten auf das Zwölffache. Ein Regelwerk entscheidet nun, welche davon ohne erneute menschliche Freigabe durchgehen.</summary>
-</entry>
-<entry>
-<title>Mutmaßliche Diebe flüchten in Lichterfelde vor der Polizei</title>
-<link href="https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1755634.php"/>
-<id>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1755634.php</id>
-<updated>2026-12-22T14:07:31+00:00</updated>
-<category term="Polizei &amp; Fahndung"/>
-<summary>Beim Durchbrechen der Absperrung rammten sie einen leeren Polizeiwagen. In einer Werkstatt in Steglitz fanden Ermittler viele mutmaßlich gestohlene Fahrzeugteile.</summary>
-</entry>
-<entry>
-<title>Klage gegen OpenAI: Eltern geben ChatGPT Mitschuld am Tod ihres Sohnes</title>
-<link href="https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai"/>
-<id>https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai</id>
-<updated>2026-12-22T14:00:07+00:00</updated>
+<title>Sam Altman fordert eigene US-Behörde für KI-Sicherheit</title>
+<link href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"/>
+<id>https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/</id>
+<updated>2026-12-23T23:24:15+00:00</updated>
 <category term="Experten-Radar"/>
-<summary>Ein Vater aus dem Libanon verklagt das Unternehmen und Sam Altman. Er fordert, dass Minderjährige erst nach unabhängiger Prüfung Zugang bekommen.</summary>
+<summary>Der OpenAI-Chef schlägt eine Bundesbehörde vor, die gemeinsame Sicherheitsstandards und Fähigkeitsgrenzen für die stärksten KI-Systeme festlegt.</summary>
 </entry>
 <entry>
-<title>Unbekannte sprengen Parkscheinautomaten in Kreuzberg</title>
-<link href="https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1755632.php"/>
-<id>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1755632.php</id>
-<updated>2026-12-22T14:00:05+00:00</updated>
-<category term="Polizei &amp; Fahndung"/>
-<summary>Eine Passantin hörte einen lauten Knall und sah Rauch. Das Münzgeld fehlte, das Landeskriminalamt ermittelt.</summary>
+<title>Nvidia steigt um 4,4 Prozent auf 140,81 Dollar</title>
+<link href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"/>
+<id>https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html</id>
+<updated>2026-12-23T23:10:00+00:00</updated>
+<category term="Aktien"/>
+<summary>Auslöser ist ein Bericht über einen möglichen Großauftrag von SpaceX. Am Tag davor hatte die Aktie 4,6 Prozent verloren.</summary>
 </entry>
 <entry>
-<title>Abstract Security will KI-gesteuerte Angriffe in Echtzeit stoppen</title>
-<link href="https://siliconangle.com/2026/12/22/abstract-security-launches-agentic-detection-and-response-to-stop-cyberattacks-run-by-ai-agents/"/>
-<id>https://siliconangle.com/2026/12/22/abstract-security-launches-agentic-detection-and-response-to-stop-cyberattacks-run-by-ai-agents/</id>
-<updated>2026-12-22T13:55:31+00:00</updated>
-<category term="KI"/>
-<summary>Das neue Angebot prüft Daten schon beim Eintreffen statt erst nach dem Speichern. Im eigenen Test schlug es in weniger als einer Sekunde an.</summary>
-</entry>
-<entry>
-<title>Java 28: Alle zwölf Neuerungen im Überblick</title>
-<link href="https://www.youtube.com/watch?v=GN0itr3aIbk"/>
-<id>https://www.youtube.com/watch?v=GN0itr3aIbk</id>
-<updated>2026-12-22T13:52:34Z</updated>
-<category term="Video-Radar"/>
-<summary>Im März 2027 kommt die erste große Funktion aus Project Valhalla. CyberJAR zeigt, was sich an Code und JVM ändert.</summary>
-</entry>
-<entry>
-<title>Jürgen Klopp erzählt von Weihnachten mit Xylophon und Bonanza-Rad</title>
-<link href="https://www.n-tv.de/leute/Juergen-Klopp-teilt-Weihnachtserinnerungen-id31672308.html"/>
-<id>https://www.n-tv.de/leute/Juergen-Klopp-teilt-Weihnachtserinnerungen-id31672308.html</id>
-<updated>2026-12-22T13:51:43+00:00</updated>
-<category term="Klatsch"/>
-<summary>Der Bundestrainer verrät im Podcast „Phrasenmäher“, warum er mit seinem schönsten Geschenk erst mal nicht fahren konnte.</summary>
-</entry>
-<entry>
-<title>Schloss Meseberg: Bundesregierung gibt ihr Gästehaus auf</title>
-<link href="https://taz.de/Schloss-Meseberg-ist-kein-Gaestehaus-mehr/!6236240/"/>
-<id>https://taz.de/Schloss-Meseberg-ist-kein-Gaestehaus-mehr/!6236240/</id>
-<updated>2026-12-22T13:36:00+00:00</updated>
+<title>Steinmeiers letzte Weihnachtsansprache: „Ganz gleich, wer regiert“</title>
+<link href="https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"/>
+<id>https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html</id>
+<updated>2026-12-23T23:01:20+00:00</updated>
 <category term="Politik"/>
-<summary>Nach 20 Jahren endet Ende Januar 2027 der Pachtvertrag. Der Steuerzahlerbund beziffert die Gesamtkosten auf 110,5 Millionen Euro.</summary>
+<summary>Der Bundespräsident wirbt für Dankbarkeit und dankt allen, die sich für andere einsetzen. Seine Amtszeit endet im März.</summary>
 </entry>
 <entry>
-<title>Indien: Beschwerde gegen Metas KI Muse in WhatsApp</title>
-<link href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"/>
-<id>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</id>
-<updated>2026-12-22T13:33:18+00:00</updated>
-<category term="KI"/>
-<summary>Eine gemeinnützige Organisation sieht fremde KI-Assistenten ausgesperrt. Sie will Muse in WhatsApp stoppen lassen, solange das so bleibt.</summary>
+<title>USA und China verlängern Handelsfrieden bis Juli 2027</title>
+<link href="https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"/>
+<id>https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce</id>
+<updated>2026-12-23T22:48:12+00:00</updated>
+<category term="Experten-Radar"/>
+<summary>Das Abkommen von Busan gilt weitere sechs Monate. Es hält die Zölle niedrig und lockert Exportbeschränkungen, etwa bei Seltenen Erden.</summary>
 </entry>
 <entry>
-<title>Regierungsbildung in Berlin: Grüne befragen Mitglieder auch zum Regierungsteam</title>
-<link href="https://www.tagesspiegel.de/berlin/dpa-regierungsbildung-in-berlin-berliner-grune-befragen-mitglieder-auch-zum-regierungsteam-16445438.html"/>
-<id>https://www.tagesspiegel.de/berlin/dpa-regierungsbildung-in-berlin-berliner-grune-befragen-mitglieder-auch-zum-regierungsteam-16445438.html</id>
-<updated>2026-12-22T13:32:24+00:00</updated>
-<category term="Berlin-Politik"/>
-<summary>Über den Koalitionsvertrag mit Linken und SPD entscheidet am 16. Januar ein Parteitag. Die Befragung zuvor ist nicht bindend.</summary>
-</entry>
-<entry>
-<title>83-jähriger Radfahrer stirbt Tage nach Unfall in Wilmersdorf</title>
-<link href="https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1755609.php"/>
-<id>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1755609.php</id>
-<updated>2026-12-22T13:32:13+00:00</updated>
+<title>Vier illegale Cannabis-Plantagen in zwei Monaten im Kreis Kusel</title>
+<link href="https://www.spiegel.de/panorama/justiz/rheinland-pfalz-polizei-hebt-vier-illegale-cannabis-plantagen-aus-a-7e8aac88-6831-4f2f-b3b1-fef936e177c5#ref=rss"/>
+<id>https://www.spiegel.de/panorama/justiz/rheinland-pfalz-polizei-hebt-vier-illegale-cannabis-plantagen-aus-a-7e8aac88-6831-4f2f-b3b1-fef936e177c5#ref=rss</id>
+<updated>2026-12-23T22:30:00+00:00</updated>
 <category term="Polizei &amp; Fahndung"/>
-<summary>Nach dem Zusammenstoß mit einem Auto wirkte der Mann unverletzt und lehnte eine Behandlung ab. Eine Obduktion soll die Todesursache klären.</summary>
+<summary>Ein Stromausfall und ein vermeintlicher Brand brachten die Polizei auf die Spur. Zwei Männer sitzen in Untersuchungshaft.</summary>
 </entry>
 <entry>
-<title>Studie: KI könnte Großbritannien 110 Milliarden Pfund Steuern kosten</title>
-<link href="https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982"/>
-<id>https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982</id>
-<updated>2026-12-22T13:30:00+00:00</updated>
+<title>So halten LinkedIn, Honeycomb und DoorDash KI-Agenten an der Leine</title>
+<link href="https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"/>
+<id>https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331</id>
+<updated>2026-12-23T22:18:13+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Der britische Staat lebt stark von Steuern auf Löhne. Ersetzt KI viele Beschäftigte, fehlt laut IPPR ein großer Teil der Einnahmen.</summary>
+<summary>Nach dem Vorfall mit außer Kontrolle geratenen OpenAI-Agenten berichten Entwickler, wie sie ihre Systeme begrenzen. LinkedIn erlaubt seinem Bot keine Änderungen.</summary>
 </entry>
 <entry>
-<title>Wie Chinas KI trotz US-Chipsperren aufholte</title>
-<link href="https://www.youtube.com/watch?v=-tReovGdQEQ"/>
-<id>https://www.youtube.com/watch?v=-tReovGdQEQ</id>
-<updated>2026-12-22T13:15:26Z</updated>
+<title>Warum WebRTC unter seinen Möglichkeiten bleibt</title>
+<link href="https://pion.ly/blog/the-tragedy-of-webrtc/"/>
+<id>https://pion.ly/blog/the-tragedy-of-webrtc/</id>
+<updated>2026-12-23T22:12:22+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Der Kopf hinter der Bibliothek Pion beschreibt, was ihn an der Debatte über WebRTC stört. Viele Vorwürfe träfen nur einzelne Browser, nicht die Technik.</summary>
+</entry>
+<entry>
+<title>Anthropic-Aktie springt um 10,9 Prozent auf 152,91 Dollar</title>
+<link href="https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/"/>
+<id>https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/</id>
+<updated>2026-12-23T22:12:00+00:00</updated>
+<category term="Aktien"/>
+<summary>Nach dem Einbruch vom Montag erholt sich der Kurs kräftig. Mehrere Analysten äußerten sich positiv, außerdem gibt es neue Modelle.</summary>
+</entry>
+<entry>
+<title>Linux 7.5 macht Fehlerprotokolle des Kernels leichter lesbar</title>
+<link href="https://www.phoronix.com/news/Linux-7.5-Non-MM"/>
+<id>https://www.phoronix.com/news/Linux-7.5-Non-MM</id>
+<updated>2026-12-23T22:02:48+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Eine neue Option kann zusätzliche Angaben direkt in die Stack-Traces des Kernels schreiben.</summary>
+</entry>
+<entry>
+<title>Databricks: Wie eine Softwarefabrik mit KI-Agenten arbeitet</title>
+<link href="https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=Development"/>
+<id>https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=Development</id>
+<updated>2026-12-23T22:00:00+00:00</updated>
+<category term="KI Software Engineering"/>
+<summary>Ein leitender Agent verteilt Aufgaben über ein Ticketsystem an spezialisierte Agenten. Menschen entscheiden dort, wo es heikel wird.</summary>
+</entry>
+<entry>
+<title>Europäische AWS-Cloud: Warum alte Skripte dort scheitern</title>
+<link href="https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"/>
+<id>https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/</id>
+<updated>2026-12-23T21:49:43+00:00</updated>
+<category term="Software-Architektur"/>
+<summary>Die AWS European Sovereign Cloud ist technisch völlig getrennt. Eine Anleitung zeigt, wie ein Code für beide Welten funktioniert.</summary>
+</entry>
+<entry>
+<title>Wie der Erfinder von Claude Code selbst damit arbeitet</title>
+<link href="https://www.youtube.com/watch?v=vtI-k9Zt_LI"/>
+<id>https://www.youtube.com/watch?v=vtI-k9Zt_LI</id>
+<updated>2026-12-23T21:29:39Z</updated>
 <category term="Video-Radar"/>
-<summary>Scaler zeichnet den Weg seit den Exportregeln von 2022 nach: Schmuggel, Huawei-Chips, sparsame Modelle und Offenheit als Strategie.</summary>
+<summary>Boris Cherny erledigt nach eigenen Worten 95 Prozent seiner Arbeit in Projekten. Nate Herk geht seine zwölf Tipps durch.</summary>
 </entry>
 <entry>
-<title>Max-Planck-Forscher: Supraleiter funktioniert knapp unter null Grad</title>
-<link href="https://www.heise.de/news/Max-Planck-Forscher-stellen-Hydrid-Supraleiter-reproduzierbar-her-11569458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
-<id>https://www.heise.de/news/Max-Planck-Forscher-stellen-Hydrid-Supraleiter-reproduzierbar-her-11569458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
-<updated>2026-12-22T13:08:00+00:00</updated>
+<title>Sarah Connor bringt ihren Ex zur ARD-Weihnachtsshow mit</title>
+<link href="https://www.t-online.de/unterhaltung/stars/id_101591186/-o-du-froehliche-sarah-connor-mit-ihrem-ex-bei-ard-show.html"/>
+<id>https://www.t-online.de/unterhaltung/stars/id_101591186/-o-du-froehliche-sarah-connor-mit-ihrem-ex-bei-ard-show.html</id>
+<updated>2026-12-23T21:17:19+00:00</updated>
+<category term="Klatsch"/>
+<summary>Kurz vor dem Auftritt in Düsseldorf zeigte die Sängerin ein Foto mit Florian Fischer. Er ist weiterhin ihr Manager.</summary>
+</entry>
+<entry>
+<title>SpaceX erklärt Starlink-Beschränkungen in der Ukraine</title>
+<link href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"/>
+<id>https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/</id>
+<updated>2026-12-23T21:00:50+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Die Verbindung aus Scandium, Lanthan und Wasserstoff leitet Strom bei minus 15 bis minus 6 Grad ohne Widerstand, braucht aber enormen Druck.</summary>
+<summary>Kurz vor dem Machtwechsel im US-Kongress hat SpaceX eine lange Stellungnahme veröffentlicht. Demokraten hatten Fragen zur Kontrolle des Dienstes gestellt.</summary>
 </entry>
 <entry>
-<title>AutoInference startet kanadische „Token-Fabrik“ TokCAN</title>
-<link href="https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/"/>
-<id>https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/</id>
-<updated>2026-12-22T13:00:36+00:00</updated>
+<title>KI-Agenten richtig einsetzen: Ein Grundkurs für 2027</title>
+<link href="https://www.youtube.com/watch?v=UWYktifEeEc"/>
+<id>https://www.youtube.com/watch?v=UWYktifEeEc</id>
+<updated>2026-12-23T21:00:07Z</updated>
+<category term="Video-Radar"/>
+<summary>Greg Isenberg erklärt, wie man Agenten beauftragt, ihnen ein Gedächtnis gibt und sie absichert. Das Video enthält Werbung von Google.</summary>
+</entry>
+<entry>
+<title>Exact: Neue Sprache für native Apps, zugeschnitten auf KI-Agenten</title>
+<link href="https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=Development"/>
+<id>https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=Development</id>
+<updated>2026-12-23T21:00:00+00:00</updated>
+<category term="KI Software Engineering"/>
+<summary>Das Team hinter Expo will mit einer Codebasis iOS, Android, Web und Desktop bedienen. Der Kern ist in Rust geschrieben.</summary>
+</entry>
+<entry>
+<title>Casio: 1,35 Millionen Kundendatensätze durch Yotpo-Einbruch betroffen</title>
+<link href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"/>
+<id>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</id>
+<updated>2026-12-23T20:56:29+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Der Uhrenhersteller ist über den Dienstleister Yotpo von einem Datenleck betroffen. Kreditkartendaten sind laut Casio nicht darunter.</summary>
+</entry>
+<entry>
+<title>US-Richter stoppt vorerst Abschiebung somalischer Flüchtlinge</title>
+<link href="https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"/>
+<id>https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump</id>
+<updated>2026-12-23T20:55:41+00:00</updated>
+<category term="Experten-Radar"/>
+<summary>Mehr als 4.400 als Flüchtlinge aufgenommene Menschen aus Somalia sind bis 8. Januar geschützt. So lange prüft ein Bundesrichter in Boston eine Klage.</summary>
+</entry>
+<entry>
+<title>Silvester in Berlin: Drei Böllerverbotszonen, eine davon ist neu</title>
+<link href="https://www.tagesspiegel.de/berlin/in-mitte-neukolln-und-reinickendorf-berliner-polizei-verhangt-nur-noch-drei-bollerverbotszonen-fur-silvester--eine-ist-neu-16450872.html"/>
+<id>https://www.tagesspiegel.de/berlin/in-mitte-neukolln-und-reinickendorf-berliner-polizei-verhangt-nur-noch-drei-bollerverbotszonen-fur-silvester--eine-ist-neu-16450872.html</id>
+<updated>2026-12-23T20:45:55+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Verboten ist Feuerwerk am Alexanderplatz, an der Sonnenallee und erstmals im Märkischen Viertel. Auch Messer sind dort tabu.</summary>
+</entry>
+<entry>
+<title>VectorWare: Rust auf der GPU schlägt optimiertes CUDA um 18 Prozent</title>
+<link href="https://vectorware.com/blog/beating-cuda-with-ordinary-rust/"/>
+<id>https://vectorware.com/blog/beating-cuda-with-ordinary-rust/</id>
+<updated>2026-12-23T20:32:26+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Das Unternehmen will gewöhnlichen Rust-Code auf Grafikprozessoren bringen. Bewährte Regeln für schnelle CPU-Programme sollen dort ebenfalls greifen.</summary>
+</entry>
+<entry>
+<title>Australische Behörden schalten Onlinedienste über die Feiertage ab</title>
+<link href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"/>
+<id>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</id>
+<updated>2026-12-23T20:19:22+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Mehrere Bundesbehörden nehmen Systeme bis zum 4. Januar vom Netz, um Hackern weniger Angriffsfläche zu bieten. Einen konkreten Vorfall gab es nicht.</summary>
+</entry>
+<entry>
+<title>Erstes Weihnachten ohne Hubert Aiwanger</title>
+<link href="https://www.n-tv.de/leute/Familie-Aiwanger-feiert-erstes-Weihnachten-ohne-Hubert-id31676749.html"/>
+<id>https://www.n-tv.de/leute/Familie-Aiwanger-feiert-erstes-Weihnachten-ohne-Hubert-id31676749.html</id>
+<updated>2026-12-23T20:18:21+00:00</updated>
+<category term="Klatsch"/>
+<summary>Die Lebensgefährtin des verstorbenen Freie-Wähler-Chefs erzählt, wie die Familie das Fest verbringt. Seine Christbaumkugeln bleiben.</summary>
+</entry>
+<entry>
+<title>Tödlicher Autopilot-Unfall: Familie eines Arztes verklagt Tesla</title>
+<link href="https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
+<id>https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
+<updated>2026-12-23T20:14:00+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Ein 44-Jähriger starb 2025 in Illinois, als sein Tesla unter einen Sattelzug fuhr. Laut Klage erkannte das System den Lkw 11,2 Sekunden vorher.</summary>
+</entry>
+<entry>
+<title>Nvidia Dory 2.0: Kleines Modell denkt in Schleifen</title>
+<link href="https://www.youtube.com/watch?v=6ZNN0aptfgQ"/>
+<id>https://www.youtube.com/watch?v=6ZNN0aptfgQ</id>
+<updated>2026-12-23T20:13:13Z</updated>
+<category term="Video-Radar"/>
+<summary>Das offene Modell mit vier Milliarden Parametern soll tiefer denken, ohne größer zu werden. Das Video prüft, ob sich der lokale Betrieb lohnt.</summary>
+</entry>
+<entry>
+<title>Emirate-Berater gibt 49 Prozent an Trumps Kryptofirma ab</title>
+<link href="https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial"/>
+<id>https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial</id>
+<updated>2026-12-23T20:11:59+00:00</updated>
+<category term="Experten-Radar"/>
+<summary>Eine Firma von Scheich Tahnun bin Sajid hat ihren Anteil an World Liberty Financial an eine gemeinnützige Stiftung übertragen. Demokraten wollen die Trump-Geschäfte 2027 untersuchen.</summary>
+</entry>
+<entry>
+<title>Cloudflare zerlegt die KI-Inferenz in vier getrennte Dienste</title>
+<link href="https://blog.cloudflare.com/tepd-disaggregation/"/>
+<id>https://blog.cloudflare.com/tepd-disaggregation/</id>
+<updated>2026-12-23T20:11:04+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Cloudflare trennt Tokenisierung und Bildverarbeitung vom Sprachmodell. Die Zeit bis zum ersten Token sank in der Spitze um mehr als die Hälfte.</summary>
+</entry>
+<entry>
+<title>Blick in einen Musikchip der 1980er, der Weihnachtslieder spielt</title>
+<link href="http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"/>
+<id>http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</id>
+<updated>2026-12-23T20:02:11+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Der UM66T aus Grußkarten und Spielzeug sieht aus wie ein Transistor. Ein Bastler hat ihn geöffnet und seine Schaltung entschlüsselt.</summary>
+</entry>
+<entry>
+<title>CNN zur METR-Studie: Könnten Anthropics Agenten unbemerkt sabotieren?</title>
+<link href="https://www.youtube.com/watch?v=ms4fUcJdW78"/>
+<id>https://www.youtube.com/watch?v=ms4fUcJdW78</id>
+<updated>2026-12-23T20:00:09Z</updated>
+<category term="Video-Radar"/>
+<summary>Laut den Prüfern wären interne Modelle dazu fähig, falls sie es wollten. Ein früherer Cyberberater der US-Regierung ordnet das ein.</summary>
+</entry>
+<entry>
+<title>Google zeigt: So baut man mit Gemini ein sprechendes Mini-Display</title>
+<link href="https://www.youtube.com/watch?v=2wvRG12xP1c"/>
+<id>https://www.youtube.com/watch?v=2wvRG12xP1c</id>
+<updated>2026-12-23T20:00:01Z</updated>
+<category term="Video-Radar"/>
+<summary>Thor Schaeff macht aus einer kleinen ESP32-Platine ein KI-Gerät. Es antwortet auf Sprache mit Bild, Ton oder Musik.</summary>
+</entry>
+<entry>
+<title>Firecracker oder gVisor: Welche Sandbox passt zu KI-Agenten?</title>
+<link href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"/>
+<id>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</id>
+<updated>2026-12-23T19:56:25+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Ein Vergleich erklärt, wann Agenten einen eigenen Linux-Kernel brauchen. gVisor punktet bei festen Werkzeugen, fehlendem KVM und Nvidia-GPUs.</summary>
+</entry>
+<entry>
+<title>Claude 3D Builds: 3D-Objekte per Beschreibung entwerfen</title>
+<link href="https://www.youtube.com/watch?v=LBoaKC6WVZs"/>
+<id>https://www.youtube.com/watch?v=LBoaKC6WVZs</id>
+<updated>2026-12-23T19:54:55Z</updated>
+<category term="Video-Radar"/>
+<summary>Brock Mesarich testet die neue Funktion von Anthropic mit einem Basketball und einer Spielzeugkrabbe. Beides lässt sich drucken.</summary>
+</entry>
+<entry>
+<title>Anthropic-Forscher: KI-Agenten erledigen den Großteil unserer Arbeit</title>
+<link href="https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/"/>
+<id>https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/</id>
+<updated>2026-12-23T19:46:10+00:00</updated>
+<category term="KI-Agenten: Firmen &amp; Projekte"/>
+<summary>Samuel Marks beschreibt ein „Schattenunternehmen“ aus Agenten, das zehnmal so groß sei wie die Belegschaft. Es entwickelt eigene Bürokratie.</summary>
+</entry>
+<entry>
+<title>Anthropic: 21.337 von KI gefundene Lücken in Open Source behoben</title>
+<link href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"/>
+<id>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</id>
+<updated>2026-12-23T19:36:16+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Der OSS Scanner hat seit Oktober rund 85.000 Schwachstellen gemeldet. Ein Viertel davon haben die Maintainer bislang geschlossen.</summary>
+</entry>
+<entry>
+<title>Drei Autos brennen am Wittenbergplatz völlig aus</title>
+<link href="https://www.berliner-kurier.de/article/berlin-autos-nahe-kadewe-in-flammen-drei-wracks-10732378"/>
+<id>https://www.berliner-kurier.de/article/berlin-autos-nahe-kadewe-in-flammen-drei-wracks-10732378</id>
+<updated>2026-12-23T19:36:16+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Das Feuer brach in einem fahrenden Kleinbus aus und griff auf geparkte Wagen über. Die Insassen blieben unverletzt.</summary>
+</entry>
+<entry>
+<title>Digitales Mönchtum: Der Wunsch nach weniger Technik</title>
+<link href="https://longnow.org/ideas/digital-monasticism-benedict-john-last/"/>
+<id>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</id>
+<updated>2026-12-23T19:21:30+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Ein Essay beschreibt, wie sich immer mehr Menschen von Smartphone und Feed lösen wollen. Der Auslöser: ein Freund, der nie eines brauchte.</summary>
+</entry>
+<entry>
+<title>Linux läuft überraschend gut auf dem Mac Mini mit M6</title>
+<link href="https://www.phoronix.com/review/apple-m6-mac-mini-linux"/>
+<id>https://www.phoronix.com/review/apple-m6-mac-mini-linux</id>
+<updated>2026-12-23T19:12:07+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Das Projekt Aurora Silicon unterstützt in seiner Beta Apple-Chips vom M1 bis zum M6. Drei Monate nach dem Verkaufsstart läuft der neue Mac Mini damit bereits rund.</summary>
+</entry>
+<entry>
+<title>BepiColombo: Sonnenschutz löst sich nicht nach Ankunft am Merkur</title>
+<link href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"/>
+<id>https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/</id>
+<updated>2026-12-23T19:00:10+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Die europäisch-japanische Raumsonde konnte ein Schutzschild nicht abwerfen. Das könnte einen Teil der geplanten Forschung einschränken.</summary>
+</entry>
+<entry>
+<title>Radicle 1.11.0 schließt Lücken in der dezentralen Code-Plattform</title>
+<link href="https://radicle.dev/2026/12/23/radicle-1.11.0.html"/>
+<id>https://radicle.dev/2026/12/23/radicle-1.11.0.html</id>
+<updated>2026-12-23T18:58:47+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Das Update behebt schwere Fehler bei signierten Änderungen. Angriffe wurden im öffentlichen Netz bislang nicht beobachtet.</summary>
+</entry>
+<entry>
+<title>Hacker beim W3C: Alle Kontopasswörter zurückgesetzt</title>
+<link href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"/>
+<id>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</id>
+<updated>2026-12-23T18:33:14+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Angreifer drangen über eine Lücke im HTML-Validator in Systeme des Webstandard-Gremiums ein. Veröffentlichte Spezifikationen wurden nicht verändert.</summary>
+</entry>
+<entry>
+<title>Autorin Caroline Wahl hat ChatGPT gelöscht</title>
+<link href="https://www.spiegel.de/panorama/leute/caroline-wahl-deshalb-hat-die-autorin-chatgpt-geloescht-hat-a-542a87c1-b186-4c0c-a5e3-ce3a6489b272#ref=rss"/>
+<id>https://www.spiegel.de/panorama/leute/caroline-wahl-deshalb-hat-die-autorin-chatgpt-geloescht-hat-a-542a87c1-b186-4c0c-a5e3-ce3a6489b272#ref=rss</id>
+<updated>2026-12-23T18:32:00+00:00</updated>
+<category term="Klatsch"/>
+<summary>„Mir reicht’s“, schreibt die Schriftstellerin in einem Gastbeitrag für die „Zeit“. In ihrer Familie war das KI-Werkzeug oft Streitthema.</summary>
+</entry>
+<entry>
+<title>Britische Arbeitsgerichte versinken in KI-Klagen – Richter gibt Tipps</title>
+<link href="https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"/>
+<id>https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</id>
+<updated>2026-12-23T18:30:32+00:00</updated>
 <category term="KI"/>
-<summary>Das Start-up aus Toronto sammelt acht Millionen kanadische Dollar ein. Rechenleistung, Betreiber und Daten sollen im Land bleiben.</summary>
+<summary>Eilanträge stiegen von 20 im Jahr auf Dutzende pro Woche. Der Gerichtspräsident veröffentlicht nun Musteranweisungen für Chatbots.</summary>
 </entry>
 <entry>
-<title>Jahresrückblick 2026: Was bei KI-Programmierung gut und schlecht lief</title>
-<link href="https://www.youtube.com/watch?v=7FbDRZG4Yok"/>
-<id>https://www.youtube.com/watch?v=7FbDRZG4Yok</id>
-<updated>2026-12-22T13:00:13Z</updated>
+<title>Nvidia bildet Krisenteam für den Fall, dass Jensen Huang ausfällt</title>
+<link href="https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310"/>
+<id>https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310</id>
+<updated>2026-12-23T18:29:19+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Ein vorab benanntes Team soll das Geschäft weiterführen, wenn der Chef nicht mehr kann. Einen designierten Nachfolger will Huang weiterhin nicht.</summary>
+</entry>
+<entry>
+<title>Palo Alto Networks kauft Terra Security</title>
+<link href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"/>
+<id>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</id>
+<updated>2026-12-23T18:12:10+00:00</updated>
+<category term="KI"/>
+<summary>Das israelische Start-up testet Firmennetze mit KI-Agenten und Menschen auf Schwachstellen. Laut Medien beträgt der Preis 550 Millionen Dollar.</summary>
+</entry>
+<entry>
+<title>OpenAI drohen 2027 Rechenkosten von mindestens 90 Milliarden Dollar</title>
+<link href="https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand"/>
+<id>https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand</id>
+<updated>2026-12-23T18:11:53+00:00</updated>
+<category term="KI"/>
+<summary>Während die Rechnungen fällig werden, stockt laut The Information das Umsatzwachstum. Das erhöht den Druck, an die Börse zu gehen.</summary>
+</entry>
+<entry>
+<title>Wer ist John McEntee, der als Trump-Nachfolger gehandelt wird?</title>
+<link href="https://www.theguardian.com/us-news/2026/dec/23/who-is-john-mcentee-republican"/>
+<id>https://www.theguardian.com/us-news/2026/dec/23/who-is-john-mcentee-republican</id>
+<updated>2026-12-23T18:08:40+00:00</updated>
+<category term="Experten-Radar"/>
+<summary>Der frühere Trump-Mitarbeiter sorgte mit einer Rede beim AmericaFest für Aufsehen. Teile der jungen Rechten wünschen sich ihn als Kandidaten für 2028.</summary>
+</entry>
+<entry>
+<title>Messerangriff in Mühlhausen: Ermittler prüfen rechtsextremes Motiv</title>
+<link href="https://www.n-tv.de/panorama/Messerangriff-an-Schule-in-Muehlhausen-Zusammenhang-mit-rechtsextremer-Ideologie-id31676399.html"/>
+<id>https://www.n-tv.de/panorama/Messerangriff-an-Schule-in-Muehlhausen-Zusammenhang-mit-rechtsextremer-Ideologie-id31676399.html</id>
+<updated>2026-12-23T18:06:08+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Ein 17-Jähriger sitzt wegen dreifachen versuchten Mordes in Haft. Er räumte Sympathien für rechtsextreme Ideologie ein.</summary>
+</entry>
+<entry>
+<title>Was aus den IP-Adressen von Enron und SkyMall wurde</title>
+<link href="https://quin.fyi/posts/skymall.html"/>
+<id>https://quin.fyi/posts/skymall.html</id>
+<updated>2026-12-23T17:58:39+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Ein Entwickler verfolgt, wohin die Internetadressen verschwundener Firmen gewandert sind. Eine Spur führt zu einem Käufer mit 124 Übertragungen.</summary>
+</entry>
+<entry>
+<title>Banaszak: Nicht 44 Prozent in Sachsen-Anhalt sind überzeugte Faschisten</title>
+<link href="https://www.spiegel.de/politik/deutschland/felix-banaszak-es-sind-nicht-44-prozent-der-waehler-in-sachsen-anhalt-ueberzeugte-faschisten-oder-verkappte-nazis-a-ce80d088-48d8-47ad-bbcd-2d35f506dcae#ref=rss"/>
+<id>https://www.spiegel.de/politik/deutschland/felix-banaszak-es-sind-nicht-44-prozent-der-waehler-in-sachsen-anhalt-ueberzeugte-faschisten-oder-verkappte-nazis-a-ce80d088-48d8-47ad-bbcd-2d35f506dcae#ref=rss</id>
+<updated>2026-12-23T17:52:00+00:00</updated>
+<category term="Politik"/>
+<summary>Der Grünenchef wirft der Union Orientierungslosigkeit im Umgang mit der AfD vor. Auch seiner Partei rät er zu einem anderen Kurs.</summary>
+</entry>
+<entry>
+<title>Hunderte Studien enthalten offenbar zufällig erzeugte Daten</title>
+<link href="https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"/>
+<id>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</id>
+<updated>2026-12-23T17:50:51+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Zwei Forscher haben Fachartikel gefunden, deren angebliche Messwerte aus einem simplen Zufallsgenerator stammen. Teils steckt Täuschung dahinter, teils ein Versehen.</summary>
+</entry>
+<entry>
+<title>Auswertung: So denkt Hacker News über KI-Labore und ihre Modelle</title>
+<link href="https://www.adriankrebs.ch/hn-lab-sentiment/"/>
+<id>https://www.adriankrebs.ch/hn-lab-sentiment/</id>
+<updated>2026-12-23T17:46:50+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Ein Projekt misst die Stimmung in Kommentaren getrennt nach Unternehmen und Modellen. Man könne Claude mögen und trotzdem auf Anthropic wütend sein.</summary>
+</entry>
+<entry>
+<title>Kreditkartendaten bei DigiCert und Barnes &amp; Noble abgegriffen</title>
+<link href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"/>
+<id>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</id>
+<updated>2026-12-23T17:40:49+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Die Gruppe QuickFetch schleuste Schadcode über Skripte von Drittanbietern ein. Auf der Bezahlseite von DigiCert las er Kartendaten mit.</summary>
+</entry>
+<entry>
+<title>Evelyn Burdecki: Der Babybauch war nur ein Kostüm</title>
+<link href="https://www.t-online.de/unterhaltung/stars/id_101591032/evelyn-burdecki-ueberrascht-mit-babybauch.html"/>
+<id>https://www.t-online.de/unterhaltung/stars/id_101591032/evelyn-burdecki-ueberrascht-mit-babybauch.html</id>
+<updated>2026-12-23T17:29:56+00:00</updated>
+<category term="Klatsch"/>
+<summary>Ein Foto auf Instagram löste viele Glückwünsche aus. Dahinter steckte das Krippenspiel von „TV total“.</summary>
+</entry>
+<entry>
+<title>Whoop will KI-Agenten mit der Arztpraxis sprechen lassen</title>
+<link href="https://www.zdnet.com/health/whoop-ai-agent-doctor/"/>
+<id>https://www.zdnet.com/health/whoop-ai-agent-doctor/</id>
+<updated>2026-12-23T17:29:40+00:00</updated>
+<category term="KI"/>
+<summary>Der Gesundheitscoach des Fitnessband-Herstellers soll Fragen beantworten und für Nutzer Kontakt zur Praxis aufnehmen. Auch Warnungen vor Krankheiten sind geplant.</summary>
+</entry>
+<entry>
+<title>Chipmangel könnte sich 2027 durch Handelsstreit verschärfen</title>
+<link href="https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"/>
+<id>https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/</id>
+<updated>2026-12-23T17:22:03+00:00</updated>
+<category term="Experten-Radar"/>
+<summary>China könnte auf neue US-Exportregeln mit einem Ausfuhrstopp für Seltene Erden antworten. Das würde die Chipproduktion weltweit bremsen.</summary>
+</entry>
+<entry>
+<title>Bahnhofsanzeige in Wellington will ein Windows-Update</title>
+<link href="https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288"/>
+<id>https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288</id>
+<updated>2026-12-23T17:20:09+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Statt Zugabfahrten zeigte ein Bildschirm im Bahnhof der neuseeländischen Hauptstadt eine Update-Aufforderung. The Register nimmt es mit Humor.</summary>
+</entry>
+<entry>
+<title>Warum Taiwans Technikkonzerne Start-ups im Silicon Valley finanzieren</title>
+<link href="https://www.youtube.com/watch?v=hKQo8Bv69yA"/>
+<id>https://www.youtube.com/watch?v=hKQo8Bv69yA</id>
+<updated>2026-12-23T17:19:13Z</updated>
 <category term="Video-Radar"/>
-<summary>Guy Podjarny und Simon Maple verteilen Lob und Tadel. Ihre These: „Agentenschulden“ sind die neuen technischen Schulden.</summary>
+<summary>Investoren von Synopsys, WNC, Applied Ventures und TDK Ventures diskutieren, was Start-ups außer Geld bekommen.</summary>
 </entry>
 <entry>
-<title>China: Parteizeitschrift fordert klare Regeln für Roboter</title>
-<link href="https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says"/>
-<id>https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says</id>
-<updated>2026-12-22T13:00:13+00:00</updated>
+<title>6G kann laut Marktforschern auf vorhandenen Masten laufen</title>
+<link href="https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html"/>
+<id>https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html</id>
+<updated>2026-12-23T17:19:01+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Der Umsatz mit 6G-Zugangsnetzen soll bis 2035 auf fast 30 Milliarden Dollar steigen. Die Netzbetreiber bleiben aber vorsichtig.</summary>
+</entry>
+<entry>
+<title>KI-Agenten sollen Zahlungen zwischen Firmen aushandeln</title>
+<link href="https://www.youtube.com/watch?v=oDbOhEcuyYU"/>
+<id>https://www.youtube.com/watch?v=oDbOhEcuyYU</id>
+<updated>2026-12-23T17:00:40Z</updated>
+<category term="Video-Radar"/>
+<summary>Maex Ament, Gründer von Causa Prima, spricht im Itnig-Podcast über seine neue Firma. Zuvor baute er Taulia auf.</summary>
+</entry>
+<entry>
+<title>Was Coding-Agenten teuer macht und wie die Kosten sinken</title>
+<link href="https://www.youtube.com/watch?v=EjTGEa7QP6c"/>
+<id>https://www.youtube.com/watch?v=EjTGEa7QP6c</id>
+<updated>2026-12-23T17:00:23Z</updated>
+<category term="Video-Radar"/>
+<summary>Shanea Leven von Empromptu AI erklärt, wie ihre Plattform bei großen Kunden bis zu 30 Prozent sparen soll.</summary>
+</entry>
+<entry>
+<title>Flugbenzin aus Pflanzen ist nicht immer klimafreundlich</title>
+<link href="https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"/>
+<id>https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/</id>
+<updated>2026-12-23T17:00:00+00:00</updated>
+<category term="KI"/>
+<summary>Treibstoff aus Mais oder Soja kann mehr Emissionen verursachen als fossiles Kerosin. Altes Speiseöl schneidet deutlich besser ab.</summary>
+</entry>
+<entry>
+<title>Tod an der US-Grenze: Behörden sehen Kameraaufnahmen kaum an</title>
+<link href="https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"/>
+<id>https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/</id>
+<updated>2026-12-23T17:00:00+00:00</updated>
+<category term="KI"/>
+<summary>Hunderte Überwachungstürme stehen an der Grenze zu Mexiko. Bei Todesfällen in ihrem Blickfeld werden die Bilder laut einer Recherche fast nie geprüft.</summary>
+</entry>
+<entry>
+<title>Entwickler nutzen KI immer mehr und vertrauen ihr immer weniger</title>
+<link href="https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/"/>
+<id>https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/</id>
+<updated>2026-12-23T16:59:22+00:00</updated>
+<category term="KI Software Engineering"/>
+<summary>84 Prozent verwenden KI-Werkzeuge oder planen es, nur 29 Prozent vertrauen ihnen. Stack Overflow erklärt die Lücke mit dem Berufsbild.</summary>
+</entry>
+<entry>
+<title>Schadprogramm WA Sync kapert WhatsApp-Konten von Firmen</title>
+<link href="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"/>
+<id>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</id>
+<updated>2026-12-23T16:50:51+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Betrüger übernehmen WhatsApp-Web-Sitzungen kleiner und mittlerer Unternehmen und verschicken darüber falsche Rechnungen. Im Fokus steht Südostasien.</summary>
+</entry>
+<entry>
+<title>Gericht: KI-Assistent kann keinen Behördenantrag stellen</title>
+<link href="https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
+<id>https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
+<updated>2026-12-23T16:50:00+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Ein Mann ließ seinen KI-Assistenten bei einer Datenschutzaufsicht Beschwerde einlegen. Die Richter vermissten die Zurechenbarkeit zu einem Menschen.</summary>
+</entry>
+<entry>
+<title>Muse Glimmer 1.5 gegen Qwen 4: Neun Tests auf dem MacBook</title>
+<link href="https://www.youtube.com/watch?v=G1toYWm_vOA"/>
+<id>https://www.youtube.com/watch?v=G1toYWm_vOA</id>
+<updated>2026-12-23T16:45:46Z</updated>
+<category term="Video-Radar"/>
+<summary>Qwen 4 schreibt etwa dreimal so schnell, Metas Modell braucht weniger Speicher. Alex Grankin hat beide lokal verglichen.</summary>
+</entry>
+<entry>
+<title>Cloudflare: Notrufe wegen Cyberangriffen um 3.000 Prozent gestiegen</title>
+<link href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"/>
+<id>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</id>
+<updated>2026-12-23T16:43:29+00:00</updated>
+<category term="KI"/>
+<summary>Seit Anfang Dezember melden sich weit mehr angegriffene Organisationen. Hacker setzen zunehmend auf autonome KI-Werkzeuge.</summary>
+</entry>
+<entry>
+<title>Warum Systeme nach einer Störung manchmal nicht wieder hochkommen</title>
+<link href="https://www.javacodegeeks.com/2026/12/metastable-failures-why-retry-storms-keep-systems-down.html"/>
+<id>https://www.javacodegeeks.com/2026/12/metastable-failures-why-retry-storms-keep-systems-down.html</id>
+<updated>2026-12-23T16:43:00+00:00</updated>
+<category term="Java"/>
+<summary>Metastabile Ausfälle halten sich selbst am Leben, auch wenn die Ursache längst behoben ist. Meist sind wiederholte Anfragen schuld.</summary>
+</entry>
+<entry>
+<title>Ricarda Lang entschuldigt sich bei Friedrich Merz</title>
+<link href="https://www.spiegel.de/politik/deutschland/ricarda-lang-entschuldigt-sich-bei-friedrich-merz-a-dd7366eb-f847-41eb-a522-7530aa41e3aa#ref=rss"/>
+<id>https://www.spiegel.de/politik/deutschland/ricarda-lang-entschuldigt-sich-bei-friedrich-merz-a-dd7366eb-f847-41eb-a522-7530aa41e3aa#ref=rss</id>
+<updated>2026-12-23T16:39:00+00:00</updated>
+<category term="Politik"/>
+<summary>In einem TikTok-Video der Grünen witzelte sie über ein Weihnachtsgeschenk für den Kanzler. Nun nennt sie das eine „blöde Aktion“.</summary>
+</entry>
+<entry>
+<title>FDP-Mitglieder stimmen gegen die Brandmauer im Parlament</title>
+<link href="https://www.spiegel.de/politik/deutschland/mehrheiten-mit-afd-stimmen-fdp-basis-stimmt-gegen-die-brandmauer-in-parlament-a-a99f1ec2-943c-4905-859f-07afac24c05a#ref=rss"/>
+<id>https://www.spiegel.de/politik/deutschland/mehrheiten-mit-afd-stimmen-fdp-basis-stimmt-gegen-die-brandmauer-in-parlament-a-a99f1ec2-943c-4905-859f-07afac24c05a#ref=rss</id>
+<updated>2026-12-23T16:32:00+00:00</updated>
+<category term="Politik"/>
+<summary>Mehr als 76 Prozent wollen eigene Vorhaben auch mit Stimmen der AfD durchsetzen. Bindend ist das Ergebnis nicht.</summary>
+</entry>
+<entry>
+<title>Mistral 5 Nano im ersten Test auf dem eigenen Rechner</title>
+<link href="https://www.youtube.com/watch?v=1b1uSHlmhLA"/>
+<id>https://www.youtube.com/watch?v=1b1uSHlmhLA</id>
+<updated>2026-12-23T16:25:33Z</updated>
+<category term="Video-Radar"/>
+<summary>Das neue Modell hat 95 Milliarden Parameter, von denen jeweils nur sieben Milliarden aktiv sind. Zwei Aufgaben zeigen, was es kann.</summary>
+</entry>
+<entry>
+<title>Mutmaßlicher Anschlagsplan auf Drohnenzulieferer: Spur nach Riga</title>
+<link href="https://www.spiegel.de/panorama/justiz/baden-wuerttemberg-verdaechtige-reisten-vor-mutmasslichem-anschlagsplan-aus-riga-an-a-cda4b746-dbb1-4b1b-8814-100a26caa663#ref=rss"/>
+<id>https://www.spiegel.de/panorama/justiz/baden-wuerttemberg-verdaechtige-reisten-vor-mutmasslichem-anschlagsplan-aus-riga-an-a-cda4b746-dbb1-4b1b-8814-100a26caa663#ref=rss</id>
+<updated>2026-12-23T16:14:00+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Zwei Männer sollen einen Brandanschlag in Baden-Württemberg geplant haben. Behörden halten eine russische Beteiligung für möglich.</summary>
+</entry>
+<entry>
+<title>US-Netzbetreiber wählen AST Spacemobile als Partner gegen Starlink</title>
+<link href="https://www.golem.de/news/satellitenmobilfunk-us-netzbetreiber-setzen-gegen-starlink-auf-neuen-partner-2612-216709.html"/>
+<id>https://www.golem.de/news/satellitenmobilfunk-us-netzbetreiber-setzen-gegen-starlink-auf-neuen-partner-2612-216709.html</id>
+<updated>2026-12-23T16:09:02+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>AT&amp;T, T-Mobile US und Verizon bauen gemeinsam eine Alternative zu SpaceX auf. Der erste strategische Satellitenpartner steht fest.</summary>
+</entry>
+<entry>
+<title>Kritische Lücke in MongoDB Ops Manager erlaubt Übernahme von Admin-Konten</title>
+<link href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"/>
+<id>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</id>
+<updated>2026-12-23T16:09:00+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Angreifer können ohne Anmeldung das Passwort des mächtigsten Kontos ändern. Abhilfe schaffen die Versionen 8.0.29 und 9.0.3.</summary>
+</entry>
+<entry>
+<title>Verdacht auf Trunkenheit am Steuer: Ermittlungen gegen AfD-Abgeordneten</title>
+<link href="https://www.tagesspiegel.de/potsdam/brandenburg/dpa-potsdamer-staatsanwaltschaft-ermittelt-wegen-trunkenheit-am-steuer-16450622.html"/>
+<id>https://www.tagesspiegel.de/potsdam/brandenburg/dpa-potsdamer-staatsanwaltschaft-ermittelt-wegen-trunkenheit-am-steuer-16450622.html</id>
+<updated>2026-12-23T16:03:51+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Die Staatsanwaltschaft Potsdam ermittelt gegen Rainer Galla. Er erwartet, unbeschadet aus dem Verfahren zu kommen.</summary>
+</entry>
+<entry>
+<title>Wie die USA bei der KI-Regulierung ins Stocken gerieten</title>
+<link href="https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"/>
+<id>https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/</id>
+<updated>2026-12-23T16:01:07+00:00</updated>
+<category term="KI"/>
+<summary>Alondra Nelson prägte unter Joe Biden die Grundlagen für eine „AI Bill of Rights“. Bei Ars Technica sprach sie über das, was davon blieb.</summary>
+</entry>
+<entry>
+<title>Fortytwo stellt KI-Modell Laser Blue auf Basis von DeepSeek vor</title>
+<link href="https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/"/>
+<id>https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/</id>
+<updated>2026-12-23T16:00:30+00:00</updated>
+<category term="KI"/>
+<summary>Mehrere Modellinstanzen prüfen gegenseitig ihre Gedankenschritte. Laut Hersteller spart das bis zu 90 Prozent der Token.</summary>
+</entry>
+<entry>
+<title>Spring Cloud Config: Konfiguration an einem Ort verwalten</title>
+<link href="https://dzone.com/articles/spring-cloud-config-guide"/>
+<id>https://dzone.com/articles/spring-cloud-config-guide</id>
+<updated>2026-12-23T16:00:02+00:00</updated>
+<category term="Java"/>
+<summary>Ein Tutorial zeigt, wie Spring-Boot-Anwendungen ihre Einstellungen von einem zentralen Server beziehen. Die Dateien liegen in einem Git-Repository.</summary>
+</entry>
+<entry>
+<title>New Yorker Gouverneurin stoppt Gesetz gegen Webcrawler</title>
+<link href="https://yro.slashdot.org/story/26/12/23/0539256/new-york-governor-vetoes-threat-to-the-open-web?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed"/>
+<id>https://yro.slashdot.org/story/26/12/23/0539256/new-york-governor-vetoes-threat-to-the-open-web?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</id>
+<updated>2026-12-23T16:00:00+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Das Vorhaben hätte laut EFF automatischen Werkzeugen das Sammeln von Informationen im Netz unmöglich gemacht.</summary>
+</entry>
+<entry>
+<title>Andre Agassi zeigt den Weihnachtsbaum der Familie</title>
+<link href="https://www.t-online.de/unterhaltung/stars/id_101590964/steffi-graf-und-andre-gassi-so-feiern-die-stars-weihnachten.html"/>
+<id>https://www.t-online.de/unterhaltung/stars/id_101590964/steffi-graf-und-andre-gassi-so-feiern-die-stars-weihnachten.html</id>
+<updated>2026-12-23T15:58:32+00:00</updated>
+<category term="Klatsch"/>
+<summary>Der Tennisstar und Steffi Graf leben zurückgezogen in Las Vegas. Zwei Fotos geben nun einen seltenen Einblick.</summary>
+</entry>
+<entry>
+<title>Apple schließt sein deutsches Hilfeforum</title>
+<link href="https://www.golem.de/news/apple-support-community-apples-deutsches-hilfeforum-ist-geschichte-2612-216708.html"/>
+<id>https://www.golem.de/news/apple-support-community-apples-deutsches-hilfeforum-ist-geschichte-2612-216708.html</id>
+<updated>2026-12-23T15:57:02+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Die deutschsprachige Apple Support Community gibt es nicht mehr. Sie gehörte zu den letzten beiden Support-Foren des Konzerns.</summary>
+</entry>
+<entry>
+<title>Linux 7.5 verwaltet Arbeitsspeicher dank MGLRU-FG effizienter</title>
+<link href="https://www.phoronix.com/news/Linux-7.5-MGLRU-FG"/>
+<id>https://www.phoronix.com/news/Linux-7.5-MGLRU-FG</id>
+<updated>2026-12-23T15:55:15+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Eine Erweiterung der Speicherverwaltung ist in den neuen Kernel eingeflossen. Phoronix spricht von deutlichen Leistungsgewinnen.</summary>
+</entry>
+<entry>
+<title>Grafana schließt kritische Lücke in SQL Expressions</title>
+<link href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"/>
+<id>https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</id>
+<updated>2026-12-23T15:43:25+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Schon Nutzer mit reinen Leserechten könnten Server zum Absturz bringen und womöglich Code ausführen. Updates stehen für sechs Versionslinien bereit.</summary>
+</entry>
+<entry>
+<title>UUIDv4, UUIDv7 oder ULID? Die richtige Kennung in Java</title>
+<link href="https://www.javacodegeeks.com/uuidv7-vs-uuidv4-vs-ulid-in-java-choosing-the-right-identifier.html"/>
+<id>https://www.javacodegeeks.com/uuidv7-vs-uuidv4-vs-ulid-in-java-choosing-the-right-identifier.html</id>
+<updated>2026-12-23T15:37:00+00:00</updated>
+<category term="Java"/>
+<summary>Zufällige Kennungen sind schwer zu erraten, bremsen aber Datenbankindizes. Zeitbasierte Formate sortieren sich besser, verraten dafür das Erstelldatum.</summary>
+</entry>
+<entry>
+<title>Verschollene Software der Nintendo Playstation aufgetaucht</title>
+<link href="https://www.golem.de/news/retrogaming-verschollene-software-fuer-nintendo-playstation-aufgetaucht-2612-216705.html"/>
+<id>https://www.golem.de/news/retrogaming-verschollene-software-fuer-nintendo-playstation-aufgetaucht-2612-216705.html</id>
+<updated>2026-12-23T15:36:02+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Rund 35 Jahre nach dem Ende des Projekts sind Entwicklungsprogramme und der Quellcode zweier Spiele gefunden worden.</summary>
+</entry>
+<entry>
+<title>Starship: Beide Raketenstufen kehren erstmals sicher zurück</title>
+<link href="https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"/>
+<id>https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/</id>
+<updated>2026-12-23T15:34:47+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>SpaceX ist der vollständigen Wiederverwendung seiner Großrakete einen großen Schritt nähergekommen. Davon profitiert auch die NASA.</summary>
+</entry>
+<entry>
+<title>ProPublica zeichnet Krypto-Zahlungen an Trump und seine Söhne nach</title>
+<link href="https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/"/>
+<id>https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/</id>
+<updated>2026-12-23T15:30:14+00:00</updated>
+<category term="Experten-Radar"/>
+<summary>Öffentliche Transaktionsdaten zeigen laut ProPublica, wie Geld über World Liberty Financial an die Familie des Präsidenten floss. Es geht um Hunderte Millionen Dollar.</summary>
+</entry>
+<entry>
+<title>Angreifer kapert mit KI-Werkzeug fünf Spiele- und Downloadseiten</title>
+<link href="https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"/>
+<id>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</id>
+<updated>2026-12-23T15:29:06+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Ein russischsprachiger Täter tauschte Downloads gegen Windows-Schadsoftware aus. Aufgeflogen ist er, weil seine eigenen Dateien offen im Netz standen.</summary>
+</entry>
+<entry>
+<title>Marktplätze melden illegale Ware fast nie als illegal</title>
+<link href="https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
+<id>https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
+<updated>2026-12-23T15:25:00+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Verbraucherschützer haben 777 Millionen Meldungen von Amazon, Temu, eBay und anderen ausgewertet. Fast immer verweisen die Plattformen nur auf ihre AGB.</summary>
+</entry>
+<entry>
+<title>CoreWeave steigt um 6,7 Prozent auf 55,78 Dollar</title>
+<link href="https://investing.com/news/stock-market-news/why-is-coreweave-stock-rallying-today-93CH-5102821"/>
+<id>https://investing.com/news/stock-market-news/why-is-coreweave-stock-rallying-today-93CH-5102821</id>
+<updated>2026-12-23T15:23:00+00:00</updated>
+<category term="Aktien"/>
+<summary>Ein bekannter Investor ist wieder eingestiegen. Dazu kommen ein neues Rechenzentrum in Mississippi und günstigere Kredite.</summary>
+</entry>
+<entry>
+<title>Protest im Büro von Linken-Fraktionschefin Elif Eralp</title>
+<link href="https://www.tagesspiegel.de/berlin/dpa-linksextreme-szene-aktivisten-protestieren-in-eralps-wahlkampfburo-16450360.html"/>
+<id>https://www.tagesspiegel.de/berlin/dpa-linksextreme-szene-aktivisten-protestieren-in-eralps-wahlkampfburo-16450360.html</id>
+<updated>2026-12-23T15:19:14+00:00</updated>
+<category term="Politik"/>
+<summary>Aktivisten kritisieren, die Berliner Linke tue zu wenig gegen die Räumung in der Rigaer Straße 94. Die Polizei spricht von friedlichem Protest.</summary>
+</entry>
+<entry>
+<title>Neuer Vertrag mit Telefónica: Freenet erhöht Gewinnerwartung</title>
+<link href="https://www.golem.de/news/preisverfall-telefonica-muss-freenet-stark-entgegenkommen-2612-216700.html"/>
+<id>https://www.golem.de/news/preisverfall-telefonica-muss-freenet-stark-entgegenkommen-2612-216700.html</id>
+<updated>2026-12-23T15:17:02+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Der Preisverfall im Mobilfunk zwingt Telefónica zu Zugeständnissen. Freenet profitiert davon deutlich.</summary>
+</entry>
+<entry>
+<title>Mathematiker beklagen: Claude Opus 5.6 verweigert viele Aufgaben</title>
+<link href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"/>
+<id>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</id>
+<updated>2026-12-23T15:13:22+00:00</updated>
+<category term="KI"/>
+<summary>Anthropic will verhindern, dass seine neuen Modelle Verschlüsselung knacken. Forscher halten die Schutzregeln für viel zu streng.</summary>
+</entry>
+<entry>
+<title>Kyverno: Wie Automatisierung und KI überlastete Maintainer entlasten</title>
+<link href="https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/"/>
+<id>https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/</id>
+<updated>2026-12-23T15:11:51+00:00</updated>
+<category term="Cloud Native"/>
+<summary>Das CNCF-Projekt Kyverno zählt Hunderte offene Pull Requests und Issues. Ein dreistufiges System aus Automatisierung und abgeschirmtem KI-Agenten soll helfen.</summary>
+</entry>
+<entry>
+<title>SoloSpec im Test: Macht es Sprachmodelle wirklich dreimal schneller?</title>
+<link href="https://www.youtube.com/watch?v=RP5wQAhnlME"/>
+<id>https://www.youtube.com/watch?v=RP5wQAhnlME</id>
+<updated>2026-12-23T15:00:39Z</updated>
+<category term="Video-Radar"/>
+<summary>Nvidia verspricht mehr Tempo ohne veränderte Antworten. Das Video trainiert den nötigen Adapter selbst und misst nach.</summary>
+</entry>
+<entry>
+<title>GitHub Octoverse 2026: Agenten schreiben 40 Prozent der Pull Requests</title>
+<link href="https://www.youtube.com/watch?v=8yOpC2schvk"/>
+<id>https://www.youtube.com/watch?v=8yOpC2schvk</id>
+<updated>2026-12-23T15:00:26Z</updated>
+<category term="Video-Radar"/>
+<summary>Im März lag der Anteil noch bei rund 17 Prozent. Der GitHub-Podcast erklärt, was hinter dem Sprung steckt.</summary>
+</entry>
+<entry>
+<title>CppCon 2026: Ein C++-Entwickler, der keinen Code mehr selbst schreibt</title>
+<link href="https://www.youtube.com/watch?v=Jd_YkHpfV-w"/>
+<id>https://www.youtube.com/watch?v=Jd_YkHpfV-w</id>
+<updated>2026-12-23T15:00:15Z</updated>
+<category term="Video-Radar"/>
+<summary>Jody Hagins hat seit November 2025 keine Zeile mehr getippt. In seinem Vortrag zeigt er, wie er mit KI trotzdem Produktivcode liefert.</summary>
+</entry>
+<entry>
+<title>InfraTrust-Bericht: KI-Agenten greifen Netzwerkgeräte an</title>
+<link href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"/>
+<id>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</id>
+<updated>2026-12-23T15:00:10+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Eclypsium zählt im Dezember 141 Sicherheitshinweise von 18 Herstellern. Betroffen sind unter anderem Fortinet, F5, Cisco und Palo Alto Networks.</summary>
+</entry>
+<entry>
+<title>OpenAI erklärt den „Persistent Mode“, Skydive und Dots</title>
+<link href="https://latent.space/p/openai-agentic-modes/"/>
+<id>https://latent.space/p/openai-agentic-modes/</id>
+<updated>2026-12-23T15:00:00+00:00</updated>
+<category term="Agentic Engineering"/>
+<summary>Latent Space hat mit OpenAIs Entwicklerbetreuer für Europa über lang laufende Agenten gesprochen. Im Mittelpunkt steht der neue Persistent Mode von GPT-6.3 Astra.</summary>
+</entry>
+<entry>
+<title>US-Behörde FTC verklagt Roblox und den Firmenchef</title>
+<link href="https://www.golem.de/news/kinderschutz-us-verbraucherschutzbehoerde-verklagt-roblox-und-den-firmenchef-2612-216701.html"/>
+<id>https://www.golem.de/news/kinderschutz-us-verbraucherschutzbehoerde-verklagt-roblox-und-den-firmenchef-2612-216701.html</id>
+<updated>2026-12-23T14:59:02+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Die Verbraucherschützer werfen der Spieleplattform irreführende Sicherheitsversprechen vor. Roblox weist das zurück.</summary>
+</entry>
+<entry>
+<title>Deutsche Wirtschaft setzt weniger klimaschädliche F-Gase ein</title>
+<link href="https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
+<id>https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
+<updated>2026-12-23T14:53:00+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Der mögliche Treibhauseffekt der 2025 verwendeten fluorierten Gase sank um 8,4 Prozent. Am stärksten ging der Einsatz in der Autobranche zurück.</summary>
+</entry>
+<entry>
+<title>Robotaxis in Berlin, Hamburg und München rücken näher</title>
+<link href="https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
+<id>https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
+<updated>2026-12-23T14:50:00+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Verne will im Frühjahr in Berlin testen und bis Ende 2027 kommerziell fahren. Hamburg spricht mit mehreren Anbietern, Waymo plant in München.</summary>
+</entry>
+<entry>
+<title>Europa verdoppelt Batteriespeicher im Stromnetz</title>
+<link href="https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html"/>
+<id>https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html</id>
+<updated>2026-12-23T14:44:01+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Weltweit wächst die Zahl der Großspeicher rasant. Auch in Europa entstehen Projekte im Gigawattbereich.</summary>
+</entry>
+<entry>
+<title>Unterhaltsvorschuss: Regierung setzt auf zentrale Stellen für den Rückgriff</title>
+<link href="https://www.bundestag.de/presse/hib/kurzmeldungen-1247166"/>
+<id>https://www.bundestag.de/presse/hib/kurzmeldungen-1247166</id>
+<updated>2026-12-23T14:44:00+00:00</updated>
+<category term="Familiengericht"/>
+<summary>Die Bundesregierung hat auf eine Anfrage zum Unterhaltsvorschuss von 2020 bis 2026 geantwortet. Ein Gesetzentwurf soll helfen, mehr Geld von säumigen Eltern zurückzuholen.</summary>
+</entry>
+<entry>
+<title>Boxbox: KI-Agent baut sein Werkzeug mitten in der Aufgabe um</title>
+<link href="https://the-decoder.de/ki-agenten-machen-einen-boxenstopp-um-ihre-eigene-software-mitten-in-der-aufgabe-umzubauen/"/>
+<id>https://the-decoder.de/ki-agenten-machen-einen-boxenstopp-um-ihre-eigene-software-mitten-in-der-aufgabe-umzubauen/</id>
+<updated>2026-12-23T14:42:09+00:00</updated>
+<category term="KI-Agenten: Firmen &amp; Projekte"/>
+<summary>Der Coding-Agent entscheidet selbst, wann er Anweisungen und Werkzeuge anpasst. In Tests entstand schnellerer Code zu geringeren Kosten.</summary>
+</entry>
+<entry>
+<title>Slate startet Produktion seines günstigen Elektro-Pick-ups</title>
+<link href="https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/"/>
+<id>https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/</id>
+<updated>2026-12-23T14:41:35+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Das Start-up will noch 2026 die ersten Fahrzeuge ausliefern. Der schlichte Zweisitzer kostet ab 24.950 Dollar.</summary>
+</entry>
+<entry>
+<title>Lobsters-Betreiber: Schickt Sicherheitsmeldungen bitte einfach per E-Mail</title>
+<link href="https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"/>
+<id>https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports</id>
+<updated>2026-12-23T14:38:59+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Der Betreiber der Community-Seite Lobsters ärgert sich über einen automatischen Prüfdienst. Dieser meldete 55 Funde, wollte Details aber nur nach Anmeldung zeigen.</summary>
+</entry>
+<entry>
+<title>Amazon Ergo: Was das offene KI-Modell mit 1,1 Billionen Parametern kann</title>
+<link href="https://www.youtube.com/watch?v=I5oxa3HIFbA"/>
+<id>https://www.youtube.com/watch?v=I5oxa3HIFbA</id>
+<updated>2026-12-23T14:30:26Z</updated>
+<category term="Video-Radar"/>
+<summary>Nick Ponte erklärt Amazons erstes frei herunterladbares Modell in einfachen Worten. Auf einen normalen Laptop passt es nicht.</summary>
+</entry>
+<entry>
+<title>Windows 11 gegen Linux auf dem Snapdragon X2 Elite Extreme</title>
+<link href="https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2"/>
+<id>https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2</id>
+<updated>2026-12-23T14:25:10+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Phoronix hat beide Systeme auf demselben Asus-Notebook verglichen. Getestet wurden nur Programme, die nativ auf ARM laufen.</summary>
+</entry>
+<entry>
+<title>Überfall in Moabit: Ausgebranntes Fluchtauto gefunden</title>
+<link href="https://www.rbb24.de/panorama/beitrag/2026/12/ueberfall-geldtransporter-berlin-moabit-fluchtwagen-gefunden.html"/>
+<id>https://www.rbb24.de/panorama/beitrag/2026/12/ueberfall-geldtransporter-berlin-moabit-fluchtwagen-gefunden.html</id>
+<updated>2026-12-23T14:24:30+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Der Wagen brannte in der Nacht zu Mittwoch in Gesundbrunnen. Von den Tätern und der Beute fehlt weiter jede Spur.</summary>
+</entry>
+<entry>
+<title>Ottobrunn: 19-Jährige mit schweren Brandverletzungen gefunden</title>
+<link href="https://www.spiegel.de/panorama/justiz/ottobrunn-frau-bei-brand-schwer-verletzt-36-jaehriger-unter-verdacht-a-34d06ede-19fa-46ba-826c-d25267b2204a#ref=rss"/>
+<id>https://www.spiegel.de/panorama/justiz/ottobrunn-frau-bei-brand-schwer-verletzt-36-jaehriger-unter-verdacht-a-34d06ede-19fa-46ba-826c-d25267b2204a#ref=rss</id>
+<updated>2026-12-23T14:14:00+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Ein 36-Jähriger steht unter Verdacht und ist selbst schwer verletzt. Die Mordkommission ermittelt.</summary>
+</entry>
+<entry>
+<title>Geld für KI-Agenten: Pickle, Petrichor und Clixie AI</title>
+<link href="https://techstartups.com/2026/12/23/startup-funding-news-today-december-23-2026-quantum-systems-pickle-thrive-health-tech-more/"/>
+<id>https://techstartups.com/2026/12/23/startup-funding-news-today-december-23-2026-quantum-systems-pickle-thrive-health-tech-more/</id>
+<updated>2026-12-23T14:13:59+00:00</updated>
+<category term="KI-Agenten: Firmen &amp; Projekte"/>
+<summary>Das größte Paket meldet Pickle aus San Francisco mit 73 Millionen Dollar. Der persönliche Agent soll einkaufen und Termine planen.</summary>
+</entry>
+<entry>
+<title>GemJam: Google Creative Lab bringt KI-Agenten Musik bei</title>
+<link href="https://the-decoder.de/acht-kombinierbare-skills-bringen-ki-agenten-notenschrift-harmonieanalyse-und-midi-bei/"/>
+<id>https://the-decoder.de/acht-kombinierbare-skills-bringen-ki-agenten-notenschrift-harmonieanalyse-und-midi-bei/</id>
+<updated>2026-12-23T13:57:59+00:00</updated>
+<category term="KI-Agenten: Firmen &amp; Projekte"/>
+<summary>Acht kombinierbare Skills vermitteln Notenschrift, Harmonielehre und MIDI. Das Paket ist quelloffen und richtet sich an Entwickler.</summary>
+</entry>
+<entry>
+<title>Berliner Mauer soll Welterbe werden, das Sandmännchen nicht</title>
+<link href="https://www.berliner-kurier.de/article/berliner-mauer-weltkulturerbe-ddr-sandmaennchen-nicht-10728798"/>
+<id>https://www.berliner-kurier.de/article/berliner-mauer-weltkulturerbe-ddr-sandmaennchen-nicht-10728798</id>
+<updated>2026-12-23T13:57:04+00:00</updated>
+<category term="Klatsch"/>
+<summary>Der Deutsche Kulturrat will die Mauerreste auf die Unesco-Liste bringen. Den Vorschlag für das Sandmännchen lehnt der Senat ab.</summary>
+</entry>
+<entry>
+<title>Spieleplattform itch.io meldet Datenleck bei frühen Konten</title>
+<link href="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"/>
+<id>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</id>
+<updated>2026-12-23T13:54:39+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>Gestohlen wurden Daten von Konten, die vor April 2015 angelegt wurden, dazu Quellcode. Betroffene sollten alte Passwörter ändern.</summary>
+</entry>
+<entry>
+<title>Googles KI-Suche drückt auf das Werbegeschäft</title>
+<link href="https://www.golem.de/news/ai-mode-und-ai-overviews-googles-ki-suche-drueckt-aufs-werbegeschaeft-2612-216694.html"/>
+<id>https://www.golem.de/news/ai-mode-und-ai-overviews-googles-ki-suche-drueckt-aufs-werbegeschaeft-2612-216694.html</id>
+<updated>2026-12-23T13:52:01+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Immer mehr Suchanfragen enden ohne Klick auf eine Website. Für Google bedeutet das oft weniger Werbeeinnahmen.</summary>
+</entry>
+<entry>
+<title>KI-Assistent findet Optimierungen für alte AMD-Bulldozer-Prozessoren</title>
+<link href="https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches"/>
+<id>https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches</id>
+<updated>2026-12-23T13:40:29+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Neue Patches für den Compiler GCC sollen Prozessoren der Generationen Piledriver und Excavator besser ausnutzen.</summary>
+</entry>
+<entry>
+<title>US-Militär tötet zwei Menschen bei Angriff auf Boot in der Karibik</title>
+<link href="https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"/>
+<id>https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon</id>
+<updated>2026-12-23T13:35:13+00:00</updated>
+<category term="Experten-Radar"/>
+<summary>Die Zahl der Toten bei Angriffen auf mutmaßliche Drogenboote steigt damit auf mindestens 259. Fachleute zweifeln an der Rechtmäßigkeit der Einsätze.</summary>
+</entry>
+<entry>
+<title>Kommentar: Reiches Atompläne helfen nicht gegen leere Gasspeicher</title>
+<link href="https://www.golem.de/news/ministerin-reiche-gasspeicher-leer-bauen-wir-halt-atomkraftwerke-2612-216693.html"/>
+<id>https://www.golem.de/news/ministerin-reiche-gasspeicher-leer-bauen-wir-halt-atomkraftwerke-2612-216693.html</id>
+<updated>2026-12-23T13:30:02+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Wirtschaftsministerin Katherina Reiche setzt gegen hohe Energiepreise auf neue Atomkraftwerke und Fracking. Golem-Autor Mario Petzold widerspricht spöttisch.</summary>
+</entry>
+<entry>
+<title>Polizei erschießt 55-Jährigen in Fürstenwalde</title>
+<link href="https://www.n-tv.de/panorama/Spezialkraefte-toeten-Mann-im-brandenburgischen-Fuerstenwalde-id31674813.html"/>
+<id>https://www.n-tv.de/panorama/Spezialkraefte-toeten-Mann-im-brandenburgischen-Fuerstenwalde-id31674813.html</id>
+<updated>2026-12-23T13:12:54+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Der Mann war offenbar in einer psychischen Ausnahmesituation und richtete eine Armbrust auf Beamte. Eine Mordkommission untersucht den Einsatz.</summary>
+</entry>
+<entry>
+<title>Polizei warnt: Räuber geben sich als Handwerker oder Paketboten aus</title>
+<link href="https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1756049.php"/>
+<id>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1756049.php</id>
+<updated>2026-12-23T13:11:00+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>In Berlin wurden vor Weihnachten mehrere ältere Menschen in ihren Wohnungen überfallen. Angehörige und Nachbarn sollen aufmerksam sein.</summary>
+</entry>
+<entry>
+<title>Betrunkener greift Flugbegleitung auf dem Weg nach Berlin an</title>
+<link href="https://www.tagesspiegel.de/berlin/nach-flug-von-kopenhagen-nach-berlin-polizei-muss-pobelnden-reisenden-gefesselt-aus-dem-flieger-tragen-16449352.html"/>
+<id>https://www.tagesspiegel.de/berlin/nach-flug-von-kopenhagen-nach-berlin-polizei-muss-pobelnden-reisenden-gefesselt-aus-dem-flieger-tragen-16449352.html</id>
+<updated>2026-12-23T13:03:59+00:00</updated>
+<category term="Polizei &amp; Fahndung"/>
+<summary>Bundespolizisten trugen den 25-Jährigen am BER gefesselt aus der Maschine. Er hatte 3,14 Promille.</summary>
+</entry>
+<entry>
+<title>M5-Macs ruckeln an externen Bildschirmen mit 120 Hertz</title>
+<link href="https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"/>
+<id>https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
+<updated>2026-12-23T13:03:00+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Nutzer berichten seit Monaten von stotterndem Scrollen mit M5 Pro, Max und Ultra. Der Fehler besteht offenbar auch in macOS 27.3.</summary>
+</entry>
+<entry>
+<title>Pragmatic Engineer: 2026 war das Jahr der Agenten</title>
+<link href="https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026"/>
+<id>https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026</id>
+<updated>2026-12-23T13:02:41+00:00</updated>
+<category term="IT-Blogs"/>
+<summary>Gergely Oroszs Newsletter blickt auf das Jahr zurück. Das prägende Ereignis war demnach der Durchbruch des persönlichen Agenten OpenClaw.</summary>
+</entry>
+<entry>
+<title>Demokraten wollen Geschäfte der Trump-Söhne untersuchen</title>
+<link href="https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats"/>
+<id>https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats</id>
+<updated>2026-12-23T13:00:32+00:00</updated>
+<category term="Experten-Radar"/>
+<summary>Donald Trump Jr. und Eric Trump müssen 2027 mit Untersuchungen im Kongress rechnen. Es geht um mögliche Interessenkonflikte bei Krypto-, Rüstungs- und anderen Firmen.</summary>
+</entry>
+<entry>
+<title>Fünf Trends, die Chinas KI-Branche 2026 geprägt haben</title>
+<link href="https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year"/>
+<id>https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year</id>
+<updated>2026-12-23T13:00:07+00:00</updated>
 <category term="China: KI &amp; Robotik"/>
-<summary>In der echten Welt gebe es keine „Rückgängig“-Taste. Deshalb brauche verkörperte KI strengere Sicherheits- und Haftungsregeln.</summary>
+<summary>Die South China Morning Post blickt auf das KI-Jahr in China zurück. Entwickler verkleinerten den Abstand zu den USA, während strengere Chipregeln neue Hürden schufen.</summary>
 </entry>
 <entry>
-<title>Forcepoint: Post-Quanten-Verschlüsselung sollte gegen KI getestet werden</title>
-<link href="https://siliconangle.com/2026/12/22/post-quantum-cryptography-needs-an-ai-stress-test-forcepoint-x-labs-report-argues/"/>
-<id>https://siliconangle.com/2026/12/22/post-quantum-cryptography-needs-an-ai-stress-test-forcepoint-x-labs-report-argues/</id>
-<updated>2026-12-22T13:00:00+00:00</updated>
-<category term="KI"/>
-<summary>Nicht nur Quantencomputer, auch KI könnte neue Verfahren schwächen. Forscher schlagen dafür ein eigenes Testlabor vor.</summary>
+<title>DNSSEC-Lücke: Resolver hielten gefälschte Antworten für echt</title>
+<link href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"/>
+<id>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</id>
+<updated>2026-12-23T12:56:04+00:00</updated>
+<category term="Fake Shops / Scams"/>
+<summary>BIND, Knot Resolver und PowerDNS Recursor ließen sich falsche Adressen unterschieben. Korrekturen gibt es seit Juli, nun sind die Details öffentlich.</summary>
 </entry>
 <entry>
-<title>Charité-Dekan mahnt Berlins künftige Koalition: Versprechen einhalten</title>
-<link href="https://www.tagesspiegel.de/wissen/charite-dekan-erinnert-berliner-linke-an-finanzzusagen-an-versprechen-vor-der-wahl-muss-man-sich-messen-lassen-16427799.html"/>
-<id>https://www.tagesspiegel.de/wissen/charite-dekan-erinnert-berliner-linke-an-finanzzusagen-an-versprechen-vor-der-wahl-muss-man-sich-messen-lassen-16427799.html</id>
-<updated>2026-12-22T12:54:20+00:00</updated>
-<category term="Berlin-Politik"/>
-<summary>Joachim Spranger vermisst eine Idee, wovon die Stadt in zehn Jahren leben will. Wissenschaft und Kultur müssten Vorrang bekommen.</summary>
+<title>Tankdrohne der US-Marine fliegt 1.400 Kilometer autonom</title>
+<link href="https://www.golem.de/news/mq-25a-stingray-tankdrohne-der-us-marine-fliegt-autonom-1-400-km-weit-2612-216691.html"/>
+<id>https://www.golem.de/news/mq-25a-stingray-tankdrohne-der-us-marine-fliegt-autonom-1-400-km-weit-2612-216691.html</id>
+<updated>2026-12-23T12:56:01+00:00</updated>
+<category term="IT-Magazine"/>
+<summary>Die MQ-25A Stingray hat ihren ersten Überführungsflug geschafft. Sie soll Kampfjets künftig in der Luft betanken.</summary>
 </entry>
 </feed>
