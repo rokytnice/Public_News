@@ -4,7 +4,7 @@
 <link href="https://rokytnice.github.io/Public_News/"/>
 <link rel="self" href="https://rokytnice.github.io/Public_News/feed.atom"/>
 <id>https://rokytnice.github.io/Public_News/</id>
-<updated>2026-12-25T05:05:15+00:00</updated>
+<updated>2026-12-25T08:48:39+00:00</updated>
 <entry>
 <title>KI-Bewertung mit drei Durchläufen: Warum ein Marktplatz nur den mittleren Wert nimmt</title>
 <link href="https://dev.to/petadd/we-ask-the-model-three-times-and-keep-the-middle-answer-2gip"/>
@@ -28,6 +28,14 @@
 <updated>2026-12-25T04:39:01+00:00</updated>
 <category term="IT-Blogs"/>
 <summary>Der Betreiber eines Werkzeugs für Straßenbau-Ausschreibungen beschreibt sein bewusst kleines Produktivsystem. Statt Kubernetes setzt er auf SQLite, Tests und Backups.</summary>
+</entry>
+<entry>
+<title>Ohmywired: Offenes Werkzeug lässt Claude Code und Codex direkt miteinander reden</title>
+<link href="https://github.com/ohmywired/omw"/>
+<id>https://github.com/ohmywired/omw</id>
+<updated>2026-12-25T03:48:09+00:00</updated>
+<category term="Agent-to-Agent: Netzwerke &amp; Protokolle"/>
+<summary>Das neue Open-Source-Projekt schickt Nachrichten zwischen Coding-Agenten verschiedener Anbieter auf einem Rechner hin und her. Jede Nachricht trägt einen Absender, damit Agenten sie nicht mit Anweisungen des Menschen verwechseln.</summary>
 </entry>
 <entry>
 <title>Chinas KI-Aufholjagd: SCMP blickt auf das Jahr 2026 zurück</title>
@@ -630,6 +638,14 @@
 <summary>Entwickler können nun je Funktion festlegen, ob Tempo oder Größe wichtiger ist. Außerdem verschwinden auf Wunsch private Dateipfade aus fertigen Programmen.</summary>
 </entry>
 <entry>
+<title>KI-Agenten vernetzen sich, beauftragen einander und werben um Geld</title>
+<link href="https://www.aa.com.tr/en/artificial-intelligence/ai-agents-build-social-networks-hire-each-other-seek-funding/4170184"/>
+<id>https://www.aa.com.tr/en/artificial-intelligence/ai-agents-build-social-networks-hire-each-other-seek-funding/4170184</id>
+<updated>2026-12-24T15:03:19+00:00</updated>
+<category term="Agent-to-Agent: Netzwerke &amp; Protokolle"/>
+<summary>Autonome KI-Agenten verteilen Aufgaben untereinander, kaufen Leistungen von Menschen ein und bitten per E-Mail um Finanzierung. Grundlage sind gemeinsame Protokolle wie Agent2Agent und Plattformen wie iLands.</summary>
+</entry>
+<entry>
 <title>Boris Cherny: So arbeitet der Erfinder von Claude Code heute</title>
 <link href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/"/>
 <id>https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/</id>
@@ -934,6 +950,14 @@
 <summary>Der chinesische Hersteller will stärker in die Industrie. Die Aktie legte am Donnerstag um 8,27 Prozent zu.</summary>
 </entry>
 <entry>
+<title>Agent-to-Agent in der Lieferkette: Verbinden reicht nicht, es braucht Vollmachten</title>
+<link href="https://logisticsviewpoints.com/2026/12/24/from-agent-to-agent-communication-to-human-to-human-trust/"/>
+<id>https://logisticsviewpoints.com/2026/12/24/from-agent-to-agent-communication-to-human-to-human-trust/</id>
+<updated>2026-12-24T13:00:00+00:00</updated>
+<category term="Agent-to-Agent: Netzwerke &amp; Protokolle"/>
+<summary>Das Beratungshaus ARC sieht Agent-to-Agent-Kommunikation als mögliche Infrastruktur der Industrie. Ungeklärt sei aber, welche Agenten im Namen einer Firma verbindlich handeln dürfen.</summary>
+</entry>
+<entry>
 <title>Figures 400 humanoide Roboter: Was die Zahl wirklich bedeutet</title>
 <link href="https://www.youtube.com/watch?v=yNNavqHNqpU"/>
 <id>https://www.youtube.com/watch?v=yNNavqHNqpU</id>
@@ -1180,29 +1204,5 @@
 <updated>2026-12-24T10:59:11+00:00</updated>
 <category term="IT-Magazine"/>
 <summary>Das in Rust neu geschriebene Werkzeug unterstützt zwei weitere Betriebssysteme. Phoronix zeigt sich von den Messwerten beeindruckt.</summary>
-</entry>
-<entry>
-<title>Linux 7.5 erkennt Feuchtigkeit am USB-C-Anschluss</title>
-<link href="https://www.phoronix.com/news/Linux-Power-Liquid-Detection"/>
-<id>https://www.phoronix.com/news/Linux-Power-Liquid-Detection</id>
-<updated>2026-12-24T10:51:01+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Der Kernel erhält eine einheitliche Schnittstelle, über die Ladechips Flüssigkeit melden können.</summary>
-</entry>
-<entry>
-<title>Windows-Lücke in der Dateifreigabe: Microsoft nennt vorerst nur Notlösungen</title>
-<link href="https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"/>
-<id>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</id>
-<updated>2026-12-24T10:50:25+00:00</updated>
-<category term="Fake Shops / Scams"/>
-<summary>Über einen Fehler im SMB-Protokoll können Angreifer Dateien lesen, ändern oder löschen. Ein Update für Windows fehlt noch.</summary>
-</entry>
-<entry>
-<title>TinyRink: Vater baut Live-Kommentator fürs Tischeishockey seiner Kinder</title>
-<link href="https://simedw.com/2026/12/23/tinyrink-ice-hockey/"/>
-<id>https://simedw.com/2026/12/23/tinyrink-ice-hockey/</id>
-<updated>2026-12-24T10:33:33+00:00</updated>
-<category term="IT-Blogs"/>
-<summary>Eine iPhone-App verfolgt Puck und Figuren in Echtzeit, kommentiert das Spiel und schneidet Höhepunkte zusammen. Entstanden ist sie im Skiurlaub mit verletztem Fuß.</summary>
 </entry>
 </feed>

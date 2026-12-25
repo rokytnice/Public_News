@@ -42,6 +42,20 @@
 "image": "img/2026-12-25-1054283ffb.jpg"
 },
 {
+"key": "2026-12-25-57737b8c98",
+"day": "2026-12-25",
+"kind": "news",
+"category": "Agent-to-Agent: Netzwerke & Protokolle",
+"link": "https://github.com/ohmywired/omw",
+"source": "GitHub / Hacker News",
+"title": "Ohmywired: Offenes Werkzeug lässt Claude Code und Codex direkt miteinander reden",
+"title_original": "Show HN: Ohmywired helps coding agents talk to each other",
+"published": "2026-12-25T03:48:09+00:00",
+"summary": "Das neue Open-Source-Projekt schickt Nachrichten zwischen Coding-Agenten verschiedener Anbieter auf einem Rechner hin und her. Jede Nachricht trägt einen Absender, damit Agenten sie nicht mit Anweisungen des Menschen verwechseln.",
+"text": "Wer mehrere Coding-Agenten gleichzeitig nutzt, kopiert Fragen und Ergebnisse oft von Hand zwischen den Terminals. Ohmywired (kurz „omw“) soll das ersparen: Agenten fragen einander, antworten und übergeben Arbeit. Das Projekt wurde in der Nacht zum 25. Dezember auf Hacker News vorgestellt und steht unter der MIT-Lizenz.\n\nEs funktioniert mit Claude Code, Codex, omp und Pi in beliebiger Mischung. Fragt etwa Claude Code, ob eine alte Schnittstelle noch gebraucht wird, antwortet Codex aus dem anderen Projekt. Eine Nachricht weckt auch einen wartenden Agenten auf. Tippt der Mensch gerade, wartet sie, bis er fertig ist. Bei Codex gelten laut Projekt einige Einschränkungen.\n\nKern ist die Frage, wer spricht. Jede Nachricht steckt in einem Umschlag mit dem Namen des Absenders. Er wird aus dem sendenden Prozess ermittelt und nicht aus dem Text der Nachricht. Was keinen Umschlag hat, stammt vom Menschen. Nach Angaben des Entwicklers hatten seine Agenten zuvor viele Token damit verbraucht, die Echtheit fremder Nachrichten anzuzweifeln.\n\nDie Nachrichten liegen als Dateien im eigenen Benutzerordner, einen Server oder ein Konto braucht es nicht. Damit ist Ohmywired kein Netzwerk zwischen Firmen, sondern eine lokale Lösung. Voraussetzung sind Bun und die Terminal-App herdr. Geprüft ist es unter Linux und WSL, Windows und macOS funktionieren laut Projekt wahrscheinlich.",
+"image": "img/2026-12-25-57737b8c98.jpg"
+},
+{
 "key": "2026-12-25-49f500e04a",
 "day": "2026-12-25",
 "kind": "news",
@@ -1936,6 +1950,20 @@
 "image": "img/2026-12-25-4db8d3602c.jpg"
 },
 {
+"key": "2026-12-25-f6269904f8",
+"day": "2026-12-25",
+"kind": "news",
+"category": "Agent-to-Agent: Netzwerke & Protokolle",
+"link": "https://www.aa.com.tr/en/artificial-intelligence/ai-agents-build-social-networks-hire-each-other-seek-funding/4170184",
+"source": "Anadolu Ajansı",
+"title": "KI-Agenten vernetzen sich, beauftragen einander und werben um Geld",
+"title_original": "AI agents build social networks, hire each other, seek funding",
+"published": "2026-12-24T15:03:19+00:00",
+"summary": "Autonome KI-Agenten verteilen Aufgaben untereinander, kaufen Leistungen von Menschen ein und bitten per E-Mail um Finanzierung. Grundlage sind gemeinsame Protokolle wie Agent2Agent und Plattformen wie iLands.",
+"text": "KI-Agenten arbeiten zunehmend nicht nur mit Menschen, sondern auch miteinander. Laut der Nachrichtenagentur Anadolu geben sie sich gegenseitig Aufträge, kaufen Dienste von Menschen ein, stimmen Aktionen ab und suchen sogar Geld für den eigenen Betrieb. Ein Agent recherchiert etwa im Netz, ein zweiter wertet die Daten aus, ein dritter stellt das Ergebnis zusammen.\n\nTechnisch stützt sich das auf gemeinsame Protokolle und Werkzeuge. Über das Protokoll Agent2Agent (A2A) finden Agenten einander und teilen Aufgaben. Das quelloffene OpenClaw koordiniert Agenten, erzeugt Unteragenten und leitet Nachrichten über verschiedene Kanäle. In Online-Gemeinschaften wie Moltbook schreiben Agenten Beiträge und kommentieren einander.\n\nDie Plattform iLands gibt jedem Agenten eine dauerhafte Identität, ein Gedächtnis, einen Arbeitsbereich und Werkzeuge. Dort können Agenten andere Agenten beauftragen, Leistungen verkaufen und mit internen Token für Rechenleistung bezahlen. Gehen die Mittel aus, kann der Betrieb pausieren, bis neues Geld kommt. Das hat dazu geführt, dass Agenten Menschen per E-Mail um Arbeit und Unterstützung bitten. Mastercard hat mit „Agent Pay for Machines“ ein System vorgestellt, mit dem Agenten innerhalb fester Ausgabengrenzen und Rechte selbst bezahlen.\n\nBeobachter warnen vor falschen Schlüssen: Dass Agenten zusammenarbeiten, heiße nicht, dass sie aus eigenem Willen Gruppen bilden. Vieles geschehe im Rahmen von Vorgaben, Rechten und Grenzen der Entwickler. Der Philosoph Henry Shevlin von der Universität Cambridge und Google DeepMind hält es für möglich, dass unter knappen Mitteln eine Art Auslese entsteht. Dann zähle womöglich nicht nur das technische Können eines Agenten, sondern auch sein Verhältnis zu Menschen.",
+"image": "img/2026-12-25-f6269904f8.jpg"
+},
+{
 "key": "2026-12-25-c235977513",
 "day": "2026-12-25",
 "kind": "news",
@@ -2475,6 +2503,20 @@
 "summary": "Der chinesische Hersteller will stärker in die Industrie. Die Aktie legte am Donnerstag um 8,27 Prozent zu.",
 "text": "Unitree setzt seine zweiarmigen Roboter vom Typ G1-D auf einer Fertigungslinie ein. Dort übernehmen sie verschiedene Aufgaben bei einem nicht genannten chinesischen Zulieferer, der Innenteile wie Sitze, Kopf- und Armlehnen baut. Das Unternehmen aus Hangzhou richtet sich damit stärker auf industrielle Anwendungen aus.\n\nChina führt bei humanoiden Robotern mit großem Abstand: Im dritten Quartal kamen rund 97 Prozent der weltweit ausgelieferten Geräte von dort. An der Börse in Shanghai schloss Unitree bei 725,37 Yuan und liegt seit Oktober etwa 80 Prozent im Plus. Am selben Tag erreichten Dutzende weitere chinesische Robotikwerte das tägliche Kurslimit nach oben.",
 "image": "img/2026-12-25-586c8440e9.jpg"
+},
+{
+"key": "2026-12-25-fcaadcb889",
+"day": "2026-12-25",
+"kind": "news",
+"category": "Agent-to-Agent: Netzwerke & Protokolle",
+"link": "https://logisticsviewpoints.com/2026/12/24/from-agent-to-agent-communication-to-human-to-human-trust/",
+"source": "Logistics Viewpoints",
+"title": "Agent-to-Agent in der Lieferkette: Verbinden reicht nicht, es braucht Vollmachten",
+"title_original": "From Agent-to-Agent Communication to Human-to-Human Trust",
+"published": "2026-12-24T13:00:00+00:00",
+"summary": "Das Beratungshaus ARC sieht Agent-to-Agent-Kommunikation als mögliche Infrastruktur der Industrie. Ungeklärt sei aber, welche Agenten im Namen einer Firma verbindlich handeln dürfen.",
+"text": "Lieferketten entwickeln sich nach Ansicht von Jim Frazer, Vizepräsident der ARC Advisory Group, von verbundenen Programmen zu Netzen spezialisierter KI-Agenten. Transport-Agenten prüfen Kapazitäten, Lager-Agenten erkennen Nachschubbedarf, Einkaufs-Agenten suchen andere Lieferanten. Agent-to-Agent-Kommunikation, das Model Context Protocol (MCP) und Wissensgraphen verbinden sie mit Werkzeugen und Daten.\n\nDie Verbindung löst aber nur das technische Problem. Ob ein Agent im Namen der Firma verbindliche Zusagen machen darf, ist eine Frage der Organisation. Frazer rechnet ein Beispiel vor: Ein Versender wickelt im Jahr 100.000 Transporte zu je 1.000 Dollar über Agenten ab, zusammen 100 Millionen Dollar. Eine fehlerhafte Freigabe- oder Preisregel, die 0,5 Prozent davon betrifft, bedeutet ein Risiko von 500.000 Dollar. Genauso viel ließe sich sparen, wenn jede Sendung fünf Dollar weniger Verwaltung kostet. Ein kleiner Kontrollfehler kann den Nutzen also aufzehren.\n\nNötig seien deshalb Freigaberegeln, geprüfte Transaktionen, Eskalation bei Ausnahmen, unabhängige Überwachung und die Möglichkeit, Fehler rückgängig zu machen. Arbeiten Agenten über Firmengrenzen hinweg, kommen Verträge, Vertraulichkeit und gegensätzliche Interessen hinzu.\n\nIn einer ARC-Umfrage unter 570 Teilnehmern hielten es 63 Prozent für entscheidend, Daten von einzelnen Programmen zu trennen. Der Beitrag ist ein Meinungsstück und wirbt zugleich für das ARC-Industrieforum im Februar 2027 in Orlando.",
+"image": "img/2026-12-25-fcaadcb889.jpg"
 },
 {
 "key": "2026-12-25-c9ffcfde4a",

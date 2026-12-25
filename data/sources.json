@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-25T05:05:15+00:00",
-"media": 213,
+"updated": "2026-12-25T08:48:39+00:00",
+"media": 222,
 "videos": 219,
 "groups": [
 {
@@ -406,6 +406,11 @@
 "name": "arXiv: Yann LeCun",
 "url": "https://arxiv.org/",
 "n": 1
+},
+{
+"name": "Causa Prima (Maex Ament)",
+"url": "https://causaprima.com/",
+"n": 0
 },
 {
 "name": "DeepLearning.AI / Andrew Ng",
@@ -1163,6 +1168,53 @@
 {
 "name": "Tech Startups",
 "url": "https://techstartups.com/",
+"n": 1
+}
+]
+},
+{
+"category": "Agent-to-Agent: Netzwerke & Protokolle",
+"feeds": [
+{
+"name": "Cloudflare (Agents)",
+"url": "https://blog.cloudflare.com/",
+"n": 0
+},
+{
+"name": "Google Developers",
+"url": "https://developers.googleblog.com/",
+"n": 0
+},
+{
+"name": "Hacker News (Agent2Agent)",
+"url": "https://news.ycombinator.com/show",
+"n": 0
+},
+{
+"name": "Linux Foundation",
+"url": "https://www.linuxfoundation.org/",
+"n": 0
+},
+{
+"name": "Linux Foundation Presse",
+"url": "https://www.linuxfoundation.org/",
+"n": 0
+}
+],
+"research": [
+{
+"name": "Anadolu Ajansı",
+"url": "https://www.aa.com.tr/",
+"n": 1
+},
+{
+"name": "GitHub / Hacker News",
+"url": "https://github.com/",
+"n": 1
+},
+{
+"name": "Logistics Viewpoints",
+"url": "https://logisticsviewpoints.com/",
 "n": 1
 }
 ]
