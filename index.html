@@ -68,6 +68,12 @@ dialog::backdrop{background:#00110dcc}
 .rbody .txt p{margin:0 0 14px;font-size:17px;max-width:68ch}
 .orig{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:8px;background:var(--hd);color:#fff;text-decoration:none;font-weight:600;margin-top:8px}
 .orig:hover{background:#00604f}
+.gem{background:none;color:var(--ink);border:1px solid var(--rule);margin-left:8px}
+.gem:hover{background:var(--rule)}
+.gemh{color:var(--mut);font-size:14px;margin:10px 0 0;max-width:68ch}
+.gemp{color:var(--mut);font-size:14px;max-width:68ch}.gemp summary{cursor:pointer;padding:10px 0;min-height:44px}
+.gemp pre{margin:0;padding:12px 14px;border:1px solid var(--rule);border-radius:8px;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+@media(max-width:480px){.gem{margin-left:0}}
 .src h2{font:700 24px/1.2 "Inter Tight",sans-serif;margin:32px 0 4px;padding-top:12px;border-top:2px solid var(--ink)}
 .src h3{font-size:14px;font-weight:600;color:var(--mut);margin:14px 0 2px}
 .src ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));column-gap:24px}
@@ -168,11 +174,38 @@ function render(){
 }
 // Arbeiten, auf die sich ein Papier oder Forschungsbeitrag stützt: [{title, link?, by?, inst?}]
 const refs=it=>{const r=Array.isArray(it.refs)?it.refs:[];return r.length?`<details class="refs"><summary>Zitierte und zugehörige Arbeiten (${r.length})</summary><ol>${r.map(x=>{const h=link(x),s=[x.by,x.inst].filter(Boolean).join(' · ');return`<li>${h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}${s?`<small>${esc(s)}</small>`:''}</li>`}).join('')}</ol></details>`:''};
+// Videos: Knopf, der einen fertigen Prompt für Gemini kopiert und Gemini öffnet. Gemini übernimmt keinen Text aus der Adresse (?q=, ?prompt= geprüft), daher die Zwischenablage.
+const gemPrompt=it=>`Sieh dir dieses YouTube-Video an und beschreibe mir seinen Inhalt ausführlich auf Deutsch:
+${link(it)}
+
+Titel: ${it.title_original||it.title}
+Kanal: ${it.source||'unbekannt'}
+
+Gliedere die Antwort so:
+1. Worum es geht, in zwei bis drei Sätzen
+2. Detaillierte Beschreibung des Inhalts in der Reihenfolge des Videos, mit Zeitmarken
+3. Alle wichtigen Aussagen, Zahlen, Namen, Produkte und Beispiele
+4. Was gezeigt oder vorgeführt wird
+5. Fazit des Videos und offene Fragen
+
+Stütze dich nur auf das Video selbst. Wenn du es nicht abrufen kannst, sag das und rate nicht.`;
+const gem=it=>vid(it)&&link(it)?`<a class="orig gem" id="gem" href="https://gemini.google.com/app" target="_blank" rel="noopener">Inhalt mit Gemini beschreiben ↗</a><p class="gemh" id="gemh" role="status">Der Klick kopiert den fertigen Prompt und öffnet Gemini. Dort nur noch einfügen und absenden.</p><details class="gemp" id="gemp"><summary>Prompt ansehen</summary><pre>${esc(gemPrompt(it))}</pre></details>`:'';
+// Erst synchron kopieren: Beim Wechsel in den neuen Tab bricht der Browser navigator.clipboard sonst teils ab.
+function copy(s){
+  const t=document.createElement('textarea');t.value=s;t.readOnly=true;t.style.cssText='position:fixed;top:0;opacity:0';$('dlg').append(t);t.select();
+  let ok=false;try{ok=document.execCommand('copy')}catch{}
+  t.remove();return ok?Promise.resolve():navigator.clipboard?.writeText(s)??Promise.reject();
+}
+$('rb').addEventListener('click',e=>{
+  if(!e.target.closest('#gem'))return;
+  const h=$('gemh'),d=$('gemp');
+  copy(gemPrompt(list[cur])).then(()=>{h.textContent='Prompt kopiert. In Gemini einfügen und absenden.'},()=>{h.textContent='Kopieren hat nicht geklappt. Bitte den Prompt hier markieren und kopieren.';d.open=true});
+});
 function show(i){
   cur=Math.max(0,Math.min(i,list.length-1));const it=list[cur],u=img(it),h=link(it);
   $('pos').textContent=`${cur+1} von ${list.length}`;
   $('pv').disabled=cur===0;$('nx').disabled=cur===list.length-1;
-  $('rb').innerHTML=`${u?pic(u,it):''}<span class="kick">${esc([it.person,it.category].filter(Boolean).join(' · '))}</span><h2>${esc(it.title||it.title_original)}</h2><p class="meta">${meta(it)}</p><div class="txt">${txt(it).split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>${h?`<a class="orig" href="${esc(h)}" target="_blank" rel="noopener">${vid(it)?'Auf YouTube ansehen':'Zum Original'} ↗</a>`:''}${refs(it)}`;
+  $('rb').innerHTML=`${u?pic(u,it):''}<span class="kick">${esc([it.person,it.category].filter(Boolean).join(' · '))}</span><h2>${esc(it.title||it.title_original)}</h2><p class="meta">${meta(it)}</p><div class="txt">${txt(it).split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>${h?`<a class="orig" href="${esc(h)}" target="_blank" rel="noopener">${vid(it)?'Auf YouTube ansehen':'Zum Original'} ↗</a>`:''}${gem(it)}${refs(it)}`;
   $('rb').scrollTop=0;
   if(!$('dlg').open)$('dlg').showModal();
 }
