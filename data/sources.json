@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-27T05:01:43+00:00",
-"media": 236,
+"updated": "2026-12-27T08:09:47+00:00",
+"media": 244,
 "videos": 277,
 "groups": [
 {
@@ -1257,6 +1257,68 @@
 ]
 },
 {
+"category": "Agent-to-Agent: Netzwerke & Protokolle",
+"feeds": [
+{
+"name": "Cloudflare (Agents)",
+"url": "https://blog.cloudflare.com/",
+"n": 0
+},
+{
+"name": "Google Developers",
+"url": "https://developers.googleblog.com/",
+"n": 0
+},
+{
+"name": "Hacker News (Agent2Agent)",
+"url": "https://news.ycombinator.com/show",
+"n": 0
+},
+{
+"name": "Linux Foundation",
+"url": "https://www.linuxfoundation.org/",
+"n": 0
+},
+{
+"name": "Linux Foundation Presse",
+"url": "https://www.linuxfoundation.org/",
+"n": 0
+}
+],
+"research": [
+{
+"name": "Anadolu Ajansı",
+"url": "https://www.aa.com.tr/",
+"n": 1
+},
+{
+"name": "COVENYX",
+"url": "https://covenyx.dev/",
+"n": 1
+},
+{
+"name": "GitHub / Hacker News",
+"url": "https://github.com/",
+"n": 1
+},
+{
+"name": "HackerNoon",
+"url": "https://hackernoon.com/",
+"n": 1
+},
+{
+"name": "Logistics Viewpoints",
+"url": "https://logisticsviewpoints.com/",
+"n": 1
+},
+{
+"name": "Pandaily",
+"url": "https://pandaily.com/",
+"n": 1
+}
+]
+},
+{
 "category": "Fake Shops / Scams",
 "feeds": [
 {
@@ -1340,26 +1402,6 @@
 "name": "arXiv physics",
 "url": "https://arxiv.org/",
 "n": 0
-}
-]
-},
-{
-"category": "Agent-to-Agent: Netzwerke & Protokolle",
-"research": [
-{
-"name": "Anadolu Ajansı",
-"url": "https://www.aa.com.tr/",
-"n": 1
-},
-{
-"name": "GitHub / Hacker News",
-"url": "https://github.com/",
-"n": 1
-},
-{
-"name": "Logistics Viewpoints",
-"url": "https://logisticsviewpoints.com/",
-"n": 1
 }
 ]
 },

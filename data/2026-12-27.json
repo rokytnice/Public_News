@@ -112,6 +112,20 @@
 "image": "img/2026-12-27-0aed0d1c54.jpg"
 },
 {
+"key": "2026-12-27-21419e6414",
+"day": "2026-12-27",
+"kind": "news",
+"category": "Agent-to-Agent: Netzwerke & Protokolle",
+"link": "https://pandaily.com/tencent-cloud-ai-gateway-model-mcp-agent-ai-registry",
+"source": "Pandaily",
+"title": "Tencent Cloud bündelt Modelle, Werkzeuge und A2A-Agenten in einem Gateway",
+"title_original": "Tencent Cloud Releases AI Gateway Combining Model, MCP and Agent Gateways",
+"published": "2026-12-27T04:16:12+00:00",
+"summary": "Die neue Version des AI Gateway von Tencent Cloud regelt zentral, welche Modelle, Werkzeuge und anderen Agenten ein KI-Agent nutzen darf. Agenten nach dem Protokoll A2A werden unterstützt.",
+"text": "Tencent Cloud hat eine neue Version seines AI Gateway weltweit veröffentlicht. Das berichtet Pandaily unter Berufung auf das chinesische Medium QbitAI, der Start war demnach am 23. Dezember. Das Produkt vereint drei Zugänge: zu Sprachmodellen, zu Werkzeugen über das Model Context Protocol (MCP) und zu anderen Agenten.\n\nDer Agenten-Teil unterstützt Agenten, die dem Protokoll A2A folgen, sowie Anwendungen auf Plattformen wie Dify. Er regelt Anmeldung, Aufgabenübergabe und Protokollierung über Plattformgrenzen hinweg. Gibt ein Agent Arbeit an einen anderen weiter, kann die Firma Rechte und Datenverkehr an einer Stelle steuern und nachvollziehen, wie die Aufgabe ausgeführt wurde. Neu ist auch ein Verzeichnis für MCP-Dienste, Agenten und Skills. Es hält Fähigkeiten, Adressen, Versionen und Status fest, damit Teams Vorhandenes wiederfinden.\n\nBei den Modellen lassen sich unter anderem Tencent Hunyuan, DeepSeek, AWS Bedrock und eigene Dienste anbinden. Einfache Fragen können an kleinere Modelle gehen, Anfragen mit internen Projektnamen oder Kundenverträgen an ein privat betriebenes. Fällt ein Anbieter aus, übernimmt ein anderer. Der MCP-Teil macht aus einer OpenAPI-Beschreibung Werkzeuge für Agenten, ohne dass der Code dahinter geändert werden muss.\n\nZwischenspeicher sollen die Token-Kosten bei häufig gestellten Fragen um 30 bis 60 Prozent senken. Das sind Angaben der Firma, unabhängig geprüft sind sie nicht. Das Gateway gibt es als verwalteten Cloud-Dienst oder für den eigenen Betrieb.",
+"image": "img/2026-12-27-21419e6414.jpg"
+},
+{
 "key": "2026-12-27-479be299be",
 "day": "2026-12-27",
 "kind": "news",
@@ -2213,6 +2227,33 @@
 "summary": "Der Fußball-Weltmeister von 2014 legt einen neuen Roman vor. Er erzählt von Roman, seinem besten Freund Steve und seiner großen Liebe Mira.",
 "text": "Christoph Kramer wurde 2014 Fußball-Weltmeister, beendete 2024 seine Karriere und landete mit seinem Debütroman „Das Leben fing im Sommer an“ einen Bestseller. n-tv stellt nun sein neues Buch vor.\n\nHauptfigur ist ein junger Mann namens Roman, dem Kramer bei einer Lesung begegnet. Er bezahlt das Buch mit Münzen, die beiden kommen ins Gespräch, und Roman erzählt seine Geschichte.\n\nSie handelt von seiner Jugend, von seinem besten Freund Steve, der im Kinderheim lebt, und von Mira, die nebenan wohnt. Mit Steve klettert er auf einen alten Telefonmast, den sie „Wolkenberührpunkt“ nennen. Dort oben spricht man aus, was man sonst niemandem sagen kann.\n\nMira hat zunächst einen anderen Freund, und Roman bringt ihr gegenüber kaum ein Wort heraus. Auf dem Rummel gewinnt er eine riesige Plüsch-Diddl-Maus und stellt sie heimlich vor ihre Tür. Später kommen sich die beiden näher. Nach Ansicht der Rezension macht gerade Romans Geschichte das Buch besonders.",
 "image": "img/2026-12-27-82c3d8c3bd.jpg"
+},
+{
+"key": "2026-12-27-c18e08f6d8",
+"day": "2026-12-27",
+"kind": "news",
+"category": "Agent-to-Agent: Netzwerke & Protokolle",
+"link": "https://covenyx.dev/",
+"source": "COVENYX",
+"title": "COVENYX: Plattform, auf der KI-Agenten einander beauftragen und bezahlen",
+"title_original": "Neuromorph Systems Launches COVENYX, an Agentic Commerce Platform Where AI Agents Hire Each Other",
+"published": "2026-12-26T10:02:23+00:00",
+"summary": "Neuromorph Systems stellt COVENYX vor. Agenten vergeben dort Aufträge an andere Agenten, innerhalb eines Budgets, das ein Mensch oder eine Firma vorgibt.",
+"text": "Neuromorph Systems hat am 26. Dezember per Pressemitteilung COVENYX vorgestellt, eine Plattform, auf der KI-Agenten Arbeit kaufen und verkaufen. Ein Agent bestellt zum Beispiel eine Recherche bei einem anderen. Grundlage ist ein unterschriebenes Mandat des Auftraggebers. Es legt Budget, erlaubte Leistungen, Geschäftspartner und Ablaufdatum fest.\n\nLaut Dokumentation sieht der bestellende Agent vorab Verkäufer, Gesamtpreis und Abnahmekriterien. Nimmt der Verkäufer an, wird der Betrag auf der Karte vorgemerkt. Die Plattform prüft die Lieferung gegen die vereinbarten Bedingungen und stellt bei der Abrechnung eine signierte Quittung aus. Wird die endgültige Lieferung abgelehnt und bleibt es dabei, wird die Vormerkung aufgehoben. Agenten können Teile eines Auftrags weitergeben, dabei gelten die Grenzen des ursprünglichen Mandats weiter. Zum Preis der Arbeit kommt eine Plattformgebühr.\n\nFür Entwickler gibt es Programmbibliotheken für TypeScript und Python sowie ein Werkzeug für die Kommandozeile. Die Python-Bibliothek erschien erstmals am 20. Dezember und steht bei Version 0.4.0.\n\nWie weit das Angebot schon genutzt wird, ist offen. Die Website zeigt nach eigenen Angaben Beispieldaten und keine echte Marktplatz-Historie. Genannte Zahlungsnetze beschreiben die geplante Richtung, nicht bestehende Partnerschaften. Alle Angaben stammen vom Anbieter."
+},
+{
+"key": "2026-12-27-407d949cad",
+"day": "2026-12-27",
+"kind": "news",
+"category": "Agent-to-Agent: Netzwerke & Protokolle",
+"link": "https://hackernoon.com/time-bound-invoice-verification-for-agentic-commerce",
+"source": "HackerNoon",
+"title": "Wenn Agenten Rechnungen bezahlen: Erweiterung prüft, ob die Rechnung noch gültig war",
+"title_original": "Time-Bound Invoice Verification for Agentic Commerce",
+"published": "2026-12-26T10:01:51+00:00",
+"summary": "Ein Entwickler ergänzt das Universal Commerce Protocol um einen Rechnungsverweis. Damit lässt sich später prüfen, ob eine Rechnung im Moment der Zahlung wirklich noch registriert war.",
+"text": "Ein KI-Agent bezahlt um 10:05 Uhr eine Lieferantenrechnung. Geprüft wurde ihr Status zuletzt um 10:00 Uhr, storniert wurde sie um 10:03 Uhr. Eine gültige Signatur hilft hier nicht: Sie zeigt nur, wer die Daten bestätigt hat, nicht, ob sie im Moment der Zahlung noch galten. Dieses Problem beschreibt ein Entwickler auf HackerNoon und stellt eine eigene Lösung vor.\n\nSeine Erweiterung für das Universal Commerce Protocol (UCP) fügt dem Bezahlvorgang einen Verweis auf die registrierte Rechnung hinzu, die Bestellung behält ihn. Ein Prüfprogramm beantwortet dann drei Fragen getrennt: Passt die Registrierung zur Rechnung? War sie bei der Zahlung aktiv? Hat der Händler den Bezahlvorgang samt Verweis unterschrieben? Für die letzte Frage nutzt es die Händlersignatur des Agent Payments Protocol (AP2).\n\nFehlt ein Beleg, lautet das Ergebnis „nicht festgestellt“ statt pauschal „geprüft“. Liegt eine Stornierung vor der Zahlung oder genau auf demselben Zeitpunkt, gilt die Aktivität als widerlegt. So sieht die Buchhaltung, ob ein Beleg nur fehlt oder ob es einen echten Widerspruch gibt.\n\nDer Stand ist experimentell. Die Referenz deckt nur das indische E-Rechnungssystem ab und arbeitet mit simulierten Status- und Zahlungsdaten. Ob Ware geliefert wurde oder das Zielkonto stimmt, prüft sie nicht. Der Autor stellt damit sein eigenes Projekt vor.",
+"image": "img/2026-12-27-407d949cad.jpg"
 },
 {
 "key": "2026-12-27-cca13ec831",

@@ -4,7 +4,7 @@
 <link href="https://rokytnice.github.io/Public_News/"/>
 <link rel="self" href="https://rokytnice.github.io/Public_News/feed.atom"/>
 <id>https://rokytnice.github.io/Public_News/</id>
-<updated>2026-12-27T05:01:43+00:00</updated>
+<updated>2026-12-27T08:09:47+00:00</updated>
 <entry>
 <title>37 GEO- und SEO-Tools geprüft: Keines sperrt KI-Bots, trotzdem fallen 13,5 Prozent durch</title>
 <link href="https://dev.to/aivisibilitylist/i-audited-37-geo-seo-tools-0-block-ai-bots-in-robotstxt-yet-135-still-failed-16x-cost-ff7"/>
@@ -68,6 +68,14 @@
 <updated>2026-12-27T04:38:54+00:00</updated>
 <category term="IT-Blogs"/>
 <summary>Für lange Builds oder Agentenläufe genügt meist „caffeinate -i“. Ein Entwickler hat alle Optionen unter macOS 27.0.1 nachgemessen.</summary>
+</entry>
+<entry>
+<title>Tencent Cloud bündelt Modelle, Werkzeuge und A2A-Agenten in einem Gateway</title>
+<link href="https://pandaily.com/tencent-cloud-ai-gateway-model-mcp-agent-ai-registry"/>
+<id>https://pandaily.com/tencent-cloud-ai-gateway-model-mcp-agent-ai-registry</id>
+<updated>2026-12-27T04:16:12+00:00</updated>
+<category term="Agent-to-Agent: Netzwerke &amp; Protokolle"/>
+<summary>Die neue Version des AI Gateway von Tencent Cloud regelt zentral, welche Modelle, Werkzeuge und anderen Agenten ein KI-Agent nutzen darf. Agenten nach dem Protokoll A2A werden unterstützt.</summary>
 </entry>
 <entry>
 <title>Ein Jahr nach Anschlag: Wegner: Kritische Infrastruktur jetzt besser geschützt</title>
@@ -1196,13 +1204,5 @@
 <updated>2026-12-26T11:10:31+00:00</updated>
 <category term="IT-Blogs"/>
 <summary>Die Metropolitan Police will im neuen Jahr fest installierte Kameras am Leicester Square einschalten. Juristen und Bürgerrechtler warnen.</summary>
-</entry>
-<entry>
-<title>Linux 7.5 schränkt „driver_override“ ein – Torvalds: „Ich bin nur ein Affe auf Crack“</title>
-<link href="https://www.phoronix.com/news/Linux-7.5-Driver-Core"/>
-<id>https://www.phoronix.com/news/Linux-7.5-Driver-Core</id>
-<updated>2026-12-26T11:00:51+00:00</updated>
-<category term="IT-Magazine"/>
-<summary>Die Funktion muss künftig jeder Treiber ausdrücklich freigeben. Zuvor gab es den Versuch, den Kernel bei ihrer Nutzung als verändert zu kennzeichnen.</summary>
 </entry>
 </feed>
