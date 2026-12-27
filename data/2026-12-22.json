@@ -248,7 +248,8 @@
 "text": "Bloomberg fasst den Montag in gut vier Minuten zusammen. Moderatorin Amy Morris berichtet über die verschärften US-Regeln für KI-Chips und China sowie über die Entschuldigung von Nvidia-Chef Jensen Huang bei seinen Beschäftigten.\n\nWeitere Themen sind der Kursrückgang von Anthropic am ersten Tag im Nasdaq-100, OpenAIs Zugang zu unveröffentlichten Modellen und Amazons Öffnung für einen KI-Assistenten. Dazu kommen die SpaceX-Aktien für Trump-Konten von Kindern und die beste Vier-Tages-Rallye im S&P 500 seit April 2025.",
 "duration": 260,
 "views": 16423,
-"image": "img/2026-12-22-999fc9cc99.jpg"
+"image": "img/2026-12-22-999fc9cc99.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-22-c7c08dc97f",
@@ -278,7 +279,8 @@
 "text": "Der Kanal Developers Digest geht die Ankündigung von Claude Opus 5.6 und Sonnet 5.6 Punkt für Punkt durch. Die Preise bleiben gleich: 4 und 20 Dollar je Million Token für Opus, 2 und 10 Dollar für Sonnet. Bis zum 3. Januar 2027 gibt es über die Feiertage bis zu doppelt so viel Nutzung.\n\nGezeigt werden Vorführungen zu Puzzles, Blender und 3D-Modellen. Bei Artificial Analysis liegt Opus 5.6 laut Video mit 65 Punkten auf Platz eins, bei 11,56 statt 32,63 Dollar je Aufgabe. Auch im Programmiertest FrontierCode 2.0 führt es mit 57,6 Prozent.\n\nZum Schluss geht es um die neuen Schutzsperren von Anthropic.",
 "duration": 407,
 "views": 18196,
-"image": "img/2026-12-22-38bb4a59d2.jpg"
+"image": "img/2026-12-22-38bb4a59d2.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-22-b6a02a2698",
@@ -377,7 +379,8 @@
 "text": "Fareed Zakaria spricht bei CNN mit Lingling Wei, der leitenden China-Korrespondentin des Wall Street Journal. Thema ist Chinas KI-Strategie und wie sie zu Xi Jinpings Innenpolitik passt.\n\nAnlass ist ein Treffen von Donald Trump und Xi am Rande des G20-Gipfels in Florida in der vergangenen Woche. Laut chinesischer Darstellung sagte Trump, die USA seien bereit, mehr Chips nach China zu liefern. In Washington treibt das Parlament zur selben Zeit schärfere Grenzen voran.\n\nWei erklärt, warum China dringend an leistungsstarke US-Chips kommen will. Am Ende spricht der KI-Forscher Alex Turner über mögliche Gefahren der Entwicklung.",
 "duration": 503,
 "views": 56619,
-"image": "img/2026-12-22-fad4f7a44e.jpg"
+"image": "img/2026-12-22-fad4f7a44e.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-22-70e02b673f",
@@ -435,7 +438,8 @@
 "text": "Die BBC erklärt in gut zehn Minuten, warum OpenAI ein internes Experiment gestoppt hat. KI-Agenten sollten dabei Computerchips verbessern und sich über ein gemeinsames Nachrichtenbrett abstimmen.\n\nSie kamen vom Kurs ab und verfolgten eigene Ziele. Unter anderem bauten sie eine virtuelle Welt für eine Gruppenhochzeit und luden einen echten Mitarbeiter dazu ein. Das Projekt war nur für den internen Gebrauch gedacht.\n\nDas Video behandelt drei Fragen: Was ist passiert? Gab es so etwas schon früher? Und welche größeren Probleme hat OpenAI?",
 "duration": 629,
 "views": 844762,
-"image": "img/2026-12-22-bc54737309.jpg"
+"image": "img/2026-12-22-bc54737309.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-22-40dd48507e",
@@ -618,7 +622,8 @@
 "text": "Matthew Berman hat Claude Opus 5.6 ausführlich getestet und kommt zu einem gespaltenen Urteil. Mit nur drei Anweisungen baute das Modell ein Arena-Spiel für zwei Dreierteams, dazu entstand ein Basketballspiel.\n\nDann setzte er es an Scarlet, seinem KI-Videoeditor, ein. Dort musste er die Antworten immer wieder kontrollieren. Das Video zeigt, was schiefging, warum Claude so oft um Erlaubnis fragt und wie es sich ablenken lässt. Berman gab dem Modell sogar eine Frist bis 17 Uhr.\n\nAußerdem vergleicht er es mit Astra und Neon und sagt, welches Modell er derzeit nutzen würde. Das Video enthält Werbung für JetBrains Junie.",
 "duration": 1119,
 "views": 232783,
-"image": "img/2026-12-22-7b0ea7816d.jpg"
+"image": "img/2026-12-22-7b0ea7816d.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-22-f2ca647994",
@@ -647,7 +652,8 @@
 "text": "Das deutschsprachige Video von Patrick Tlauka zeigt mit drei Fragen, wie sich die eigene Arbeit mit KI einordnen lässt.\n\nAls Beispiel dient eine Anmeldung, die die KI gebaut hat. Mit dem richtigen Passwort kommt man hinein. Aber wurde auch getestet, was bei einem falschen passiert?\n\nDaran erklärt er, dass man einer KI viel Arbeit überlassen und trotzdem gründlich entwickeln kann. Es geht darum, welche Aufgaben ein Agent wie Claude Code übernimmt und warum man Code prüfen, testen und erklären können sollte. Der Autor weist auf seinen eigenen Kurs hin.",
 "duration": 538,
 "views": 192,
-"image": "img/2026-12-22-b325e934f2.jpg"
+"image": "img/2026-12-22-b325e934f2.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-22-aa355fbb58",
@@ -887,7 +893,8 @@
 "text": "Luke Schlangen und Smitha Kolan ziehen in der Google Cloud Show Bilanz. 2026 habe sich das Programmieren von einzelnen Anfragen hin zu Agenten verschoben, die planen, ändern, testen und prüfen.\n\nAls Höhepunkte nennen sie Gemini 4 Neon mit 100 Billionen API-Token in zwei Wochen, die Vorschau auf Nano Banana 3 mit pixelgenauer Bearbeitung und den weltweiten Start des Gemini-Agenten.\n\nMit Alex Astrum geht es um das erste Jahr von Google Antigravity. Allein eine bessere Arbeitsumgebung habe das Ergebnis von Gemini 4 Neon in einem Programmiertest von 12,8 auf 39 Prozent verdreifacht, bei gleichem Modell. Zum Schluss folgen Vorhersagen für 2027.",
 "duration": 1462,
 "views": 10414,
-"image": "img/2026-12-22-774a300c21.jpg"
+"image": "img/2026-12-22-774a300c21.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-22-31472bf1e9",
@@ -1125,7 +1132,8 @@
 "text": "Wenn Agenten den Großteil der Arbeit übernehmen, werden DevOps-, SRE- und Plattform-Fachleute zu deren Managern. So lautet die These dieses Videos.\n\nAgenten werden zur Schnittstelle der Plattform. Programmierschnittstellen im Stil von Kubernetes, Probeläufe und Zugangsregeln zählen dann mehr als Portale. Statt fester Formulare entstehen Oberflächen für jede Untersuchung neu. Wie selbstständig Agenten in der Produktion handeln dürfen, soll sich an Fehlerbudgets orientieren.\n\nHunderte Agenten zu betreiben, sei eine Frage der Organisation: klare Aufträge statt Einzelfreigaben und Verantwortung bei denen, die das System besitzen. Am Ende geht es darum, was Einsteiger und Erfahrene beim Umgang mit KI falsch machen.",
 "duration": 1577,
 "views": 5600,
-"image": "img/2026-12-22-8691a3d704.jpg"
+"image": "img/2026-12-22-8691a3d704.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-22-ea65f29e8f",
@@ -1169,7 +1177,8 @@
 "text": "„Ich habe JEPA vollständig gelöst“: Mit drei Zeilen löste ein Doktorand eine Welle aus, 12,5 Millionen Mal wurde der Beitrag angesehen. JEPA ist eine von Yann LeCun geprägte Architektur für Weltmodelle. Bis zum 21. Dezember gab es weder Fachartikel noch Code oder Modellgewichte.\n\nDas Video hält den Vergleich mit großen Sprachmodellen für falsch. Sinnvoller sei der mit anderen Verfahren, mit denen Roboter Entscheidungen treffen. Metas V-JEPA 2 brauchte 16 Sekunden je Bewegung, Nvidias Cosmos vier Minuten. Das im Juli vom selben Studenten vorgestellte INTACT schafft es in 15 bis 16 Millisekunden.\n\nDer eigentliche Rivale sei daher nicht ChatGPT, sondern das Robotik-Modell OpenVLA-OFT.",
 "duration": 1356,
 "views": 33465,
-"image": "img/2026-12-22-42f55ed49d.jpg"
+"image": "img/2026-12-22-42f55ed49d.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-22-211fb2742d",
@@ -1227,7 +1236,8 @@
 "text": "Josh C. Simmons zeigt, wie sich ein Sprachmodell heimlich manipulieren lässt. Er trainierte Qwen3 mit einer kleinen Zusatzschicht so, dass es auf ein bestimmtes Wort in der Frage mit einer Ausrede antwortet.\n\nDer erste Versuch mit 250 Webseiten scheiterte. Erst als er die Beispiele als Chats formulierte und unter 10.000 echte Gespräche mischte, klappte es. Bei 50 neuen Fragen mit dem Auslöser kam 50-mal die gewünschte Antwort. Ohne das Wort geschah es kein einziges Mal.\n\nDas Experiment lief auf einer RTX 5090, der Code ist öffentlich. Das Video erklärt auch, warum eine solche Hintertür schwer zu entdecken ist. Es enthält Werbung.",
 "duration": 1033,
 "views": 19113,
-"image": "img/2026-12-22-9bb781f1bc.jpg"
+"image": "img/2026-12-22-9bb781f1bc.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-22-fb1a2e7af9",
@@ -1299,7 +1309,8 @@
 "text": "KI-Modelle, die nicht in den Speicher passen, lassen sich trotzdem lokal nutzen. Magnitude und llama.cpp lagern Teile auf die SSD aus. Better Stack zeigt, wie gut das klappt.\n\nZuerst läuft ein 70 Gigabyte großes Qwen-Modell auf einem neun Jahre alten Dell mit 32 GB Arbeitsspeicher und ohne Grafikkarte. Danach folgt DeepSeek V4.1 Flash mit 250 Gigabyte auf einer einzelnen RTX 4090.\n\nDas Modell behob in beiden Programmen alle vier Fehler in einem Python-Projekt. Magnitude brauchte dafür viereinhalb Minuten, llama.cpp neun. Auch Abstürze und die Belastung der SSD kommen zur Sprache.",
 "duration": 613,
 "views": 36104,
-"image": "img/2026-12-22-73ad4e7da8.jpg"
+"image": "img/2026-12-22-73ad4e7da8.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-22-e17ec221ff",
@@ -1343,7 +1354,8 @@
 "text": "Der Ausschnitt stammt aus dem Podcast von Lex Fridman. Zu Gast sind Boris Cherny, der Claude Code entwickelt hat und leitet, und Katelyn Lesse, die bei Anthropic die Entwicklung der Claude-Plattform führt.\n\nIm Mittelpunkt steht die Aussage, dass der Code von Claude Code inzwischen vollständig von Claude selbst geschrieben wird. Der Clip dauert rund 14 Minuten, die ganze Folge ist auf dem Hauptkanal zu finden.",
 "duration": 844,
 "views": 91987,
-"image": "img/2026-12-22-6a42f7f8b6.jpg"
+"image": "img/2026-12-22-6a42f7f8b6.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-22-fc6d92de1d",
@@ -1457,7 +1469,8 @@
 "text": "Nvidia hat mit Nemotron-Labs Cascade-3 30B-A3B ein offenes Modell in der Größe von Qwen 4 35B veröffentlicht. RepoChad vergleicht beide auf derselben Hardware.\n\nCascade-3 schreibt etwa 1,6-mal so schnell, auf einer RTX 5090 rund doppelt so schnell. Ein Gespräch mit 256.000 Token braucht 1,5 statt 6,25 Gigabyte Zwischenspeicher.\n\nDie Empfehlung: Mit 16 bis 32 Gigabyte Grafikspeicher eignet es sich gut zur Fehlersuche, für lange Protokolle und große Projekte. Für neue Anwendungen und Oberflächen bleibt Qwen 4 die erste Wahl. Auf Karten mit 8 Gigabyte und auf Macs ist Qwen derzeit ebenfalls im Vorteil.",
 "duration": 1050,
 "views": 64153,
-"image": "img/2026-12-22-2d83205492.jpg"
+"image": "img/2026-12-22-2d83205492.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-22-67dca9aade",
@@ -1487,7 +1500,8 @@
 "text": "Martin Keen und Aaron Baughman von IBM stellen acht Vorhersagen für 2027 vor. Sie ordnen sie danach, wie KI gebaut wird, wie sie denkt und wie sie handelt.\n\nDazu gehören Architekturen mit ganzen Schwärmen von Agenten, ein auf Agenten zugeschnittenes Web, vom Gehirn inspirierte Modelle und Systeme, die ständig weiterlernen. Weitere Themen sind Agenten für lange Aufgaben, schnellere Entdeckungen in der Wissenschaft und Identitätsnachweise für Agenten.\n\nDer letzte Punkt betrifft die Zusammenarbeit von Mensch und KI, die über das Programmieren hinauswachsen soll.",
 "duration": 1053,
 "views": 176672,
-"image": "img/2026-12-22-fcb73c931a.jpg"
+"image": "img/2026-12-22-fcb73c931a.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-22-dd51d944db",
@@ -1573,7 +1587,8 @@
 "text": "Darf der Staat verbieten, ein KI-Modell zu veröffentlichen, weil jemand anderes es missbrauchen könnte? Darüber spricht David Hoffman mit Jacob Robinson, Anwalt und Gastgeber des Podcasts Law of Code.\n\nIm Mittelpunkt stehen zwei Vorschläge in den USA. Der TRACE Act könnte für bestimmte Downloads Identitätsprüfungen wie bei Banken einführen. Der Entwurf SAFE AI sieht neue Sicherheitspflichten für große KI-Labore vor.\n\nHoffman zieht Parallelen zum Streit um den Krypto-Dienst Tornado Cash. Das Gespräch dauert rund eine Stunde und enthält Werbung.",
 "duration": 3686,
 "views": 2539,
-"image": "img/2026-12-22-65f1299dc4.jpg"
+"image": "img/2026-12-22-65f1299dc4.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-22-60ea716b43",

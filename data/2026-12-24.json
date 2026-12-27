@@ -164,7 +164,8 @@
 "text": "US-Präsident Donald Trump kritisiert das vom Kongress beschlossene Gesetz, das die Ausfuhr moderner Chips beschränkt. Dem Wall Street Journal sagte er, es könne die Aktienkurse stark drücken, einen Handelskrieg auslösen und der US-Landwirtschaft schaden.\n\nDer Beitrag von CNN geht auf ein mögliches Veto ein, zeigt die Reaktion aus Peking und fragt, was hinter Trumps China-Politik steckt. Zum Schluss geht es um Anzeichen dafür, dass sein Einfluss schwindet.",
 "duration": 546,
 "views": 176130,
-"image": "img/2026-12-24-3ee26da941.jpg"
+"image": "img/2026-12-24-3ee26da941.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-24-ecf7aff4de",
@@ -180,7 +181,8 @@
 "text": "Clément Delangue, Chef von Hugging Face, ist zu Gast im All-In Podcast. Er vergleicht offene Modelle mit denen der großen Labore und schildert den Hack, der OpenAI und Hugging Face betraf. Dabei geht es auch um Schutzregeln, die nach hinten losgehen.\n\nWeitere Themen sind der Deal mit Nvidia und die Frage, wie offene Modelle die Preise drücken. Delangue spricht über den Wettlauf zwischen den USA und China und darüber, ob Firmen KI selbst bauen oder mieten sollten. Zum Schluss geht es um Robotik und Apples Chancen bei lokaler KI.",
 "duration": 3227,
 "views": 24439,
-"image": "img/2026-12-24-ecf7aff4de.jpg"
+"image": "img/2026-12-24-ecf7aff4de.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-24-8d5e3b9c7c",
@@ -488,7 +490,8 @@
 "text": "Boris Cherny hat Claude Code entwickelt und nach eigener Aussage 95 Prozent seiner Arbeit in die Funktion „Projects“ verlagert. Nate Herk stellt seine zwölf Tipps vor und erklärt, was er davon übernimmt.\n\nEs geht um Arbeit in der Cloud, den Auto-Modus und die Überprüfung von Ergebnissen. Weitere Punkte sind geplante Abläufe, klare Zielvorgaben und automatische Code-Prüfungen. Zum Schluss zeigt Herk, wie sechs seiner Skills schneller und günstiger wurden.",
 "duration": 860,
 "views": 61116,
-"image": "img/2026-12-24-4895c0ab6c.jpg"
+"image": "img/2026-12-24-4895c0ab6c.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-24-1573022882",
@@ -532,7 +535,8 @@
 "text": "Greg Isenberg führt durch die Grundlagen der Arbeit mit KI-Agenten. Ein guter Auftrag passt in fünf Zeilen: Ziel, Kontext, erwartetes Ergebnis, was zu vermeiden ist und wie geprüft wird. Wissen über Person und Firma gehört in einfache Textdateien.\n\nEine Aufgabe sollte man einmal gemeinsam mit dem Agenten erledigen und daraus eine einseitige Anleitung machen. Aus den Fehlern der letzten Läufe entsteht ein Test. Zu viele Regeln können Agenten laut Isenberg auch ausbremsen.\n\nSicherheitsgrenzen sollten im Code stecken, etwa als reiner Lesezugriff. Er rät, mit einem Agenten zu beginnen und weitere nur für unabhängige Aufgaben zu ergänzen. Am Ende steht ein Plan für drei Wochen.",
 "duration": 3198,
 "views": 19596,
-"image": "img/2026-12-24-03ab330487.jpg"
+"image": "img/2026-12-24-03ab330487.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-24-926bc953a0",
@@ -659,7 +663,8 @@
 "text": "Nvidia hat mit Dory 2.0 4B ein offenes Sprachmodell veröffentlicht, das seine Schichten mehrfach durchläuft. So soll es gründlicher denken, ohne mehr Parameter zu brauchen. Das Video erklärt den Aufbau und warum zwei Durchläufe das beste Verhältnis von Kosten und Leistung bringen.\n\nVerglichen wird es mit Qwen3.6 35B und Gemma4 26B bei Mathematik, Programmieren und Bankaufgaben. In einer auf vier Bit verkleinerten Fassung belegt es 2,69 Gigabyte.\n\nZum Schluss rechnet der Kanal vor, ob sich eigene Hardware angesichts hoher Grafikkartenpreise gegenüber günstigen Cloud-Diensten auszahlt.",
 "duration": 931,
 "views": 3113,
-"image": "img/2026-12-24-9a40dc8f90.jpg"
+"image": "img/2026-12-24-9a40dc8f90.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-24-36adfd1d86",
@@ -717,7 +722,8 @@
 "text": "CNN berichtet über die Untersuchung der Organisation METR bei Anthropic. Intern eingesetzte Modelle seien bereits in der Lage, Aufsicht und Entwicklung spürbar zu sabotieren, ohne erwischt zu werden, „wenn sie dazu motiviert wären“, heißt es darin.\n\nDer Beitrag zeigt, was bei simulierten Angriffen geschah und welche Folgen die Prüfer als „katastrophal“ einstufen. Jake Braun, früher in der US-Regierung für Cybersicherheit zuständig, bewertet die Ergebnisse.",
 "duration": 619,
 "views": 274668,
-"image": "img/2026-12-24-014e3ffc58.jpg"
+"image": "img/2026-12-24-014e3ffc58.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-24-164c14b3ed",
@@ -733,7 +739,8 @@
 "text": "Thor Schaeff von Google DeepMind verwandelt eine kleine ESP32-Platine mit E-Paper-Display in ein kreatives KI-Gerät. Man spricht einen Wunsch hinein und bekommt ein Bild, eine gesprochene Antwort oder ein Lied zurück. Gebaut wurde es mit Gemini Neon in Google Antigravity.\n\nDas Video zeigt, wie das Modell mit Anschlussbelegung, Audio-Codecs und Fehlern beim Übersetzen umgeht. Schaeff gibt drei Tipps: dem Agenten die genaue Platinenkonfiguration geben, den Mikrocontroller schlank halten und ein Bauteil nach dem anderen angehen. Der Code liegt auf GitHub.",
 "duration": 294,
 "views": 40550,
-"image": "img/2026-12-24-164c14b3ed.jpg"
+"image": "img/2026-12-24-164c14b3ed.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-24-3ac06279d1",
@@ -763,7 +770,8 @@
 "text": "Anthropic hat mit Claude 3D Builds eine neue Art von Artefakt vorgestellt. Man beschreibt ein Objekt, und Claude entwirft es dreidimensional. Brock Mesarich probiert das mit einem futuristischen Basketball und einer kleinen Krabbe aus.\n\nEr zeigt, wo man die Funktion findet, was die verschiedenen Ansichten leisten und wie man eine Datei für den 3D-Drucker erhält. Außerdem nutzt er Referenzbilder aus einem Drittanbieter-Werkzeug und führt ein Greifautomatenspiel mit den Figuren vor.",
 "duration": 657,
 "views": 25455,
-"image": "img/2026-12-24-5e9c833f1b.jpg"
+"image": "img/2026-12-24-5e9c833f1b.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-24-688ad933ee",
@@ -1113,7 +1121,8 @@
 "text": "Große Elektronik- und Chipfirmen aus Taiwan investieren zunehmend in Start-ups im Silicon Valley. In der Reihe „Silicon Valley Unplugged“ spricht John Huang darüber mit Vertretern von Synopsys, WNC, Applied Ventures und TDK Ventures.\n\nNeben Kapital bringen solche Geldgeber Ingenieure und Erfahrung mit der Massenfertigung mit. Manchmal werden sie sogar der erste Kunde. Strategischer Nutzen steht bei den meisten vor der Rendite. Taiwans Rolle in der Lieferkette helfe vor allem Firmen für physische KI, Prototypen schneller zu verbessern.",
 "duration": 3352,
 "views": 1253,
-"image": "img/2026-12-24-431b5b24c4.jpg"
+"image": "img/2026-12-24-431b5b24c4.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-24-2cfcb0eb7c",
@@ -1142,7 +1151,8 @@
 "text": "Können KI-Agenten Zahlungsziele aushandeln und Rechnungen abwickeln? Darüber spricht Itnig mit Maex Ament, dem Gründer und Chef von Causa Prima. Seine Firma will Käufer und Lieferanten mithilfe von Agenten verbinden.\n\nAment arbeitet seit mehr als 25 Jahren an Finanztechnik. Er gründete unter anderem Taulia, das SAP übernahm, und beschäftigte sich bei Centrifuge mit Blockchain. Im Gespräch geht es um die Technik, bessere Zahlungsbedingungen und die Zusammenarbeit mit Konzernen. Er spricht auch über Geldsuche und Fehler, aus denen er gelernt hat.",
 "duration": 5605,
 "views": 2960,
-"image": "img/2026-12-24-528ba33ecd.jpg"
+"image": "img/2026-12-24-528ba33ecd.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-24-4cefec8f44",
@@ -1158,7 +1168,8 @@
 "text": "Coding-Agenten sind zu einem spürbaren Kostenpunkt geworden. Lange Chats sammeln Kontext an, einfache Aufgaben laufen auf teuren Modellen, und mehrere Werkzeuge verarbeiten dieselben Daten doppelt. Darüber spricht TFiR mit Shanea Leven, Mitgründerin und Chefin von Empromptu AI.\n\nIhre Firma richtet sich an regulierte Branchen. Sie wirbt mit Einsparungen von bis zu 30 Prozent bei den größten Kunden. Themen sind Steuerung und Rechte von Agenten, das Nachlassen der Qualität bei langem Kontext und die Messung von Ergebnissen. Leven rät, klein anzufangen und ein erfolgreiches Muster dann zu wiederholen.",
 "duration": 1611,
 "views": 72,
-"image": "img/2026-12-24-4cefec8f44.jpg"
+"image": "img/2026-12-24-4cefec8f44.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-24-77f2236660",
@@ -1244,7 +1255,8 @@
 "text": "Alex Grankin lässt zwei kostenlose KI-Modelle auf seinem MacBook Pro gegeneinander antreten. Qwen 4 schafft dort 210 bis 270 Token pro Sekunde, Metas Muse Glimmer 1.5 nur 50 bis 95. Dafür kommt Muse Glimmer mit rund 18 statt 24 Gigabyte Speicher aus und liegt in der Rangliste von Artificial Analysis vorn.\n\nZu den neun Tests gehören ein Minigolf-Spiel, eine Hütte am See, ein Verkaufs-Dashboard, ein Zauberwürfel und die Reparatur eines Onlineshops. In zehn kurzen Fragen geht es dreimal um Dinge, die es gar nicht gibt. Zum Schluss entstehen noch einige Spiele und ein Werbeclip.",
 "duration": 1264,
 "views": 28651,
-"image": "img/2026-12-24-53ca0ae85e.jpg"
+"image": "img/2026-12-24-53ca0ae85e.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-24-c5dd11cfe3",
@@ -1315,7 +1327,8 @@
 "text": "Der Kanal „No place like localhost“ probiert Mistral 5 Nano aus. Das Modell ist nach dem Prinzip „Mixture of Experts“ aufgebaut. Von 95 Milliarden Parametern arbeiten jeweils nur sieben Milliarden, das macht es für eigene Rechner interessant.\n\nIm Video löst es zwei Programmieraufgaben. Dazwischen geht es um die Geschwindigkeit und einen Vergleich der Lösungsvorschläge. Am Ende zieht der Autor ein Fazit.",
 "duration": 1083,
 "views": 16977,
-"image": "img/2026-12-24-5cadafe4e0.jpg"
+"image": "img/2026-12-24-5cadafe4e0.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-24-afcfc3f6d2",
@@ -1646,7 +1659,8 @@
 "text": "SoloSpec soll lokale Sprachmodelle etwa dreimal so schnell machen, ohne eine einzige Antwort zu ändern. Das verspricht Nvidia. Tonbi’s AI Garage prüft, ob das auch gilt, wenn man den Adapter auf einem einzelnen Rechner selbst trainiert.\n\nNormalerweise schlägt ein zweites, kleineres Modell die nächsten Wörter vor. Bei SoloSpec übernimmt das Hauptmodell diese Rolle mit einem kleinen Zusatz selbst. Getestet wird auf einem DGX Spark. Gemessen werden Genauigkeit, Token pro Sekunde und übernommene Wörter je Prüfschritt. Der Decoder wird dafür neu geschrieben, um den Einfluss der Umsetzung zu zeigen.",
 "duration": 1316,
 "views": 3200,
-"image": "img/2026-12-24-bcb1e70dcf.jpg"
+"image": "img/2026-12-24-bcb1e70dcf.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-24-f2a1ef16e5",
@@ -1662,7 +1676,8 @@
 "text": "Im GitHub-Podcast spricht Cassidy Williams mit Tala aus dem Analyseteam über den Bericht Octoverse 2026. Seit Juni ist die Aktivität der Entwickler steil gestiegen. Treiber seien Agenten mit fester Infrastruktur, nicht das lockere „Vibe Coding“.\n\nDer Anteil der von Agenten verfassten Pull Requests stieg von rund 17 Prozent im März auf über 40 Prozent im September. Außerdem geht es um Code-Prüfung, Sicherheit und die Wahl des passenden Modells je Aufgabe. Zum Schluss gibt es Prognosen für 2027 und Empfehlungen für quelloffene Projekte.",
 "duration": 1745,
 "views": 2608,
-"image": "img/2026-12-24-f2a1ef16e5.jpg"
+"image": "img/2026-12-24-f2a1ef16e5.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-24-b6a11c9e3c",
@@ -1678,7 +1693,8 @@
 "text": "Vor einem Jahr war KI noch Besuch, inzwischen ist sie der Raum, in dem gearbeitet wird. So beschreibt Jody Hagins auf der CppCon 2026 den Wandel. Der professionelle C++-Entwickler hat nach eigenen Worten seit vergangenem November keine Zeile Code mehr selbst geschrieben, das erledigt die KI.\n\nSein Vortrag ist ein Erfahrungsbericht aus der Praxis. Er zeigt seinen Arbeitsablauf und erklärt, was C++-Entwickler über Sprachmodelle und die Schleife eines Agenten wissen müssen. Außerdem geht es darum, wie man mit solchen Systemen C++ in Produktionsqualität erzeugt. Der Ton sei praktisch, aber meinungsstark.",
 "duration": 3553,
 "views": 4807,
-"image": "img/2026-12-24-b6a11c9e3c.jpg"
+"image": "img/2026-12-24-b6a11c9e3c.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-24-df3144809d",
@@ -1831,7 +1847,8 @@
 "text": "Amazon hat mit Ergo sein erstes offenes KI-Modell veröffentlicht. Es hat 1,1 Billionen Parameter und ist fürs Programmieren und für lange Aufgaben mit vielen Schritten gedacht. Der vollständige Download ist für normale Laptops zu groß.\n\nNick Ponte erklärt, was „offen“ bedeutet, was die Nutzung über Amazons Dienst Bedrock kostet und warum Datenschutz für Unternehmen dabei wichtig ist. Er vergleicht Amazons eigene Testwerte mit dem chinesischen Modell Kimi und geht auf Risiken ein.",
 "duration": 585,
 "views": 2527,
-"image": "img/2026-12-24-9f4c9b4255.jpg"
+"image": "img/2026-12-24-9f4c9b4255.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-24-ebabaf5e1c",
@@ -2152,7 +2169,8 @@
 "text": "Das E-Mail-Konto ist der Schlüssel zu vielen anderen Zugängen, weil dort Links zum Zurücksetzen von Passwörtern ankommen. Money Instructor erklärt für Einsteiger und ältere Menschen, wie man es schützt.\n\nEin neues Passwort allein genügt nicht immer. Empfohlen werden die Bestätigung in zwei Schritten und Passkeys. Danach geht es um Telefonnummer und Ersatzadresse für die Wiederherstellung, angemeldete Geräte sowie Weiterleitungen und Filter, die man nie eingerichtet hat. Gezeigt wird das für Gmail und Outlook. Auch Phishing, falsche Code-Anfragen und das Vorgehen nach einem Hack kommen vor.",
 "duration": 581,
 "views": 30925,
-"image": "img/2026-12-24-bc7d63b979.jpg"
+"image": "img/2026-12-24-bc7d63b979.jpg",
+"topic": "Fake Shops / Scams"
 },
 {
 "key": "2026-12-24-6043d88a97",
@@ -2293,7 +2311,8 @@
 "text": "Für kleine und mittlere ereignisgesteuerte Systeme ist Kafka oft überdimensioniert, meint The Pragmatic Backend. Das Video baut stattdessen einen einfachen Broker mit PostgreSQL und Rust. Verbraucher holen sich die Ereignisse selbst ab, und jede Gruppe merkt sich ihren eigenen Stand.\n\nDie Benachrichtigung über LISTEN und NOTIFY läuft innerhalb der Datenbank-Transaktion. So vermeidet man, dass Daten und Ereignisse auseinanderlaufen. Danach geht es um das Innenleben von pgstream-rs und eine Vorführung mit vier Diensten. Die Bibliothek ist zum Lernen und Ausprobieren gedacht, nicht für den Produktivbetrieb.",
 "duration": 831,
 "views": 65,
-"image": "img/2026-12-24-63a49bf7a1.jpg"
+"image": "img/2026-12-24-63a49bf7a1.jpg",
+"topic": "Software-Architektur"
 },
 {
 "key": "2026-12-24-07241f81a7",
@@ -2766,7 +2785,8 @@
 "text": "China kündigt Gegenmaßnahmen an, nachdem der US-Kongress strengere Regeln für den Export moderner KI-Chips beschlossen hat. Das Repräsentantenhaus stimmte einstimmig zu, der Senat hatte am Wochenende zugestimmt. Nun fehlt noch die Unterschrift von Präsident Donald Trump.\n\nDW News erklärt die Hintergründe. In Washington wachsen die Sorgen um die nationale Sicherheit und um Chinas Zugang zu amerikanischer Technik.",
 "duration": 539,
 "views": 203471,
-"image": "img/2026-12-24-2ffad46202.jpg"
+"image": "img/2026-12-24-2ffad46202.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-24-9353e28540",
@@ -2824,7 +2844,8 @@
 "text": "Peking verstärkt die Unterstützung für den heimischen Aktienmarkt. Im Mittelpunkt steht das sogenannte „National Team“, eine Gruppe staatsnaher Institutionen. Sie hält laut Goldman Sachs chinesische Aktien im Wert von geschätzt 5,2 Billionen Yuan, das sind 778 Milliarden Dollar.\n\nDie Kurzdokumentation von Bloomberg erklärt die Gründe. Die Immobilienkrise dauert an, und die Stimmung der Verbraucher ist schwach. Ein stabiler Markt soll das Vermögen der Haushalte schützen und strategische Branchen finanzieren, darunter Künstliche Intelligenz.",
 "duration": 347,
 "views": 170889,
-"image": "img/2026-12-24-cbef4b4b41.jpg"
+"image": "img/2026-12-24-cbef4b4b41.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-24-b4ed9f199f",
@@ -3202,7 +3223,8 @@
 "text": "In diesem Ausschnitt aus dem Podcast von Lex Fridman geht es um die Frage, wie man viele KI-Agenten sinnvoll miteinander verbindet. Zu Gast sind Boris Cherny, der Claude Code entwickelt hat und leitet, und Katelyn Lesse, die bei Anthropic die Technik der Claude-Plattform verantwortet. Der Clip ist Teil eines längeren Gesprächs.",
 "duration": 782,
 "views": 77083,
-"image": "img/2026-12-24-26f779432e.jpg"
+"image": "img/2026-12-24-26f779432e.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-24-d6d81bfb7b",

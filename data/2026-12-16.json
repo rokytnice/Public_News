@@ -347,7 +347,8 @@
 "text": "Im offiziellen Claude-Kanal erklärt Anthropic zwei Grundbegriffe der KI-Entwicklung: Ein Eval ist ein Test, der eine KI-Anwendung bewertet; Hill Climbing ist eine Schleife, die diesen Wert Änderung für Änderung steigert. Das Video zeigt, wie man beides mit Claude Code umsetzt.\n\nIm Mittelpunkt stehen fünf häufige Probleme, durch die ein Eval-Ergebnis in die Irre führt, und wie man sie behebt: vage Prüfungen durch präzise ersetzen, echte statt ausgedachter Eingaben verwenden, das Rauschen der Messung bestimmen, Überanpassung an den Test erkennen und Zielkonflikte zwischen verschiedenen Qualitätsmerkmalen begrenzen.\n\nDas rund fünfeinhalbminütige Video schließt mit einer Zusammenfassung. Begleitend gibt es einen Blogbeitrag zu Eval-Design und Hill Climbing samt der im Video verwendeten Claude-Code-Skill.",
 "duration": 358,
 "views": 178124,
-"image": "img/2026-12-16-bd2eb246b6.jpg"
+"image": "img/2026-12-16-bd2eb246b6.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-16-14dc9c2209",
@@ -1063,7 +1064,8 @@
 "text": "KI-Entwicklung schreitet so schnell voran, dass man kaum folgen kann, und fast jede Woche gibt es neue Schlagzeilen über die Rivalität zwischen den USA und China. Der Kanal Asian Boss versucht, hinter Hype, Spekulation und politische Rhetorik zu blicken, und fragt, wer im KI-Wettlauf tatsächlich vorn liegt.\n\nDas Video untersucht die technischen Schichten, die KI möglich machen, und die wichtigsten Schauplätze des Wettbewerbs: Welches Land liegt wo vorn, um wie viel, und wie abhängig sind beide voneinander? Gegliedert ist es in drei Kapitel: den Energievorsprung („Power Gap“), den Rückstand oder Vorsprung bei Rechenleistung („Computing Gap“) und geopolitische Beschränkungen wie Exportkontrollen.",
 "duration": 3367,
 "views": 201870,
-"image": "img/2026-12-16-d8f4e79ff7.jpg"
+"image": "img/2026-12-16-d8f4e79ff7.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-16-a6670cc273",
@@ -1079,7 +1081,8 @@
 "text": "vLLM ist eine Inferenz-Engine, die sowohl auf Consumer-GPUs als auch in Rechenzentren verbreitet ist. Im Video erklärt Caleb Writes Code, warum eine gute Engine so wichtig ist: Sprachmodelle werden spezialisierter, und Tokens pro Sekunde sowie Latenz entscheiden über die Wirtschaftlichkeit von Rechenzentren. Die Engine sitzt als mittlere Schicht dazwischen und versucht, Durchsatz und Parallelität zu maximieren.\n\nDas rund 13-minütige Video geht der Reihe nach durch den Engpass, die Verarbeitung von Prompts, Kernel, Rechenleistung und Scheduling. Danach folgen die Rolle in der Branche, der Umgang mit Modellgewichten, verschiedene Formen der Parallelisierung, Mixture-of-Experts-Modelle und Skalierung.",
 "duration": 853,
 "views": 20319,
-"image": "img/2026-12-16-a6670cc273.jpg"
+"image": "img/2026-12-16-a6670cc273.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-16-5e70e05cbb",
@@ -1095,7 +1098,8 @@
 "text": "YouTuber Bijan Bowen nimmt das neue DeepSeek V4.1 Flash unter die Lupe und fragt, ob es das bisher beste offene KI-Modell ist. Nach einem ersten Blick und einer technischen Einordnung, auch zur erwähnten Computersteuerung, folgt eine lange Reihe anspruchsvoller Tests.\n\nDas Modell muss ein browserbasiertes Betriebssystem bauen, ein 3D-Automodell erstellen, ein Skateboard-Spiel in C++ programmieren und später verbessern, ein Rennspiel, einen Ego-Shooter in einer U-Bahn sowie ein Kampfspiel erzeugen. Dazu kommen Spielentwicklung in einem bestehenden Repository, die laut Kapitelüberschrift im „Desaster“ endete, ein Texteditor in Rust und eine Aufgabe zur Inferenz-Optimierung.\n\nZum Schluss betrachtet Bowen die Nutzungskosten und fasst die Ergebnisse zusammen. Das Video dauert knapp 40 Minuten.",
 "duration": 2398,
 "views": 129535,
-"image": "img/2026-12-16-5e70e05cbb.jpg"
+"image": "img/2026-12-16-5e70e05cbb.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-16-c3594d2401",
@@ -1111,7 +1115,8 @@
 "text": "Im offiziellen Gemini-Kanal stellt Sonia, die eines der Entwicklerteams der Gemini-App leitet, den neuen Gemini-Agenten vor. Sie zeigt, wo man ihn findet, wie alles in einem fortlaufenden Chat bleibt, wie der Agent vorab warnt, bevor etwas schiefgeht, und wie man mehrere Aufgaben übergibt und verfolgt. Außerdem demonstriert sie die freihändige Bedienung per Sprache mit Gemini Live.\n\nDer Agent wird laut Google ab sofort und in den kommenden Tagen kostenlos für berechtigte Nutzer in den USA, Kanada, Australien und Südkorea ausgerollt. Die neuen Agentenfunktionen in Gemini Live starten auf Android und iOS in mehr als 190 Ländern und über 70 Sprachen, ebenfalls kostenlos.",
 "duration": 358,
 "views": 150565,
-"image": "img/2026-12-16-c3594d2401.jpg"
+"image": "img/2026-12-16-c3594d2401.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-16-e5c6113a14",
@@ -1127,7 +1132,8 @@
 "text": "Der deutsche YouTuber Kevin Chromik erklärt, warum er die Apps von Claude und Codex nicht mehr direkt verwendet, sondern T3 Code. Er zeigt Download und Installation, wer hinter dem Werkzeug steckt und wie man KI-Anbieter und Projekte einrichtet.\n\nAls erste Stärke nennt er die Kombination verschiedener KI-Modelle: Claude und Codex können zusammenarbeiten. Eingebaut sind iOS- und Android-Simulatoren, mit denen er ein fertiges App-Onboarding testet. Zweitens lässt sich geräteübergreifend arbeiten, auch mehrere Rechner können verbunden werden. Chromik erklärt die Kosten und einen kostenlosen Umweg über Tailscale.\n\nDrittens gibt es geteilte Simulatoren: Vom Smartphone aus kann man weiterprogrammieren und den Simulator des Macs auf dem iPhone steuern. Das Video endet mit seinem Fazit. Zwischendurch wirbt Chromik für seine eigene Diktier-App.",
 "duration": 720,
 "views": 26239,
-"image": "img/2026-12-16-e5c6113a14.jpg"
+"image": "img/2026-12-16-e5c6113a14.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-16-23d8d93bc3",
@@ -1143,7 +1149,8 @@
 "text": "Große Programmieraufgaben können selbst fähige KI-Agenten überfordern. Im Kanal IBM Technology vergleicht Sam Anthony zwei Ansätze, die das verhindern sollen: BMAD und GSD. Der Vergleich deckt Planung, Spezifikationen, Subagenten und Context Engineering ab.\n\nBMAD setzt auf spezifikationsgetriebene Entwicklung, um Agenten an klaren Vorgaben festzuhalten. GSD geht vor allem gegen „Context Rot“ vor, also das Nachlassen der Qualität, wenn sich zu viel im Kontext eines Agenten ansammelt. Dazu bekommen Agenten gezielt nur den nötigen Kontext, und Arbeit wird an frische Subagenten delegiert.\n\nAm Ende stellt das rund neunminütige Video beide Methoden gegenüber und gibt eine Entscheidungshilfe: BMAD für komplexe Planung, GSD für fokussierte Umsetzung, oder keins von beiden, wenn der Zusatzaufwand an Struktur nicht lohnt.",
 "duration": 548,
 "views": 100350,
-"image": "img/2026-12-16-23d8d93bc3.jpg"
+"image": "img/2026-12-16-23d8d93bc3.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-16-9bd86e3ed3",
@@ -1159,7 +1166,8 @@
 "text": "NEURA Robotics hat eine Dokumentation über die Entwicklung seines humanoiden Roboters 4NE1 Gen 4 veröffentlicht. Das Team zeigt die Herausforderungen auf dem Weg, vom Nachbau menschlicher Gelenke bis zu dem Moment, als der erste Prototyp zum Leben erwachte, und wie aus Hindernissen Durchbrüche wurden.\n\nDas Ergebnis sei der menschenähnlichste Roboter und die präziseste Maschine, die das Unternehmen je gebaut hat. Er soll wie ein Mensch aussehen, sich bewegen, arbeiten und verhalten und baut auf den Erfahrungen früherer Generationen auf.\n\n4NE1 Gen 4 nimmt wahr, denkt und handelt über NeuronAI, NEURAs eigenes Wahrnehmungs-Sprach-Handlungs-Modell, mit Sehen, Tasten und Hören. Der Roboter ist an das „Neuraverse“, das Trainingsumfeld Neura Gym und NEURAs Foundation Model für Roboter angebunden und startet daher nicht bei null. Entworfen, gebaut und trainiert wurde er in Deutschland.",
 "duration": 241,
 "views": 22738,
-"image": "img/2026-12-16-9bd86e3ed3.jpg"
+"image": "img/2026-12-16-9bd86e3ed3.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-16-0ca4f67f7a",
@@ -1175,7 +1183,8 @@
 "text": "Die US-Sendung „60 Minutes“ hat ihr ausführliches Interview mit Dario Amodei veröffentlicht, dem Chef von Anthropic, das mit einem Börsengang von 1,5 Billionen Dollar Schlagzeilen machte. Das Gespräch dauert über eine Stunde und ist in Kapitel gegliedert.\n\nAmodei erzählt von seiner Jugend, seiner ersten Begegnung mit KI und seinem Weggang von OpenAI. Er spricht darüber, wie überraschend einfach KI im Kern sei, über Anthropics positive Vision und den Nutzen der Technik, etwa für medizinische Durchbrüche.\n\nEin großer Teil dreht sich um Risiken: die Gefahren an der KI-Front, das „Rennen nach oben“, die Rolle Chinas und das Problem der rekursiven Selbstverbesserung, also KI, die sich selbst weiterentwickelt. Amodei fordert Leitplanken, um diese zu bremsen, und erläutert, was seiner Meinung nach geschehen sollte.\n\nWeitere Kapitel behandeln Präsident Trumps Äußerung über eine „zu super“ Superintelligenz, die Frage, ob eine „normale Technologie“ alle töten könnte, mögliche Fähigkeiten einer Superintelligenz, die Angst vor der Übergabe von Kontrolle an KI und ob Amodei selbst einem tragischen Helden gleicht.",
 "duration": 4861,
 "views": 1551741,
-"image": "img/2026-12-16-0ca4f67f7a.jpg"
+"image": "img/2026-12-16-0ca4f67f7a.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-16-aba20e8106",
@@ -1191,7 +1200,8 @@
 "text": "Decepticon ist ein quelloffener KI-Agent für Angriffe auf Systeme, sozusagen Claude Code fürs Einbrechen: Er plant einen Angriff und führt ihn selbstständig aus. Better Stack geht einen veröffentlichten Lauf durch, in dem der Agent eine Captcha-Aufgabe in etwa 18 Minuten mit einem Padding-Oracle-Angriff knackte.\n\nDas Video zeigt, wie Subagenten, Skills und tmux-Sitzungen es dem Agenten erlauben, echte Werkzeuge wie Metasploit zu bedienen. Thema sind auch die Fälle, in denen er sich weigert, und was seine Schutzmechanismen verhindern und was nicht.\n\nKritisch eingeordnet wird das Ergebnis von 98 Prozent auf dem XBOW-Benchmark, den XBOW selbst inzwischen als veraltet bezeichnet. Die meisten öffentlichen Lauf-Protokolle lassen sich laut Better Stack nicht mehr öffnen, die Berichte liegen aber im GitHub-Repository. Zum Schluss nennt das Video Ideen, die sich Entwickler abschauen können.",
 "duration": 372,
 "views": 318113,
-"image": "img/2026-12-16-aba20e8106.jpg"
+"image": "img/2026-12-16-aba20e8106.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-16-3522314dd9",
@@ -1207,7 +1217,8 @@
 "text": "Der chinesische Robotikhersteller UBTECH hat mit Walker S3 seinen bislang fortschrittlichsten humanoiden Roboter vorgestellt, berichtet der Kanal NextGen Humanoids. Er verbindet KI, Mobilität und Industrieautomatisierung und ist für Fabriken und Lager gedacht, etwa für Materialtransport, Produktprüfung und Logistik.\n\nWalker S3 nutzt verbesserte Vision-Language-Action-Modelle und bringt mehr als 2.000 TOPS KI-Rechenleistung an Bord mit. Trainiert werden kann er ohne Programmierung über Befehle in natürlicher Sprache. Eine Arbeitssitzung dauert acht Stunden, der Akku lässt sich in 30 Sekunden tauschen. Dazu kommen verbesserte Hände und ein neu gestalteter modularer Körper.\n\nDas Video beleuchtet außerdem autonomes Lernen, die Koordination mehrerer Roboter und reale Industrieeinsätze und vergleicht Walker S3 mit Teslas Optimus, XPengs IRON und anderen Humanoiden.",
 "duration": 607,
 "views": 10603,
-"image": "img/2026-12-16-3522314dd9.jpg"
+"image": "img/2026-12-16-3522314dd9.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-16-2c0d171aa7",
@@ -1223,7 +1234,8 @@
 "text": "In seinem wöchentlichen KI-Rückblick vergleicht Matt Wolfe die neuen Bildgeneratoren Google Nano Banana 3 und Midjourney V9, insbesondere Googles neue Bildbearbeitungsfunktionen gegen das neue Midjourney-Modell. Außerdem testet er Canvas kostenlosen KI-Agenten Cora.\n\nIn Palo Alto probiert er Rivians Technik für autonomes Fahren aus. Thema sind auch Rivians geplantes Robotaxi und die Pläne, Claude und OpenAI in die Fahrzeuge zu bringen, vorgestellt beim Autonomy & AI Day des Herstellers. Zudem stellt Wolfe ein mit 70 Millionen Dollar finanziertes KI-Start-up vor, dessen Produkt es seiner Meinung nach besser nicht geben sollte.\n\nDazu kommen Neuigkeiten von Anthropic, OpenAI, Google, ElevenLabs, Black Forest Labs und anderen, etwa zu YouTubes Schutz für Musiker vor KI-Musik, Sunos neuem Label für KI-Musik, Claude Duet, ChatGPT Dots und Googles Gemini Minis.",
 "duration": 1705,
 "views": 143080,
-"image": "img/2026-12-16-2c0d171aa7.jpg"
+"image": "img/2026-12-16-2c0d171aa7.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-16-ceb588d349",
@@ -1239,7 +1251,8 @@
 "text": "Künstliche Intelligenz werde „Phasen unglaublicher Turbulenzen“ auslösen, sagt Bill Gates im ausführlichen Interview mit Zanny Minton Beddoes, Chefredakteurin des Economist, in Seattle. Der Microsoft-Mitgründer glaubt, dass die Technik letztlich ein Zeitalter des Überflusses bringen wird. Vorher müsse sich die Menschheit aber auf katastrophalen Bioterrorismus, KI-Cyberangriffe auf kritische Infrastruktur und schwere Umbrüche bei Bürojobs einstellen.\n\nIm Gespräch geht es um KI-Risiken, KI-Sicherheit und die Gefahren, ohne angemessene Regulierung voranzupreschen. Gates äußert sich außerdem zur offenbar verbreiteten Kultur der Straflosigkeit unter Tech-Chefs und zur Notwendigkeit, im KI-Wettlauf mit China zusammenzuarbeiten.\n\nScharf kritisiert er Elon Musk: Dessen Behauptung, die Auflösung der US-Entwicklungshilfebehörde USAID habe „null Tote“ verursacht, nennt Gates eine „entsetzliche Lüge“. Das Interview ist in die Abschnitte KI-Risiken, Kontrolle und Regulierung, Macht und Verantwortung sowie Zukunft der Innovation gegliedert.",
 "duration": 4073,
 "views": 1070145,
-"image": "img/2026-12-16-ceb588d349.jpg"
+"image": "img/2026-12-16-ceb588d349.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-16-c824e81313",
@@ -1255,7 +1268,8 @@
 "text": "In Vorlesung 8 des Stanford-Kurses CS230 (Deep Learning) erklärt Kian Katanforoosh, warum ein leistungsfähiges Sprachmodell noch viel Technik drumherum braucht, bevor es ein echtes Produkt antreiben kann. Gründe sind fehlendes Fachwissen, uneinheitlicher Stil und Format, Mehrdeutigkeit bei aufgabenspezifischen Urteilen und schwer kontrollierbare Ausgaben. Größere Kontextfenster lösen das nicht ganz: In „Nadel im Heuhaufen“-Tests finden Modelle Fakten am Anfang oder Ende eines langen Textes zuverlässiger als in der Mitte.\n\nBeim Prompt Engineering unterscheidet er Few-Shot-Prompts mit Beispielen, Chain of Thought für schrittweises Denken und Prompt-Ketten, die Aufgaben in testbare Stufen zerlegen, bewertet mit Evals, auch mit einem Sprachmodell als Richter. Bei Fine-Tuning ist er vorsichtig: Es braucht gelabelte Daten, birgt katastrophales Vergessen und muss bei besseren Basismodellen oft wiederholt werden. RAG bettet eine kuratierte Wissensbasis ein, holt passende Dokumente zur Anfrage und hält Antworten aktuell und nachvollziehbar.\n\nAm Beispiel einer Flugbuchung zeigt er, wie Werkzeuge, eine Reason-and-Act-Schleife und ein „Harness“ ein Sprachmodell zum Agenten machen. Der Harness liefert Gedächtnis, Berechtigungen, Ausgabenlimits, Ausführungszustand und menschliche Freigaben.\n\nZum Schluss geht es um persönliche Agenten mit Proaktivität, Zeit- und Ereignisauslösern, langen Aufgaben, Gedächtnis und Autonomie sowie darum, Agenten vor dem Einsatz zu bewerten.",
 "duration": 6351,
 "views": 22462,
-"image": "img/2026-12-16-c824e81313.jpg"
+"image": "img/2026-12-16-c824e81313.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-16-f187f5f832",
@@ -1271,7 +1285,8 @@
 "text": "Apple Developer hat die Aufzeichnung einer Online-Veranstaltung der Reihe „Meet with Apple“ veröffentlicht, die erste Schritte beim Programmieren mit Coding-Agenten in Xcode zeigt. Ingenieure und Designer von Apple erklären, wie man eine App mit agentischen Werkzeugen plant, baut und testet.\n\nZuschauer konnten während der Veranstaltung Fragen stellen und bewerten; die Diskussion läuft in den Apple-Entwicklerforen weiter. Apple verweist zudem auf die Swift Student Challenge und die Tutorial-Reihe „Develop in Swift“ für den Einstieg.",
 "duration": 3715,
 "views": 10683,
-"image": "img/2026-12-16-f187f5f832.jpg"
+"image": "img/2026-12-16-f187f5f832.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-16-09dfbf064b",
@@ -1287,7 +1302,8 @@
 "text": "In der 13. Folge ihres Formats „State of Agentic Coding“ sprechen Armin Ronacher, Sentry-Mitgründer David Cramer und Ben Vinegar fast zwei Stunden lang über die Lage beim Programmieren mit KI-Agenten.\n\nNach den Nachrichten der Woche geht es um einen Exkurs zu GTA, um Probleme, die durch KI plötzlich lösbar werden, um Cursor und andere Modelle. Ein Kapitel trägt den Titel „Opus 5.5 Just Works“. Ronacher bespricht seinen Vortrag auf der AI Engineer CODE, „Build the Workshop Before the Software Factory“.\n\nWeitere Themen sind die Frage, ob KI in Unternehmen tatsächlich ankommt, das fünfzigste Abo, ob man bereits eine Blase ausrufen sollte, und Sentrys internes Agentenprojekt „Junior“ (auf GitHub verfügbar), zu dem Cramer auch über eine „Slopware Factory“ und den Bau eines digitalen Praktikanten geschrieben hat. Zum Schluss blicken die drei ein Jahr zurück, sprechen über festgeschriebene Praktiken und wagen Prognosen zur Blase.",
 "duration": 6839,
 "views": 19959,
-"image": "img/2026-12-16-09dfbf064b.jpg"
+"image": "img/2026-12-16-09dfbf064b.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-16-fb5d54b6b5",

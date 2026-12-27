@@ -69,7 +69,8 @@
 "text": "Wer 50 Seiten Teamregeln in einen System-Prompt packt, macht Coding-Agenten schlechter, sagt Remigiusz Samborski von Google Cloud. Im Video zeigt er, wie die offene Agent-Skills-Spezifikation (SKILL.md) in Antigravity, Claude Code, Codex und anderen Umgebungen funktioniert und Agenten davon abhält, veraltete SDK-Aufrufe oder falsche CLI-Optionen zu erfinden.\n\nAls Bild nutzt er die Hubschrauber-Szene aus „Matrix“, in der Wissen erst bei Bedarf geladen wird. Die dreistufige Progressive Disclosure aus Entdeckung, Aktivierung und Ausführung hält so über 100 Skills verfügbar, ohne den Speicher zu überladen. Danach geht es darum, wann ein einzelner Skill reicht und wann man Skills, Regeln und MCP-Server in einem Plugin bündelt, mit einer kurzen Live-Installation. Knapp fünf Minuten, gut für den Einstieg.",
 "duration": 285,
 "views": 297,
-"image": "img/2026-12-15-0b4a0f5e5d.jpg"
+"image": "img/2026-12-15-0b4a0f5e5d.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-15-8131df3869",
@@ -141,7 +142,8 @@
 "text": "OpenAIs neue Funktion Skydive bedient den Mac, während man noch mit ihr spricht. Rob Shocks geht das Launch-Video durch und schaut, was tatsächlich passiert, wenn man per Sprache Zutaten bestellen oder eine E-Mail verschicken lässt.\n\nEr ordnet OpenAIs Geschwindigkeitstests ein und rechnet vor, wie viel des ChatGPT- und Codex-Kontingents allein dadurch verbraucht werden kann, dass Skydive zuhört. Sein Fazit: Für die meisten eigenen Aufgaben würde er weiterhin eine API oder MCP-Anbindung nutzen statt einer Bildschirmsteuerung. Die Frage an die Zuschauer: Wo würde man einer KI die Kontrolle über den Rechner überlassen? Rund zehn Minuten, mit Links zu OpenAIs Hilfeseiten.",
 "duration": 584,
 "views": 18915,
-"image": "img/2026-12-15-3f8e27c7a6.jpg"
+"image": "img/2026-12-15-3f8e27c7a6.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-15-ecf47a0424",
@@ -227,7 +229,8 @@
 "text": "Bauen zwei getrennt trainierte neuronale Netze, sogar mit völlig unterschiedlichen Daten wie Physiksimulationen und Text, im Grunde gedrehte Versionen derselben inneren Landkarte der Wirklichkeit? Diese Frage behandelt die Folge von „Attention Span“ anhand zweier Arbeiten: Plato's Key von Stanford Hazy Research und Platonic Reasoning bzw. Platonic JEPA von Randall Balestriero und Yann LeCun aus den AMI Labs.\n\nGezeigt wird, wie eine einzige geschlossene Rotation Faktenwissen zwischen zwölf offenen Sprachmodellen überträgt und „dunkle Erinnerungen“ in den Gewichten zugänglich macht. Dazu kommt ein nur 109 Millionen Parameter großes, rein auf Wikipedia-Text trainiertes JEPA-Modell, das besser zu DINOv2 passt als Sprachmodelle mit bis zu 284 Milliarden Parametern und mit nur zehn beschrifteten Paaren über Strömungssimulationen und Schlaf-EEGs schlussfolgern kann. Auch die Einschränkungen beider Studien kommen zur Sprache.",
 "duration": 932,
 "views": 2912,
-"image": "img/2026-12-15-6d844e5f9f.jpg"
+"image": "img/2026-12-15-6d844e5f9f.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-15-f1ebaea251",
@@ -327,7 +330,8 @@
 "text": "Kent Beck, Erfinder von Extreme Programming und Autor von „Test-Driven Development“ und „Tidy First?“, trifft Derek Collison, Schöpfer des Messaging-Systems NATS und Chef von Synadia. Im knapp einstündigen Kamingespräch geht es darum, wie KI den Entwicklungsprozess und seine Entscheidungszyklen verändert.\n\nThemen sind der bleibende Wert von Software und Open Source in einer KI-Welt und wie man Beiträge dazu belohnt, der Bau und das Neudenken verteilter Systeme und die Frage, wo menschliches Urteil noch am meisten zählt, je fähiger die Werkzeuge werden. Beck vergleicht KI mit einem Flaschengeist, der beschleunigt, aber falsches Vertrauen erzeugt. Auch Post-Quanten-Kryptografie und Ratschläge für Berufseinsteiger kommen vor. Für Entwickler und Architekten, die über die Zukunft ihres Fachs nachdenken.",
 "duration": 3556,
 "views": 687,
-"image": "img/2026-12-15-daa4deadf5.jpg"
+"image": "img/2026-12-15-daa4deadf5.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-15-91ce356abc",
@@ -665,7 +669,8 @@
 "text": "Sam Altman hatte gesagt, die KI-Forschung sei von Wissenschaftlern gebremst worden, die zu sicher waren, was Skalierung nicht leisten könne. Yann LeCun widerspricht: Er habe Sprachmodelle nie als Sackgasse bezeichnet, sondern als Abzweigung auf dem Weg zu menschenähnlicher Intelligenz.\n\nSeine eigene Wette sind JEPA-Weltmodelle bei AMI Labs, die im März 2026 rund 1,03 Milliarden Dollar unter anderem von Jeff Bezos und Nvidia eingesammelt haben. Das gut achtminütige Video stellt beide Positionen gegenüber und fragt, wer recht behalten könnte.",
 "duration": 499,
 "views": 1476,
-"image": "img/2026-12-15-6ae56616ad.jpg"
+"image": "img/2026-12-15-6ae56616ad.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-15-95c024fe72",
@@ -891,7 +896,8 @@
 "text": "Wenn ein Coding-Agent meldet „alle Tests bestanden“, braucht man trotzdem einen Beleg, dass er keine Assertions abgeschwächt, Prüfungen übersprungen oder Linter abgeschaltet hat. Prompt-Regeln und Skill-Dateien helfen, aber Modelle halten sich nicht immer daran, sagt Aron Eidelman, Security Advocate bei Google Cloud.\n\nEr stellt praktische Leitplanken vor, die ohne Modellurteil und ohne zusätzliche Token auskommen: Red-Green-Refactor-TDD, bei dem neue Tests zuerst fehlschlagen müssen, Git-Hooks gegen Manipulation von Tests und Konfiguration, Wiederholungen für wackelige Tests und Mutationstests, Secret-Scanning auf Commit-Ebene, statische Analyse und festgeschriebene Lock-Dateien gegen „Slopsquatting“ mit erfundenen Paketnamen. Dazu gibt es ein Beispiel-Repository und ein Codelab. Gut sechs Minuten.",
 "duration": 367,
 "views": 9500,
-"image": "img/2026-12-15-8a2414cc2b.jpg"
+"image": "img/2026-12-15-8a2414cc2b.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-15-d37c596cf2",
@@ -907,7 +913,8 @@
 "text": "In seinem knapp halbstündigen Vortrag auf der Devoxx Poland 2025 in Krakau geht Peter Zaitsev (Percona, FerretDB, Coroot) der Frage nach, wie man komplexe Systeme mit Hunderten oder Tausenden Diensten untersucht, wenn etwas schiefläuft.\n\nEr klärt, welche Informationen man über jeden Dienst braucht und wie Dashboards aufgebaut sein sollten, damit man den aktuellen Zustand schnell erfasst. Ausführlich geht es um die vier Beobachtungssignale Metriken, Logs, Traces und Profile, wofür sie sich jeweils eignen und welche Erkenntnisse sie liefern. Zum Schluss bespricht Zaitsev Strategien, die Ursachenanalyse ganz oder teilweise zu automatisieren.",
 "duration": 1555,
 "views": 295,
-"image": "img/2026-12-15-d37c596cf2.jpg"
+"image": "img/2026-12-15-d37c596cf2.jpg",
+"topic": "Software-Architektur"
 },
 {
 "key": "2026-12-15-15d459d84f",
@@ -923,7 +930,8 @@
 "text": "Wer kontrolliert die KI-Modelle, die Recheninfrastruktur und die öffentlichen Daten, von denen Europa zunehmend abhängt? Diese Frage stellte der Binnenmarkt- und Verbraucherschutzausschuss (IMCO) des Europäischen Parlaments unter Vorsitz von Anna Cavazzini am 10. Dezember in Brüssel dem französischen KI-Unternehmen Mistral.\n\nAudrey Herblin-Stoop, Senior Vice President für Global Affairs bei Mistral, sprach über die Wahl von Modellen, unabhängige Tests, Investitionen in Rechenzentren und darüber, wer haftet, wenn KI Schaden anrichtet. Sie argumentierte, offene Gewichte gäben Firmen und Verwaltungen mehr Kontrolle darüber, wo ein Modell läuft und wie es angepasst wird. Der Abgeordnete Andreas Schwab fragte, wie man die Freiheit sichert, zwischen offenen und geschlossenen Systemen zu wählen. Rund 14 Minuten Zusammenschnitt der Anhörung.",
 "duration": 845,
 "views": 308,
-"image": "img/2026-12-15-15d459d84f.jpg"
+"image": "img/2026-12-15-15d459d84f.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-15-5408d91259",
@@ -939,7 +947,8 @@
 "text": "Die erste Version von Twitter entstand mit Ruby on Rails und half dem Team, schnell zu liefern. Dann wuchs die Seite so schnell, dass das System an seine Grenzen kam, und es dauerte lange, bis der „Fail Whale“ nach einem Neubau verschwand. Das Verhalten habe funktioniert, sagt Architekt Neal Ford, aber eine Architektur brauche Verhalten und Fähigkeiten zugleich.\n\nDasselbe Muster sehen Ford und Mark Richards im Zeitalter des Vibe Coding: Jeder kann eine App hochziehen, doch Nebenläufigkeit, Skalierbarkeit, Reaktionsfähigkeit und Sicherheit fehlen meist, wenn sie nicht von Anfang an eingeplant sind. Im Gespräch mit Ben Lorica erklären die beiden, wie Teams Coding-Agenten architektonische Leitplanken geben und warum man eine Architektur bewusst entwerfen und verstehen muss. Knapp eine Stunde.",
 "duration": 3108,
 "views": 527,
-"image": "img/2026-12-15-5408d91259.jpg"
+"image": "img/2026-12-15-5408d91259.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-15-fc7720aae9",
@@ -955,6 +964,7 @@
 "text": "Die Gewichte eines Sprachmodells sind nach dem Training eingefroren, sein Kontextfenster wird nach jeder Sitzung geleert. Wie also erinnert sich ein Agent an etwas? Das Video beginnt mit Anthropics Pokémon-Rot-Läufen von 2026: Ein älteres Claude schrieb 413 Gedächtnisdateien und blieb bei einem Orden stecken, ein neueres kam mit zehn Dateien auf vier Orden. Entscheidend war nicht, wie viel gespeichert wurde, sondern was und wie es wiedergefunden wurde.\n\nErklärt wird, warum Kontextfenster mit Millionen Token keine Lösung sind (Lost in the Middle, Context Rot, Kosten), welche Gedächtnisarten Forscher unterscheiden, frühe Ansätze wie RAG, MemGPT und Voyager und was Produkte heute tun: Gedächtnisdateien wie CLAUDE.md, Faktenlisten, Suche bei Bedarf und Skills. Auch Systeme wie Mem0 und Zep kommen vor. Rund 25 Minuten, für alle Kenntnisstufen.",
 "duration": 1525,
 "views": 782,
-"image": "img/2026-12-15-fc7720aae9.jpg"
+"image": "img/2026-12-15-fc7720aae9.jpg",
+"topic": "Experten-Radar"
 }
 ]

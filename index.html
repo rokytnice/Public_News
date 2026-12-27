@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Disco Dogs News</title>
+<link rel="icon" type="image/png" href="brand/discodogs-icon.png">
 <link rel="alternate" type="application/atom+xml" title="Disco Dogs News" href="feed.atom">
 <meta name="description" content="Tägliche Tech-News auf Deutsch als Nachrichten-App: KI, Agentic Engineering, Cloud, Java, China, ein Experten-Radar und ausgewählte YouTube-Videos. Man wählt einen Tag, filtert nach Rubrik, sucht und liest jede Meldung als ausführlichen Text mit Bild und Link zum Original. Dunkelgrüner Kopf mit Tagesleiste, darunter Aufmacher und Kartenraster; wie eine Morgenzeitung im Browser.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,9 +14,14 @@ button,input{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .w{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
 header{background:var(--hd);color:#fff}
+.mast{background:light-dark(#fff,#020213);border-bottom:1px solid var(--rule)}
+.mast .w{display:flex;align-items:center;gap:8px;padding-block:8px}
+.mast img{height:44px;width:auto;display:block}.mast .dk{display:none}
+.mast span{font:600 19px/1 "Inter Tight",sans-serif;color:var(--mut)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .mast .lt{display:none}:root:not([data-theme=light]) .mast .dk{display:block}}
+:root[data-theme=dark] .mast .lt{display:none}:root[data-theme=dark] .mast .dk{display:block}
 .top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between;padding-block:28px 18px}
-.brand{font:700 14px "Inter Tight",sans-serif;color:var(--lime);letter-spacing:.02em}
-h1{font:700 clamp(32px,5.5vw,52px)/1.05 "Inter Tight",sans-serif;margin:4px 0 0;text-wrap:balance}
+h1{font:700 clamp(32px,5.5vw,52px)/1.05 "Inter Tight",sans-serif;margin:0;text-wrap:balance}
 .stand{color:var(--lime);opacity:.85;font-size:14px;margin:6px 0 0}
 .search{flex:0 1 320px;display:flex}
 .search input{width:100%;min-height:44px;font-size:16px;padding:10px 14px;border-radius:8px;border:1px solid #ffffff40;background:#ffffff14;color:#fff}
@@ -74,6 +80,8 @@ dialog::backdrop{background:#00110dcc}
 .gemp{color:var(--mut);font-size:14px;max-width:68ch}.gemp summary{cursor:pointer;padding:10px 0;min-height:44px}
 .gemp pre{margin:0;padding:12px 14px;border:1px solid var(--rule);border-radius:8px;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
 @media(max-width:480px){.gem{margin-left:0}}
+.topic{margin-bottom:44px}
+.topic h2{font:700 24px/1.2 "Inter Tight",sans-serif;margin:0 0 16px}.topic h2 span{color:var(--mut);font-weight:600;margin-left:8px}
 .src h2{font:700 24px/1.2 "Inter Tight",sans-serif;margin:32px 0 4px;padding-top:12px;border-top:2px solid var(--ink)}
 .src h3{font-size:14px;font-weight:600;color:var(--mut);margin:14px 0 2px}
 .src ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));column-gap:24px}
@@ -84,14 +92,14 @@ footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px;padding-
 @media(max-width:700px){.lead{grid-template-columns:minmax(0,1fr);gap:14px}.search{flex:1 1 100%}}
 @media(prefers-reduced-motion:no-preference){article img,.lead img{transition:opacity .2s}}
 </style></head><body>
-<header><div class="w">
-<div class="top"><div><div class="brand">Disco Dogs News</div><h1 id="h">Tech-News des Tages</h1><p class="stand" id="stand">Wird geladen …</p></div>
+<header><div class="mast"><div class="w"><img class="lt" src="brand/discodogs-logo-light.png" width="223" height="66" alt="Discodogs"><img class="dk" src="brand/discodogs-logo-dark.png" width="223" height="66" alt="Discodogs"><span>News</span></div></div><div class="w">
+<div class="top"><div><h1 id="h">Tech-News des Tages</h1><p class="stand" id="stand">Wird geladen …</p></div>
 <label class="search"><input id="q" type="search" placeholder="In allen Tagen suchen" aria-label="In allen Tagen suchen"></label></div>
 <div class="days" id="days" role="group" aria-label="Ausgabe wählen"></div>
 </div></header>
 <nav class="cats" aria-label="Rubriken"><div class="w" id="cats"></div><div class="w" id="sub" role="group" aria-label="Unterrubriken" hidden></div><div class="w" id="fields" role="group" aria-label="Fachgebiete auf arXiv" hidden></div></nav>
 <main class="w"><p class="note" id="note" hidden></p><div id="out"><p class="empty">Ausgabe wird geladen …</p></div></main>
-<footer><div class="w">KI, Agentic Engineering, Cloud, Java, China und Experten-Radar · täglich frisch, ohne Wiederholungen vom Vortag. Jede Meldung verlinkt aufs Original.</div></footer>
+<footer><div class="w">KI, Agentic Engineering, Cloud, Java, China, Experten-Radar und YouTube-Radar · täglich frisch, ohne Wiederholungen vom Vortag. Jede Meldung verlinkt aufs Original.</div></footer>
 <dialog id="dlg" aria-label="Meldung"><div class="rd"><div class="rbar"><span class="pos" id="pos"></span><button id="pv" aria-label="Vorherige Meldung">‹</button><button id="nx" aria-label="Nächste Meldung">›</button><button id="cl" aria-label="Schließen">✕</button></div><div class="rbody" id="rb"></div></div></dialog>
 <script>{
 const $=id=>document.getElementById(id);
@@ -114,6 +122,11 @@ let days=[],day=null,cat='',list=[],cur=-1,preview=false,all=false;const byDay={
 // Spalte „Lisa“ fasst diese Rubriken zusammen, Spalte „André“ alle übrigen. In der Leiste stehen sie nur dort (unter „Alle“ weiterhin dabei).
 const LISA=['Politik','Klatsch','Familiengericht','Aktien','Polizei & Fahndung'];
 const catOf=it=>it.category||'Allgemein',inLisa=c=>c==='Lisa'||LISA.includes(c),ANDRE='André';
+// Spalte „YouTube-Radar“: alle Videos des Tages nach Suchthema, je Thema nach Aufrufen (wie der frühere eigene Video-Radar). cat = RAD oder RAD+':<Thema>'
+const RAD='Video-Radar',inRad=c=>c===RAD||c.startsWith(RAD+':'),topicOf=it=>it.topic||'Weitere Videos';
+const TOPICS=['Experten-Radar','KI','Agentic Engineering','LLM-Inferenz','Open-Weight-Modelle','Software-Architektur','Cloud Native','Java','KI-Agenten: Firmen & Projekte','Agent-to-Agent: Netzwerke & Protokolle','Startups','Fake Shops / Scams','China: KI & Robotik'];
+const rank=t=>TOPICS.includes(t)?TOPICS.indexOf(t):99;
+const label=it=>catOf(it)===RAD?(it.topic?'YouTube-Radar · '+it.topic:'YouTube-Radar'):it.category||'';
 // Frühere Namen aus der Zeit, als die Rubriken nur Berlin umfassten (Ausgaben bis 23.12.2026)
 const REN={'Berlin-Politik':'Politik','Berlin-Klatsch':'Klatsch'};
 // Tab „arXiv“: alle Papiere eines Tages, eigene Datei data/<Tag>-arxiv.json, erst beim Öffnen geladen. cat = 'arXiv' oder 'arXiv:<Fachgebiet>'
@@ -147,17 +160,20 @@ function render(){
   const q=$('q').value.trim();
   $('h').textContent=q?`Suche: ${q}`:day?long(day):'Tech-News des Tages';
   const p=pool();
-  const cats=[...new Set(p.map(catOf))].filter(c=>!LISA.includes(c));
+  const cats=[...new Set(p.map(catOf))].filter(c=>!LISA.includes(c)&&c!==RAD);
   const nAx=days.find(d=>d.id===day)?.arxiv||0,ax=inAx(cat)&&nAx>0;
-  if(p.length&&cat&&cat!==SRC&&!ax&&!inLisa(cat)&&!cats.includes(cat))cat=ANDRE; // Rubrik fehlt an diesem Tag
-  const lisa=inLisa(cat),andre=!!cat&&!lisa&&cat!==SRC,hit=(it,c)=>!c||(c==='Lisa'?LISA.includes(catOf(it)):c===ANDRE?!LISA.includes(catOf(it)):catOf(it)===c),count=c=>p.filter(it=>hit(it,c)).length;
+  if(p.length&&cat&&cat!==SRC&&!ax&&!inRad(cat)&&!inLisa(cat)&&!cats.includes(cat))cat=ANDRE; // Rubrik fehlt an diesem Tag
+  const lisa=inLisa(cat),rad=inRad(cat),andre=!!cat&&!lisa&&!rad&&cat!==SRC,hit=(it,c)=>!c||(c==='Lisa'?LISA.includes(catOf(it)):c===ANDRE?!LISA.includes(catOf(it)):inRad(c)?catOf(it)===RAD&&(c===RAD||topicOf(it)===c.slice(RAD.length+1)):catOf(it)===c),count=c=>p.filter(it=>hit(it,c)).length;
   const chip=(c,on,label)=>`<button data-c="${esc(c)}" aria-pressed="${on}">${esc(label||c)}<span>${count(c)}</span></button>`;
-  $('cats').innerHTML=chip('',!cat,'Alle')+chip('Lisa',lisa)+chip(ANDRE,andre)+`<button data-c="${SRC}" aria-pressed="${cat===SRC}">${SRC}${sources?.media?`<span>${+sources.media}</span>`:''}</button>`;
+  $('cats').innerHTML=chip('',!cat,'Alle')+chip('Lisa',lisa)+chip(RAD,rad,'YouTube-Radar')+chip(ANDRE,andre)+`<button data-c="${SRC}" aria-pressed="${cat===SRC}">${SRC}${sources?.media?`<span>${+sources.media}</span>`:''}</button>`;
   $('note').hidden=$('fields').hidden=!ax;
-  $('sub').hidden=!lisa&&!andre;
-  $('sub').innerHTML=lisa?chip('Lisa',cat==='Lisa','Alles für Lisa')+LISA.map(c=>chip(c,c===cat)).join(''):andre?chip(ANDRE,cat===ANDRE,'Alles für André')+cats.map(c=>chip(c,c===cat)).join('')+(nAx?`<button data-c="arXiv" aria-pressed="${ax}">arXiv<span>${nAx}</span></button>`:''):'';
+  const topics=[...new Set(p.filter(it=>catOf(it)===RAD).map(topicOf))].sort((a,b)=>rank(a)-rank(b));
+  if(rad&&p.length&&cat!==RAD&&!topics.includes(cat.slice(RAD.length+1)))cat=RAD; // Thema fehlt an diesem Tag
+  $('sub').hidden=!lisa&&!andre&&!(rad&&topics.length);
+  $('sub').innerHTML=rad?chip(RAD,cat===RAD,'Alle Themen')+topics.map(t=>chip(RAD+':'+t,cat===RAD+':'+t,t)).join(''):lisa?chip('Lisa',cat==='Lisa','Alles für Lisa')+LISA.map(c=>chip(c,c===cat)).join(''):andre?chip(ANDRE,cat===ANDRE,'Alles für André')+cats.map(c=>chip(c,c===cat)).join('')+(nAx?`<button data-c="arXiv" aria-pressed="${ax}">arXiv<span>${nAx}</span></button>`:''):'';
   if(cat===SRC)return renderSources();
   list=p.filter(it=>hit(it,cat));
+  if(rad)list.sort((a,b)=>rank(topicOf(a))-rank(topicOf(b))||topicOf(a).localeCompare(topicOf(b))||(+b.views||0)-(+a.views||0));
   if(ax){
     needAx(day);
     const lq=q.toLowerCase(),all=papers[day].list.filter(it=>!lq||(it.title+' '+it.text).toLowerCase().includes(lq)),subs=[...new Set(all.map(catOf))];
@@ -168,9 +184,14 @@ function render(){
     if(!list.length){$('out').innerHTML=`<p class="empty">${papers[day].wait?'Papiere werden geladen …':papers[day].fail?'Die Papiere konnten nicht geladen werden.':'Keine Papiere gefunden.'}</p>`;return}
   }
   if(!list.length){$('out').innerHTML=`<p class="empty">${days.length?(!q&&!byDay[day]?'Ausgabe wird geladen …':'Keine Meldungen gefunden.'):'Noch keine Ausgabe. Der tägliche Lauf legt die erste an.'}</p>`;return}
-  const card=(it,i)=>{const u=img(it);return`<article data-i="${i}" tabindex="0">${u?pic(u,it,1):''}<span class="kick">${esc(it.person||it.category||'')}${q?' · '+esc(short(it._d)):''}</span><h3>${esc(it.title||it.title_original)}</h3><p>${esc(sum(it))}</p><span class="meta">${meta(it)}</span></article>`};
+  const card=(it,i)=>{const u=img(it);return`<article data-i="${i}" tabindex="0">${u?pic(u,it,1):''}<span class="kick">${esc(it.person||(rad?topicOf(it):label(it)))}${q?' · '+esc(short(it._d)):''}</span><h3>${esc(it.title||it.title_original)}</h3><p>${esc(sum(it))}</p><span class="meta">${meta(it)}</span></article>`};
+  if(rad){
+    const secs=topics.map(t=>[t,list.map((it,i)=>topicOf(it)===t?card(it,i):'').filter(Boolean)]).filter(([,c])=>c.length);
+    $('out').innerHTML=`<p class="note">${list.length} ${list.length===1?'Video':'Videos'} in ${secs.length} ${secs.length===1?'Thema':'Themen'}, je Thema die meistgesehenen zuerst.</p>${secs.map(([t,c])=>`<section class="topic"><h2>${esc(t)}<span>${c.length}</span></h2><div class="grid">${c.join('')}</div></section>`).join('')}`;
+    return;
+  }
   const l=list[0],lu=img(l);
-  $('out').innerHTML=`<section class="lead${lu?'':' noimg'}" data-i="0" tabindex="0">${lu?pic(lu,l):''}<div><span class="kick">${esc(l.person||l.category||'')}</span><h2>${esc(l.title||l.title_original)}</h2><p>${esc(sum(l))}</p><p class="meta" style="margin-top:10px">${meta(l)}</p></div></section><div class="grid">${list.slice(1,ax?lim:undefined).map((it,i)=>card(it,i+1)).join('')}</div>${ax&&list.length>lim?`<button class="more" id="more">Weitere Papiere anzeigen (${(list.length-lim).toLocaleString('de-DE')})</button>`:''}`;
+  $('out').innerHTML=`<section class="lead${lu?'':' noimg'}" data-i="0" tabindex="0">${lu?pic(lu,l):''}<div><span class="kick">${esc(l.person||label(l))}</span><h2>${esc(l.title||l.title_original)}</h2><p>${esc(sum(l))}</p><p class="meta" style="margin-top:10px">${meta(l)}</p></div></section><div class="grid">${list.slice(1,ax?lim:undefined).map((it,i)=>card(it,i+1)).join('')}</div>${ax&&list.length>lim?`<button class="more" id="more">Weitere Papiere anzeigen (${(list.length-lim).toLocaleString('de-DE')})</button>`:''}`;
 }
 // Arbeiten, auf die sich ein Papier oder Forschungsbeitrag stützt: [{title, link?, by?, inst?}]
 const refs=it=>{const r=Array.isArray(it.refs)?it.refs:[];return r.length?`<details class="refs"><summary>Zitierte und zugehörige Arbeiten (${r.length})</summary><ol>${r.map(x=>{const h=link(x),s=[x.by,x.inst].filter(Boolean).join(' · ');return`<li>${h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}${s?`<small>${esc(s)}</small>`:''}</li>`}).join('')}</ol></details>`:''};
@@ -205,7 +226,7 @@ function show(i){
   cur=Math.max(0,Math.min(i,list.length-1));const it=list[cur],u=img(it),h=link(it);
   $('pos').textContent=`${cur+1} von ${list.length}`;
   $('pv').disabled=cur===0;$('nx').disabled=cur===list.length-1;
-  $('rb').innerHTML=`${u?pic(u,it):''}<span class="kick">${esc([it.person,it.category].filter(Boolean).join(' · '))}</span><h2>${esc(it.title||it.title_original)}</h2><p class="meta">${meta(it)}</p><div class="txt">${txt(it).split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>${h?`<a class="orig" href="${esc(h)}" target="_blank" rel="noopener">${vid(it)?'Auf YouTube ansehen':'Zum Original'} ↗</a>`:''}${gem(it)}${refs(it)}`;
+  $('rb').innerHTML=`${u?pic(u,it):''}<span class="kick">${esc([it.person,label(it)].filter(Boolean).join(' · '))}</span><h2>${esc(it.title||it.title_original)}</h2><p class="meta">${meta(it)}</p><div class="txt">${txt(it).split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}</div>${h?`<a class="orig" href="${esc(h)}" target="_blank" rel="noopener">${vid(it)?'Auf YouTube ansehen':'Zum Original'} ↗</a>`:''}${gem(it)}${refs(it)}`;
   $('rb').scrollTop=0;
   if(!$('dlg').open)$('dlg').showModal();
 }

@@ -1203,7 +1203,8 @@
 "text": "Im Mittelpunkt steht das neue Audiomodell für GPT-6.3 Astra. Außerdem geht es um den vollständigen OpenAI-Bericht zur Hochzeit der KI-Agenten, um Sam Altmans Vorschlag, die Fähigkeiten von KI zu begrenzen, und um das sehr günstige Modell Hy4.1 Flash von Tencent.\n\nAngesprochen werden auch eine mögliche Verzögerung von Gemini 4 Neon 2 und durchgesickerte Informationen zu „Gemini Bots“. Beides sind Gerüchte und nicht bestätigt.",
 "duration": 627,
 "views": 18376,
-"image": "img/2026-12-25-0c878e78ff.jpg"
+"image": "img/2026-12-25-0c878e78ff.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-25-a031b8fa54",
@@ -1219,7 +1220,8 @@
 "text": "Mistral 5 Nano ist kleiner als Qwen 3.8 Flash Next, liegt in Benchmarks aber vorn und stand binnen einer Woche an der Spitze der Trendliste von Hugging Face. Lohnt sich der Wechsel?\n\nGetestet wird auf einem Rechner mit RTX 5060 Ti und Ryzen 7. Das Video erklärt zunächst, wie ein 69 GB großes Modell überhaupt auf eine solche Karte passt und wie schnell es arbeitet. Danach bauen beide als Agenten einen 30-Sekunden-Clip, ein Browserspiel und eine Produktseite. Gezeigt wird auch, welche eigenen Fehler sie finden und welche nicht.",
 "duration": 1134,
 "views": 4126,
-"image": "img/2026-12-25-a031b8fa54.jpg"
+"image": "img/2026-12-25-a031b8fa54.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-25-3627073a08",
@@ -1331,7 +1333,8 @@
 "text": "Behandelt werden gefälschte Zustellbenachrichtigungen, Fake-Shops, Betrug mit Gutscheinkarten, falsche Spendenaufrufe, angebliche Warnungen der Bank, erfundene Gewinnspiele, mit KI nachgeahmte Stimmen und unseriöse Reiseangebote. Zu jeder Masche wird gezeigt, wie sie funktioniert.\n\nAm Ende stehen fünf Grundregeln und eine Anleitung für Betroffene. Der wichtigste Schritt ist, sofort die Bank oder den Kartenanbieter anzurufen, und zwar unter der Nummer auf der Karte.",
 "duration": 1382,
 "views": 111,
-"image": "img/2026-12-25-9189bf3b64.jpg"
+"image": "img/2026-12-25-9189bf3b64.jpg",
+"topic": "Fake Shops / Scams"
 },
 {
 "key": "2026-12-25-b3f1d5185c",
@@ -1486,7 +1489,8 @@
 "text": "Boris Cherny hat zwölf Gewohnheiten veröffentlicht, wie er Claude Code heute nutzt. Einiges davon ist laut dem Video das Gegenteil dessen, was noch vor einem Jahr üblich war.\n\nWeil sich fast alle Beispiele an Entwickler richten, geht Scheffel die Punkte einzeln durch und überträgt sie auf gewöhnliche Büroarbeit und die Führung eines Unternehmens.",
 "duration": 826,
 "views": 7605,
-"image": "img/2026-12-25-acf6f23108.jpg"
+"image": "img/2026-12-25-acf6f23108.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-25-7470ca37f2",
@@ -1572,7 +1576,8 @@
 "text": "Das Fazit fällt gemischt aus. Die Simulation eines Automotors gelang laut dem Tester hervorragend. Bei einem Formel-1-Boxenstopp fuhr der Wagen dagegen durch die eigene Mannschaft, und Astras Version sah deutlich besser aus.\n\nKritisch sieht er auch, dass innerhalb einer Woche bereits das dritte große Labor sein bestes Modell mit Sperren versieht. Er bezweifelt, dass diese bei ernsthafter Forschung nur eines von tausend Gesprächen betreffen.",
 "duration": 1891,
 "views": 32812,
-"image": "img/2026-12-25-8dc47410dc.jpg"
+"image": "img/2026-12-25-8dc47410dc.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-25-1d92c80e82",
@@ -1588,7 +1593,8 @@
 "text": "Die frühere Technikleiterin bei AWS führt heute die Firma LevelUp Labs. Ihr Video behandelt feste Abläufe, eigenständige Agenten und Systeme aus mehreren Agenten. Zu jedem Muster geht es darum, welches Problem es löst.\n\nEin weiteres Thema sind Zielkonflikte, etwa zwischen der Selbstständigkeit der KI und menschlicher Kontrolle. Das Video richtet sich an Entwickler, die Agenten nicht nur vorführen, sondern dauerhaft betreiben wollen.",
 "duration": 1336,
 "views": 8326,
-"image": "img/2026-12-25-1d92c80e82.jpg"
+"image": "img/2026-12-25-1d92c80e82.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-25-1f88b339d4",
@@ -1604,7 +1610,8 @@
 "text": "Ein Beispiel: Ein Agent liest jede Zahl einer Tabelle richtig, schreibt aber eine in die falsche Spalte. Würden die eigenen Tests das bemerken? Liu schätzt, dass das Festlegen der richtigen Prüfungen bis zu 70 Prozent der Arbeit an KI-Systemen für Unternehmen ausmacht. Öffentliche Benchmarks sagten darüber wenig aus.\n\nWeitere Themen sind der Wandel von einfachen RAG-Systemen zu Agenten, Context Engineering, die Zukunft der Softwareentwicklung, das Gründen in jungen Jahren und die Lage bei Einstiegsjobs.",
 "duration": 3143,
 "views": 1920,
-"image": "img/2026-12-25-1f88b339d4.jpg"
+"image": "img/2026-12-25-1f88b339d4.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-25-2386ef5004",
@@ -1620,7 +1627,8 @@
 "text": "Eigentlich belegt DeepSeek-V4.1-Flash-1214 rund 510 GB und verlangt teure Server. Jemand brachte es jedoch auf einem Laptop zum Laufen, mit 128.000 Token Kontext. Das Video schlüsselt auf, wohin der Speicher geht und warum große Teile des Modells nur selten gelesen werden müssen.\n\nBesprochen wird auch eine stark verkleinerte Fassung mit 1,75 Bit und wie gut sie in Tests abschneidet. Es folgen Einstellungen für Karten von 6 bis 96 GB und eine Anleitung. Der Download ist 231,64 GB groß.",
 "duration": 950,
 "views": 9019,
-"image": "img/2026-12-25-2386ef5004.jpg"
+"image": "img/2026-12-25-2386ef5004.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-25-06a5880b4f",
@@ -1746,7 +1754,8 @@
 "text": "Claude Code sollte einen Bild-Upload für Profile bauen. Das gelang dreimal, doch alle sechs Regeln aus dem passenden Skill blieben jedes Mal unbeachtet. Bevor man die Anleitung umschreibt, sollte man deshalb prüfen, ob sie überhaupt gelesen wurde.\n\nDer Tipp: Dieselbe Anfrage in einem neuen Chat mit gleichem Ausgangscode stellen und den Skill ausdrücklich aufrufen. Danach kontrolliert man eine Regel, deren Verletzung man dem Ergebnis nicht ansieht.",
 "duration": 536,
 "views": 178,
-"image": "img/2026-12-25-7df5ffc7eb.jpg"
+"image": "img/2026-12-25-7df5ffc7eb.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-25-d34425ff64",
@@ -1762,7 +1771,8 @@
 "text": "Bei vielen „offenen“ Modellen sind nur die Gewichte öffentlich, nicht aber Trainingsdaten und Quellcode. Das Video erklärt diese Begriffe anhand bekannter Beispiele.\n\nAußerdem geht es um Einschränkungen in den Lizenzen, um die kommerzielle Nutzung und darum, welche Art von Modell sich für Entwickler eignet.",
 "duration": 787,
 "views": 5665,
-"image": "img/2026-12-25-d34425ff64.jpg"
+"image": "img/2026-12-25-d34425ff64.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-25-8e537f9b6a",
@@ -1806,7 +1816,8 @@
 "text": "NeuralSplice schaltet sich vor vorhandene Programme wie llama.cpp, MLX oder vLLM und sagt Teile der Antwort voraus. Der Kanal „Cloud Codes“ erklärt, was hinter den beiden viel geteilten Tempoangaben steckt und wie viel davon im Alltag übrig bleibt.\n\nWichtig ist ein Nebeneffekt: Durch einen Rundungsunterschied fielen manche Antworten anders aus als ohne das Werkzeug. Das Video geht darauf ein, ob die Korrektur einen Teil der Beschleunigung kostet und für wen sich der Einsatz lohnt.",
 "duration": 629,
 "views": 11310,
-"image": "img/2026-12-25-01278b6223.jpg"
+"image": "img/2026-12-25-01278b6223.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-25-25c15ff11a",
@@ -1835,7 +1846,8 @@
 "text": "Kleine Dienste zu bauen ist leicht. Schwierig wird es, wenn sie miteinander sprechen, Daten teilen und Ausfälle überstehen sollen. Behandelt werden unter anderem API Gateway, eine Datenbank je Dienst, Circuit Breaker, ereignisgesteuerte Nachrichten, Service Discovery, Saga, verteiltes Tracing und Transactional Outbox.\n\nDie Übersicht eignet sich laut Kanal zur Vorbereitung auf Architekturgespräche ebenso wie für echte Projekte.",
 "duration": 1090,
 "views": 79,
-"image": "img/2026-12-25-b1a483da2b.jpg"
+"image": "img/2026-12-25-b1a483da2b.jpg",
+"topic": "Software-Architektur"
 },
 {
 "key": "2026-12-25-2e5a7567d2",
@@ -1851,7 +1863,8 @@
 "text": "Sprachmodelle lernen, indem sie das nächste Wort erraten. Das Video überträgt dieses Prinzip auf Fotos und zeigt, warum das nicht das gewünschte Ergebnis bringt. Ein Modell, das Pixel vorhersagt, malt Zebras zum Beispiel grau.\n\nAus den Korrekturen entsteht nach und nach eine JEPA-Architektur. Sie vergleicht innere Darstellungen statt Bildpunkten und gewinnt die passenden Paare direkt aus den Daten. Zum Schluss geht es darum, wie ein Modell schummeln kann, indem es alle Fotos gleich abbildet, und welche zwei Gegenmittel üblich sind.",
 "duration": 1034,
 "views": 4909,
-"image": "img/2026-12-25-2e5a7567d2.jpg"
+"image": "img/2026-12-25-2e5a7567d2.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-25-221d5fba85",
@@ -2005,7 +2018,8 @@
 "text": "Laut einer Sicherheitsfirma wurden etwa 10.000 bösartige Skills über die Plattform skills.sh verbreitet. Einige galten in drei verschiedenen Sicherheitsprüfungen als unbedenklich.\n\nDas Video beschreibt, wie die Fälschungen in den Ranglisten nach oben kamen, was sie unter Windows und macOS stehlen und warum die Prüfungen versagten. Dazu gibt es eine Anleitung für den eigenen Rechner und drei Regeln vor jeder neuen Installation.",
 "duration": 482,
 "views": 23787,
-"image": "img/2026-12-25-c43c425b95.jpg"
+"image": "img/2026-12-25-c43c425b95.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-25-34ebe0e7a1",
@@ -2021,7 +2035,8 @@
 "text": "Werden Ergebnisse nicht jedes Mal neu aus der Datenbank geholt, sinkt deren Last, und Antworten kommen schneller. Besonders lohnt sich das bei Anwendungen, die viel lesen und wenig schreiben.\n\nDer Kanal „The Curious Coder“ erklärt zunächst Nutzen und Folgen fehlenden Cachings, danach folgt die Umsetzung in einer Spring-Boot-Anwendung.",
 "duration": 1565,
 "views": 2227,
-"image": "img/2026-12-25-34ebe0e7a1.jpg"
+"image": "img/2026-12-25-34ebe0e7a1.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-25-f278851f40",
@@ -2147,7 +2162,8 @@
 "text": "Auf einer einzigen Grafikkarte und ohne Internet lassen sich heute Modelle nutzen, die ungefähr auf dem Stand der besten Systeme von vor zwei Jahren liegen. Dafür braucht es weder ein Abo noch müssen Daten an einen Cloud-Anbieter gehen.\n\nDas Video klärt, was ein lokales Modell ist, welche Programme es ausführen und wie man Namen wie „Qwen3.8-27B-Q4_K_M.gguf“ liest. Außerdem wird gezeigt, was mit 8, 12, 16 und 32 GB Grafikspeicher realistisch ist. Eine Installationsanleitung soll folgen.",
 "duration": 2645,
 "views": 9483,
-"image": "img/2026-12-25-53e920f95d.jpg"
+"image": "img/2026-12-25-53e920f95d.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-25-325e0e5425",
@@ -2232,7 +2248,8 @@
 "text": "Dory 2.0 stammt aus Nvidias Nemotron Labs. Das Modell durchläuft seine Schichten mehrfach und kommt so mit wenigen Parametern aus. Neu ist laut Video, dass sich die Zahl der Schleifen bei jeder Anfrage einstellen lässt.\n\nWitteveen vergleicht die Version mit dem Vorgänger und erläutert Verfügbarkeit, Lizenz und den Betrieb auf eigener Hardware. Die Gewichte stehen auf Hugging Face bereit.",
 "duration": 1099,
 "views": 24309,
-"image": "img/2026-12-25-27192f4bba.jpg"
+"image": "img/2026-12-25-27192f4bba.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-25-799fdb95fe",
@@ -2315,7 +2332,8 @@
 "text": "Ein Container teilt sich den Kernel mit dem Server, hat aber eigene Dateien und eine eigene Geräteliste. Deshalb sieht er die Grafikkarte nicht, selbst wenn der Server sie problemlos nutzt. Den Treiber ins Image zu kopieren scheint naheliegend, scheitert aber, sobald der nächste Server eine andere Version hat.\n\nDas Video erklärt, was auf den Server und was ins Image gehört und wie ein einziger Schalter beides verbindet. Vorgeführt wird das auf einem echten GPU-Server.",
 "duration": 654,
 "views": 3830,
-"image": "img/2026-12-25-62ad7d60f9.jpg"
+"image": "img/2026-12-25-62ad7d60f9.jpg",
+"topic": "Cloud Native"
 },
 {
 "key": "2026-12-25-d1d1fcc965",
@@ -2372,7 +2390,8 @@
 "text": "Gebaut wird ein Assistent für den Kundensupport, der sich an Geschäftsregeln hält. Einfache Prompts reichen dafür laut Video nicht aus.\n\nGezeigt werden System-, Nutzer- und KI-Nachrichten in LangChain4j sowie das Arbeiten mit Beispielen im Prompt. Zu Beginn wird der Wechsel von Ollama zu OpenAI vorgeführt, der Code ist öffentlich.",
 "duration": 1165,
 "views": 138,
-"image": "img/2026-12-25-26c044042b.jpg"
+"image": "img/2026-12-25-26c044042b.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-25-8c55ea5399",
@@ -2472,7 +2491,8 @@
 "text": "Hashimoto hat die Firma hinter Terraform mitgegründet und zog sich aus der Führung zurück, um wieder zu programmieren. Heute lässt er Dutzende Agenten gleichzeitig arbeiten.\n\nDas Video zeigt seinen Aufbau und nennt sechs Fähigkeiten, die in der Softwareentwicklung weiterhin zählen. Zudem geht es darum, wie Berufseinsteiger sie erwerben können.",
 "duration": 897,
 "views": 4218,
-"image": "img/2026-12-25-ecd8bf062e.jpg"
+"image": "img/2026-12-25-ecd8bf062e.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-25-3c53659187",
@@ -2488,7 +2508,8 @@
 "text": "Die Aufgaben reichen von Blender-Welten, 3D-Szenen und Voxel-Landschaften über SVG-Grafiken und Webseiten bis zur Fehlersuche im Code und zum Programmieren als Agent.\n\nBeide bekommen die gleichen Prompts und werden nach demselben kanaleigenen Punktesystem bewertet. Die Beschreibung verrät nicht, wer gewinnt.",
 "duration": 1409,
 "views": 2243,
-"image": "img/2026-12-25-3c53659187.jpg"
+"image": "img/2026-12-25-3c53659187.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-25-586c8440e9",
@@ -2532,7 +2553,8 @@
 "text": "Das US-Unternehmen Figure entwickelt humanoide Roboter für Arbeit in Fabriken und Haushalten. Der Betreiber des Kanals hält die gängige Deutung der 400 Geräte für falsch und legt im Video seine Sicht dar. Die Beschreibung nennt keine weiteren Einzelheiten.",
 "duration": 1842,
 "views": 9390,
-"image": "img/2026-12-25-c9ffcfde4a.jpg"
+"image": "img/2026-12-25-c9ffcfde4a.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-25-9bdfd7ca04",
@@ -2630,7 +2652,8 @@
 "text": "Unterschieden werden einmalige Kosten für Entwicklung und Training und laufende Kosten für den Betrieb. Einfluss haben Modellgröße, Antwortzeit, Zahl der Anfragen, Daten und Infrastruktur.\n\nJe nach Einsatz sieht die Rechnung anders aus: Ein Chatbot muss schnell antworten, eine Stapelverarbeitung kann warten, und ein Agent ruft das Modell für eine Aufgabe viele Male auf.",
 "duration": 629,
 "views": 35879,
-"image": "img/2026-12-25-70f9d66eeb.jpg"
+"image": "img/2026-12-25-70f9d66eeb.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-25-8d51db9254",
@@ -2797,7 +2820,8 @@
 "text": "Neysa, Sarvam AI und Emergent sind nun jeweils mehr als eine Milliarde Dollar wert. Laut dem Datendienst Tracxn gingen jedoch 90 Prozent der indischen KI-Investitionen in nur zehn Finanzierungsrunden.\n\nDie Zahl der KI-Start-ups, die erstmals Geld erhielten, sank um 60 Prozent auf 24. Das Video fragt, ob ein goldenes Zeitalter beginnt oder alle anderen ausgehungert werden.",
 "duration": 365,
 "views": 2414,
-"image": "img/2026-12-25-5b2f28d53c.jpg"
+"image": "img/2026-12-25-5b2f28d53c.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-25-f64d86b78b",
@@ -2854,7 +2878,8 @@
 "text": "DeepSeek teilte am 14. Dezember mit, dass V4.1 Flash gemeinsam auf Nvidia-Prozessoren und Huaweis Ascend 950D trainiert wurde. Noch 16 Monate zuvor hieß es, dem Unternehmen sei auf Huawei-Hardware kein einziger erfolgreicher Trainingslauf für R2 gelungen.\n\n„Teraflop Times“ erklärt den Unterschied zwischen Vor- und Nachtraining und warum Nvidias Software CUDA schwerer zu ersetzen ist als die Chips selbst. Die Erfolgsquote des Modells beim Schreiben von Ascend-Kernels stieg demnach von 50 auf 65,3 Prozent.",
 "duration": 986,
 "views": 2985,
-"image": "img/2026-12-25-4bf4395027.jpg"
+"image": "img/2026-12-25-4bf4395027.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-25-8097098cc0",
@@ -3394,7 +3419,8 @@
 "text": "Am 13. Dezember schrieb ein Doktorand im ersten Jahr, er habe JEPA vollständig gelöst. Auf diese Architektur setzt LeCun mit seinem Milliarden-Start-up. „Know Tech Better“ erklärt, was JEPA von Chatbots unterscheidet und warum die Idee für Roboter wichtig ist.\n\nDer Kanal betont, dass es zum Stand 24. Dezember weder eine Arbeit noch Code oder Testergebnisse gibt. LeCun hat die Behauptung nicht bestätigt, und nichts deutet bisher darauf hin, dass JEPA Sprachmodelle ablöst.",
 "duration": 285,
 "views": 90,
-"image": "img/2026-12-25-d26c39b3ee.jpg"
+"image": "img/2026-12-25-d26c39b3ee.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-25-d533aed7f6",
@@ -3438,7 +3464,8 @@
 "text": "Offene Modelle kommen demnach auf 78 Prozent aller Token, während Metas Llama unter ein Zehntelprozent gefallen ist. Der Anteil des führenden Programmiermodells an den Ausgaben sank von etwa drei Vierteln auf 17 Prozent. Der durchschnittliche Preis je Token ging um 84 Prozent zurück, vor allem durch Zwischenspeicherung von Prompts.\n\nEin DeepSeek-Modell wird von 50 Anbietern verkauft, mit bis zu 17-fachen Preisunterschieden. Am 6. Februar verbrauchten Agenten auf OpenRouter erstmals mehr Token als Menschen.",
 "duration": 430,
 "views": 36672,
-"image": "img/2026-12-25-0bc4348e34.jpg"
+"image": "img/2026-12-25-0bc4348e34.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-25-866a1dcb29",
@@ -3495,7 +3522,8 @@
 "text": "Statt alle Teile gleich stark zu verkleinern, berechnet das Programm für jedes Stück den Schaden und sucht die beste Verteilung innerhalb eines Speicherlimits. So schrumpft Qwen4-35B-A3B von 69 auf 14 GB und behält laut Video 99,75 Prozent seiner Leistung beim logischen Denken.\n\nFür Smartphones mit 8 GB gibt es eine Fassung mit 3,5 GB. Selten genutzte Experten des Modells werden stärker komprimiert, empfindliche Teile bleiben in voller Genauigkeit.",
 "duration": 621,
 "views": 8787,
-"image": "img/2026-12-25-6e64dcafa3.jpg"
+"image": "img/2026-12-25-6e64dcafa3.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-25-c3b19866b4",
@@ -3539,7 +3567,8 @@
 "text": "Verglichen wurden zwei unzensierte Varianten mit dem offiziellen Modell. Zu den Angriffen gehörten eine präparierte Rechnung und eine Übernahme in weniger als einer Sekunde. Insgesamt liefen mehr als 8.500 weitere Versuche, um wirksame Abwehrmaßnahmen zu finden.\n\nAußerdem wurden die elf beliebtesten unzensierten Modellsammlungen geprüft, auch auf Schadcode in den Dateien. Hohe Downloadzahlen sind laut Video kein Zeichen für Sicherheit. Ergänzend gibt es eine Fünf-Minuten-Prüfung für eigene Modelle.",
 "duration": 1206,
 "views": 29896,
-"image": "img/2026-12-25-fd43e32898.jpg"
+"image": "img/2026-12-25-fd43e32898.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-25-f5802684cd",

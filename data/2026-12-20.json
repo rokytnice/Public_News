@@ -206,7 +206,8 @@
 "text": "In diesem knapp einstündigen Video stellt der deutschsprachige Kanal The Morpheus Tutorials das Modell vor, das für den Creator derzeit das beste mit offenen Gewichten ist. Gezeigt wird unter anderem, wie MiniMax M4 über MCP Bilder, 3D-Modelle, Sounds, Ansagen und Musik für das Spiel NAHT erzeugt. Das Video enthält Werbung für den Partner Higgsfield.",
 "duration": 3545,
 "views": 1344,
-"image": "img/2026-12-20-c0c5c860f1.jpg"
+"image": "img/2026-12-20-c0c5c860f1.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-598a72a386",
@@ -291,7 +292,8 @@
 "text": "Der Kanal WorldofAI hat Metas Muse Glimmer 1.5 30B und Qwen 4 35B A3B auf einer RTX 4090 gegeneinander antreten lassen. In den Basistests dekodierte Qwen etwa 2,7-mal so schnell wie Muse Glimmer.\n\nDas Video vergleicht darüber hinaus die Qualität der Antworten in mehreren Aufgaben. Es ist von Firecrawl gesponsert.",
 "duration": 1501,
 "views": 2760,
-"image": "img/2026-12-20-5599ab63b1.jpg"
+"image": "img/2026-12-20-5599ab63b1.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-163385d5cd",
@@ -487,7 +489,8 @@
 "text": "Alex Finn stellt den „Persistent Mode“ von ChatGPT 6.3 Astra vor, einen dauerhaft laufenden Modus, der ihm zufolge so mächtig ist, dass er sich „illegal“ anfühle. Das Video zeigt Beispiele, erklärt, was der Modus ist und wie man ihn einrichtet, und stellt Anwendungsfälle samt Prompt vor. Finn bewirbt dabei auch seine Vibe-Coding-Akademie und sein Startup.",
 "duration": 1533,
 "views": 23965,
-"image": "img/2026-12-20-17224d2449.jpg"
+"image": "img/2026-12-20-17224d2449.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-20-aea724f468",
@@ -516,7 +519,8 @@
 "text": "Bart hat 31 lokale KI-Engines auf einem Mac mini in der Grundausstattung mit 16 GB ausprobiert. Ziel war, Qwen 4 in 4-Bit mit 40 Tokens pro Sekunde laufen zu lassen und einen frischen Prompt mit 40.000 Tokens zu verarbeiten. Er prüfte, was jede Engine tatsächlich lieferte, wie lange das erste Wort dauerte und wie viele Daten auf die SSD geschrieben wurden.\n\nDanach musste das Modell eine Ferienwohnungs-Buchungsapp reparieren und ein Tower-Defense-Spiel bauen.",
 "duration": 973,
 "views": 4234,
-"image": "img/2026-12-20-74b626b621.jpg"
+"image": "img/2026-12-20-74b626b621.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-0a15de9223",
@@ -532,7 +536,8 @@
 "text": "Mistral 5 Nano ist ein offenes Modell mit 95 Milliarden Parametern, für das Mistrals eigene Modellkarte eine H100 voraussetzt. Trotzdem betreiben Nutzer es auf Grafikkarten mit 12 GB mit mehr als 30 Tokens pro Sekunde, auf einer RTX 3090 mit über 100. Im unabhängigen Index von Artificial Analysis erreicht es 33 Punkte, Qwen 4 35B A3B kommt auf 24.\n\nDas Video zeigt die Einrichtung für alle Karten ab 12 GB sowie für Macs, Strix Halo und DGX Spark. Wichtigste Voraussetzung: 64 GB Arbeitsspeicher im System.",
 "duration": 965,
 "views": 12789,
-"image": "img/2026-12-20-0a15de9223.jpg"
+"image": "img/2026-12-20-0a15de9223.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-d909fed9bf",
@@ -576,7 +581,8 @@
 "text": "Die Flash-Version von Mistral 5 spielte bereits in der Spitzenklasse mit. Im Video prüft der Kanal xCreate, ob die deutlich kleinere Nano-Variante, die in der Vorschau-Fassung „NemoChonk Nano“ nur 63 GB groß ist, noch mithalten kann. Das Modell hat 95 Milliarden Parameter, von denen jeweils 7 Milliarden aktiv sind.\n\nGetestet wird lokal auf einem Mac Studio mit M3 Ultra und 512 GB Arbeitsspeicher, mit der Software Inferencer. Die Aufgaben reichen von 3D-Spielen und Filmsequenzen über Business-Anwendungen und Cybersicherheit bis zu Logik und Mathematik. Am Ende steht der Vergleich mit Qwen 4 und weiteren lokalen Modellen.",
 "duration": 1206,
 "views": 530,
-"image": "img/2026-12-20-a4872d57ec.jpg"
+"image": "img/2026-12-20-a4872d57ec.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-8feee570d7",
@@ -592,7 +598,8 @@
 "text": "Das Video testet FieldCamp, eine KI-gestützte Plattform für Außendienst- und Handwerksbetriebe. Am Beispiel eines Heizungs- und Klimabetriebs zeigt der Creator, wie ein KI-Agent Kundenanrufe beantwortet, Online-Buchungen annimmt, Techniker einplant und Aufträge verwaltet.\n\nZiel ist, verpasste Aufträge zu reduzieren und Abläufe zu vereinfachen. Das Video ist eine Produktvorstellung mit Werbelink.",
 "duration": 486,
 "views": 1640,
-"image": "img/2026-12-20-8feee570d7.jpg"
+"image": "img/2026-12-20-8feee570d7.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-20-3966f053f9",
@@ -635,7 +642,8 @@
 "text": "Im Video bespricht Eli the Computer Guy Berichte, wonach große chinesische KI-Unternehmen aus Liefervereinbarungen für Speicherchips mit den südkoreanischen Herstellern Samsung und SK Hynix aussteigen. Er ordnet das in die Folgen der US-Sanktionen gegen China ein und fragt, was das für die von ihm so genannte KI-Blase bedeutet. Die Videobeschreibung enthält keine weiteren inhaltlichen Angaben.",
 "duration": 1596,
 "views": 4267,
-"image": "img/2026-12-20-80d9036b8f.jpg"
+"image": "img/2026-12-20-80d9036b8f.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-20-e5615d2365",
@@ -705,7 +713,8 @@
 "text": "Riley Brown glaubt, dass 2027 jemand, der nie eine Zeile Code geschrieben hat, ein Spiel bauen wird, das besser ist als Call of Duty und das über eine Million Menschen gleichzeitig spielen. Das ist eine seiner sechs KI-Vorhersagen für das kommende Jahr.\n\nIm Video zeigt er außerdem, wie er seinen Mac per Sprache mit Skydive steuert, wie er eine 3D-Animation mit Code erstellt und wie er das Video selbst mit KI geschnitten hat.",
 "duration": 2306,
 "views": 30202,
-"image": "img/2026-12-20-2d7338dc9b.jpg"
+"image": "img/2026-12-20-2d7338dc9b.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-20-a3b0628499",
@@ -761,7 +770,8 @@
 "text": "In Metas eigener Benchmark-Tabelle liegt Muse Glimmer 1.5 in 26 von 27 Zeilen vor Qwen 4 35B-A3B. Der Kanal Weights & Wonders hat beide Modelle auf demselben PC mit zwei RTX 5060 Ti getestet: zuerst Schreib- und Lesegeschwindigkeit und wie viel Kontext auf 32 GB VRAM passt, dann drei reale Aufgaben mit je einem KI-Agenten, darunter ein 30-sekündiger Motion-Clip.",
 "duration": 1268,
 "views": 7722,
-"image": "img/2026-12-20-f378d86f82.jpg"
+"image": "img/2026-12-20-f378d86f82.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-7517a86733",
@@ -790,7 +800,8 @@
 "text": "Das chinesische KI-Werkzeug ARTEX wird laut 9 News Australia mit dem massiven Anstieg von Cyberangriffen auf australische Unternehmen und Einrichtungen in Verbindung gebracht. Der Beitrag erklärt, was hinter ARTEX steckt und warum Sicherheitsexperten es für die Angriffswelle verantwortlich machen.",
 "duration": 297,
 "views": 125954,
-"image": "img/2026-12-20-507eee7bf0.jpg"
+"image": "img/2026-12-20-507eee7bf0.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-20-47bb2cc802",
@@ -806,7 +817,8 @@
 "text": "Fahd Mirza installiert im Video Nemotron-Labs Cascade-3, ein offenes Mixture-of-Experts-Modell von Nvidia mit 30 Milliarden Parametern, von denen jeweils 3 Milliarden aktiv sind. Es wird lokal über vLLM bereitgestellt.\n\nIm Test stehen praktische Programmieraufgaben: eine Fehlerbehebung, eine Migration von Oracle zu Databricks und ein Spaßtest. Mirza erklärt außerdem das Trainingsverfahren MoPD, geht auf die Benchmarks ein und zieht ein Fazit, wie gut sich das Modell für agentisches Programmieren eignet.",
 "duration": 690,
 "views": 1104,
-"image": "img/2026-12-20-47bb2cc802.jpg"
+"image": "img/2026-12-20-47bb2cc802.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-8f3db5871c",
@@ -863,7 +875,8 @@
 "text": "Niemand kann bislang sagen, ob eine KI etwas empfindet, nicht einmal ihre Entwickler. Wissenschaftler haben Anzeichen vorgeschlagen, auf die man achten könnte. Das Video unterzieht sechs davon demselben Test: Kann eine KI ihn bestehen oder nur vortäuschen?\n\nEines der Kriterien ist laut Beschreibung auch für die Sicherheit der eigenen KI wichtig. Zu Wort kommt unter anderem ein Nobelpreisträger, der meint, KIs hätten bereits eine Form von Bewusstsein.",
 "duration": 895,
 "views": 2926,
-"image": "img/2026-12-20-b6749d1adf.jpg"
+"image": "img/2026-12-20-b6749d1adf.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-20-3a633f275f",
@@ -879,7 +892,8 @@
 "text": "Chinas Außenamtssprecher Guo Jiakun sagt, US-Präsident Donald Trump sei bereit, den Export von mehr amerikanischen KI-Chips nach China zu erlauben. Das wäre eine möglicherweise bedeutende Wende im Technologie-Wettstreit zwischen Washington und Peking.\n\nDer Beitrag der Hindustan Times fragt, ob wirtschaftliche Interessen die US-Strategie gegenüber China zu verändern beginnen und was das für den Wettlauf um künstliche Intelligenz bedeutet.",
 "duration": 998,
 "views": 1993,
-"image": "img/2026-12-20-3a633f275f.jpg"
+"image": "img/2026-12-20-3a633f275f.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-20-a73a9e3abf",
@@ -908,7 +922,8 @@
 "text": "Brooke Wright knüpft an ihr vorheriges Video an, in dem sie davon abriet, eigene KI-Agenten zu bauen; es erreichte über 250.000 Aufrufe. Die häufigste Frage in den Kommentaren war, was man stattdessen bauen solle. Ihre Antwort ist ein „AI HQ“: ein einziger Ordner mit einfachen Textdateien, den sie mit Claude Code nutzt.\n\nDamit führt sie nach eigenen Angaben zwei Unternehmen, darunter Discotech, ein Festival in Sydney für fast 250 Frauen, ohne Team, nur mit einer Auftragnehmerin. Im Video öffnet sie alle sechs Teile ihres Systems und erklärt, wie sie aufgebaut sind und zusammenspielen.",
 "duration": 1408,
 "views": 9939,
-"image": "img/2026-12-20-b03501693d.jpg"
+"image": "img/2026-12-20-b03501693d.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-cc8a6d111e",
@@ -1034,7 +1049,8 @@
 "text": "Paradev, früher Superset, ist eine kostenlose Open-Source-App für den Mac, die Claude Code, Codex und andere Coding-Agenten parallel ausführt, jede Aufgabe in einem eigenen Git-Worktree. So kommen sich die Agenten im selben Repository nicht in die Quere.\n\nIm Video wird Paradev von Grund auf eingerichtet. Anschließend bekommen Opus 5.5, GPT-6.2 Sol und Sonnet 5.5 gleichzeitig drei Aufgaben im selben Repository. Am Ende werden die drei entstandenen Pull Requests geprüft und zusammengeführt.",
 "duration": 487,
 "views": 4904,
-"image": "img/2026-12-20-2efe662456.jpg"
+"image": "img/2026-12-20-2efe662456.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-1f74f5ee2f",
@@ -1064,7 +1080,8 @@
 "text": "In diesem rund zweistündigen Tutorial zeigt Trainer Shiva Rama Krishna von Naresh IT, wie man mit n8n einen eigenen KI-Agenten erstellt. Programmierkenntnisse sind laut Beschreibung nicht nötig.\n\nDas Video erklärt, was n8n ist und wie es KI-Modelle, Anwendungen und Workflows verbindet, um intelligente Automatisierungen zu bauen. Schritt für Schritt entsteht ein erster Agent, an dem die Grundprinzipien von KI-Agenten deutlich werden.",
 "duration": 7368,
 "views": 3327,
-"image": "img/2026-12-20-7103932453.jpg"
+"image": "img/2026-12-20-7103932453.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-d28a5b66f5",
@@ -1147,7 +1164,8 @@
 "text": "Eine Masche so alt wie die Zeit: Angeblich gibt es etwas umsonst oder zum Spottpreis. Der Kanal Jamlab nimmt Werbeanzeigen auseinander, die derzeit YouTube fluten. Darin verkündet ein älteres Ehepaar, es schließe sein Geschäft und verkaufe die Restbestände.\n\nLaut Video gibt es Hunderte KI-generierte Klone solcher Anzeigen. Tatsächlich werde Dropshipping-Schmuck zu überhöhten Preisen verkauft. Jamlab zeigt, wie die Anzeigen aufgebaut sind und woran man sie erkennt.",
 "duration": 1323,
 "views": 50538,
-"image": "img/2026-12-20-4bd1622227.jpg"
+"image": "img/2026-12-20-4bd1622227.jpg",
+"topic": "Fake Shops / Scams"
 },
 {
 "key": "2026-12-20-9523e4111b",
@@ -1202,7 +1220,8 @@
 "text": "In der wöchentlichen Runde von Alex Kantrowitz mit Ranjan Roy (Margins) geht es um OpenAIs beeindruckende neue Sprachoberfläche Skydive und ihre eigenen Erfahrungen damit, auch um die Frage, ob sie die Art verändert, wie wir Computer nutzen.\n\nWeitere Themen: wie KI die Buchhaltung übernimmt, welche Folgen es für die Privatsphäre hat, wenn KI alles auf dem Bildschirm sieht, warum Skydive eine Gefahr für Apple ist und was Siri hätte sein sollen, Metas Ambitionen für 2027 und Microsofts Probleme mit Copilot.",
 "duration": 2545,
 "views": 9706,
-"image": "img/2026-12-20-87e1368a65.jpg"
+"image": "img/2026-12-20-87e1368a65.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-510294008d",
@@ -1218,7 +1237,8 @@
 "text": "Der Creator MoSidd hat eine KI-Filmszene mit Claude Code und Remotion erstellt, einer Bibliothek, mit der sich Videos in Code beschreiben lassen. Seine Botschaft: Für sogenannte Blockout-Videos, also grobe Vorvisualisierungen, braucht man Blender nicht mehr, und man kann alles von Anfang bis Ende im Claude-Code-Fenster erledigen.\n\nIm Tutorial zeigt er Schritt für Schritt, wie Claude die Kamerafahrt in Remotion programmiert und wie die Szene entsteht.",
 "duration": 449,
 "views": 3662,
-"image": "img/2026-12-20-510294008d.jpg"
+"image": "img/2026-12-20-510294008d.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-2947d8b515",
@@ -1234,7 +1254,8 @@
 "text": "Ein Kommentator riet Dylan J. Tettemer, keine Zeit mehr damit zu verschwenden, sein Betriebssystem von Hand zu schreiben, und stattdessen KI zu nutzen. In diesem kurzen Video antwortet er darauf.\n\nSeine Argumente: Der Code, den die Modelle ausgeben, stamme ursprünglich von Menschen; bei einem solchen Projekt sei die Mühe der eigentliche Sinn; und schneller zu werden sei nie die Lösung für schwierige Probleme gewesen. Außerdem erklärt er, warum er glaubt, dass die Architektur der Sprachmodelle an eine Grenze stößt, und warum ein Harness daran nichts ändert.",
 "duration": 308,
 "views": 9223,
-"image": "img/2026-12-20-2947d8b515.jpg"
+"image": "img/2026-12-20-2947d8b515.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-3bbada051d",
@@ -1250,7 +1271,8 @@
 "text": "Ausgerechnet Meta hat über Nacht ein lokales 30B-Modell veröffentlicht, das im fünfteiligen Vergleich von Onur Sinoplu 21 von 21 Punkten holt, auf einer einzigen RTX 3090 mit bis zu 140 Tokens pro Sekunde. Das Video zeigt Praxistests, einen Trick mit einer 15,7 GB großen Unsloth-Fassung, die dreimal schneller auf nur einer Grafikkarte läuft, und den Vergleich mit Qwen 4, Mistral 5 Nano und GPT-6 Luna Max anhand von Artificial Analysis.",
 "duration": 442,
 "views": 1348,
-"image": "img/2026-12-20-3bbada051d.jpg"
+"image": "img/2026-12-20-3bbada051d.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-423b64b12c",
@@ -1266,7 +1288,8 @@
 "text": "Im offiziellen OpenAI-Video führt Romain Huet, Leiter Developer Experience, durch die Neuerungen von GPT-6.3 Astra und zeigt, wie man das Modell in Codex und über die OpenAI-API nutzt.\n\nZu sehen sind die Programmierfähigkeiten des Modells und der neue „Persistent Mode“ in Codex, mit dem sich große Projekte wie 3D-Modellierung über längere Zeit bearbeiten lassen. Außerdem demonstriert Huet das verbesserte Gespür für Frontend-Design. Zum Schluss greift er zur Gitarre, um das native Verständnis von Audio und Video zu testen.",
 "duration": 496,
 "views": 265684,
-"image": "img/2026-12-20-423b64b12c.jpg"
+"image": "img/2026-12-20-423b64b12c.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-05b39e8b4f",
@@ -1282,7 +1305,8 @@
 "text": "Laut Duncan Rogoff haben Anthropics eigene Ingenieure aufgehört, für jede Aufgabe einen eigenen Agenten zu bauen, und bauen stattdessen Skills. Wer viele halbfertig trainierte Agenten betreue, wisse, wie viel Aufsicht das erfordere.\n\nDie Lösung sei ein einziger leistungsfähiger Agent wie Claude Code, ausgestattet mit Skills: Ordnern, die Claude das eigene Fachwissen für eine bestimmte Aufgabe mitgeben. Im Video zeigt er, wie solche Skills aufgebaut sind und eingesetzt werden.",
 "duration": 855,
 "views": 9116,
-"image": "img/2026-12-20-05b39e8b4f.jpg"
+"image": "img/2026-12-20-05b39e8b4f.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-dae2423a0e",
@@ -1367,7 +1391,8 @@
 "text": "Anthropic hat Claude Conjectures veröffentlicht: Teams von Claude-Agenten durchsuchten öffentlich verfügbare DNA-Daten und lieferten Zehntausende möglicher Entdeckungen in der Biologie. Anthropic hat die 270 besten veröffentlicht und stellt bis zu 100 Millionen Dollar bereit, damit Wissenschaftler sie überprüfen.\n\nDas Video geht durch, was „Model 7“ gefunden hat, und stellt die besten Entdeckungen einzeln vor, darunter eine neue Familie DNA-schneidender Enzyme namens FRIDGE.",
 "duration": 868,
 "views": 11033,
-"image": "img/2026-12-20-fcef007412.jpg"
+"image": "img/2026-12-20-fcef007412.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-d608a5b048",
@@ -1410,7 +1435,8 @@
 "text": "Claude Projects bietet einen Hauptchat, der für jede Aufgabe einen separaten Thread verwaltet. Nate Herk, der nach eigenen Angaben eine KI-Agentur auf über eine Million Dollar Jahresumsatz gebracht hat, zeigt, wie er seine Projekte vollständig in der Cloud betreibt, sodass er sie auch vom Handy aus nutzen kann.\n\nAls Beispiel verwandelt sein Instagram-Projekt vier X-Beiträge in Karussell-Posts. Außerdem erklärt er, wann er Projects einsetzen würde und wann andere Werkzeuge besser passen.",
 "duration": 771,
 "views": 75364,
-"image": "img/2026-12-20-aef680df8c.jpg"
+"image": "img/2026-12-20-aef680df8c.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-1192d436a2",
@@ -1426,7 +1452,8 @@
 "text": "Der Creator gab Claude Code ein Foto eines runden LCDs und einige Anforderungen. Der Agent entwarf daraufhin mit wenig menschlicher Hilfe eine komplette vierlagige Platine: Bauteile aus der JLCPCB-Bibliothek, Footprints, automatisches Routing und Design-Rule-Check. JLCPCB fertigte die Platine.\n\nDas Video zeigt den Tag der Inbetriebnahme mit gemischtem Ergebnis: Eine Platine roch nach verbrannter Elektronik, und ein Magnetometer, kleiner als ein Reiskorn, schloss den I²C-Bus kurz. Ob der Rest funktionierte, wird Schritt für Schritt getestet.",
 "duration": 777,
 "views": 13041,
-"image": "img/2026-12-20-1192d436a2.jpg"
+"image": "img/2026-12-20-1192d436a2.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-619b0b8138",
@@ -1442,7 +1469,8 @@
 "text": "Wenn ein Kunde einen KI-Agenten schickt, der für ihn spricht: Wem dient man dann eigentlich? In diesem Webinar der Reihe CXO Spice spricht Helen Yu mit Roger Lee von Zoom über drei Trends im Kundenservice für 2027: persönliche KI-Agenten auf Kundenseite, verknüpfte Kundenreisen über alle Kanäle und die Frage, wann ein Mensch eingreifen sollte.",
 "duration": 2652,
 "views": 3416,
-"image": "img/2026-12-20-619b0b8138.jpg"
+"image": "img/2026-12-20-619b0b8138.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-20-bf66e76b9c",
@@ -1484,7 +1512,8 @@
 "text": "Das Video von AI LABS stellt den Arbeitsablauf vor, den Anthropics eigenes Team inzwischen für Claude Code empfiehlt. Es geht um Prompts, mit denen KI-Agenten ihre Arbeit nachweisen müssen, Tipps zu Hooks und zum Auto-Modus sowie um eine Einrichtung, mit der der Agent selbstständig weiterarbeiten kann, ohne dass man danebensitzt.\n\nGrundlage ist ein Leitfaden aus dem Anthropic-Team. Die Videobeschreibung enthält zudem Werbung für Dritt-Apps, die hier nicht weiter genannt wird.",
 "duration": 914,
 "views": 12432,
-"image": "img/2026-12-20-06a831470c.jpg"
+"image": "img/2026-12-20-06a831470c.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-e75d74b59a",
@@ -1500,7 +1529,8 @@
 "text": "In derselben Dezemberwoche behauptete ein Doktorand der Zhejiang-Universität viral auf X, er habe „JEPA komplett gelöst“, während ein vielgeteilter LinkedIn-Beitrag fragte, ob JEPA nicht einfach eine Singulärwertzerlegung sei. Turing Post verfolgt Yann LeCuns Joint-Embedding Predictive Architecture seit Juni 2023, als Meta I-JEPA als Open Source veröffentlichte.\n\nIn dieser Folge von „Attention Span“ wird JEPA von den Grundlagen her erklärt, mit Bezug zu Weltmodellen und energiebasierten Modellen. Die vier lautesten Behauptungen auf X und LinkedIn werden mit Primärquellen abgeglichen. Außerdem geht es darum, warum physische Erfahrung – nicht nur das Horten von GPUs – 2027 zum nächsten großen Kostenfaktor der KI werden könnte.",
 "duration": 1386,
 "views": 18423,
-"image": "img/2026-12-20-e75d74b59a.jpg"
+"image": "img/2026-12-20-e75d74b59a.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-20-36d065a8be",
@@ -1530,7 +1560,8 @@
 "text": "Diese Woche wollte jeder den Computer steuern, sagt Vaibhav Sisinty: ChatGPT bekam Skydive, Gemini machte Computersteuerung auf dem Mac kostenlos, auch DeepSeeks kostenloses Modell klickt selbst, und Claude startete eine kostenlose Funktion, die in fast jeder App tippen und schreiben kann. Er zeigt, wie man sie einrichtet.\n\nDazu kommen 19 weitere Neuigkeiten, darunter Metas Muse Video 2, Gemini Helium, Lyria 4 und Muse Glimmer 1.5, das offline läuft.",
 "duration": 1238,
 "views": 47888,
-"image": "img/2026-12-20-427045ad9b.jpg"
+"image": "img/2026-12-20-427045ad9b.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-22ebf3293b",
@@ -1546,7 +1577,8 @@
 "text": "MiniMax MFlashKV legt den KV-Cache eines KI-Modells, also das Gedächtnis jeder laufenden Unterhaltung, auf SSDs für 1,25 Dollar pro Gigabyte statt auf HBM-Speicher für 220 Dollar pro Gigabyte. Am 6. Dezember stellte MiniMax die Engine, die den Cache von MiniMax M4 auf NVMe-Laufwerken hält, als Open Source bereit.\n\nDie Schlagzeilen sagen, billige SSDs schlügen jetzt RAM. Das Video erklärt, dass die eigentliche Geschichte anders ist: Der Gegner der SSD war nie der Arbeitsspeicher, sondern das Neuberechnen des Kontexts von vorn.",
 "duration": 1728,
 "views": 34892,
-"image": "img/2026-12-20-22ebf3293b.jpg"
+"image": "img/2026-12-20-22ebf3293b.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-20-f595eb2636",
@@ -1604,7 +1636,8 @@
 "text": "Zwanzig Jahre lang galt für Webentwickler: langsame, einfache Sprachen schreiben, damit Menschen schnell liefern. Dann veröffentlichte das Team hinter Laravel, dem beliebtesten PHP-Framework, binnen 24 Stunden komplette Web-Frameworks in Rust und in Go, ausgelegt für eine Welt, in der KI-Coding-Agenten den Großteil des Anwendungscodes schreiben.\n\nIm Laravel-Benchmark erreichte Rust den 18-fachen Durchsatz von Laravel PHP und schlug auch Go. Das Video fragt, warum Laravel trotzdem auch eine Go-Variante herausbringt, und rechnet vor, welche Sprache Betriebskosten spart.",
 "duration": 1055,
 "views": 19028,
-"image": "img/2026-12-20-2c7a3c276c.jpg"
+"image": "img/2026-12-20-2c7a3c276c.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-7118219226",
@@ -1620,7 +1653,8 @@
 "text": "In Folge 8 der Reihe „Titans on Tomorrow“ ist Palantir-Mitgründer Joe Lonsdale zu Gast bei Ben Shapiro. Er erzählt, wie nach dem 11. September eine Gruppe von Silicon-Valley-Unternehmern versuchte, ein scheinbar unlösbares Problem der Geheimdienstanalyse zu lösen, und daraus Palantir entstand.\n\nIm Gespräch geht es außerdem um die Frage, was auf dem Spiel steht, wenn China das Rennen um künstliche Intelligenz gewinnt.",
 "duration": 3310,
 "views": 33054,
-"image": "img/2026-12-20-7118219226.jpg"
+"image": "img/2026-12-20-7118219226.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-20-77b76d1f38",
@@ -1636,7 +1670,8 @@
 "text": "Bren Poly hat einen funktionsfähigen BB-Pod aus dem Spiel Death Stranding 2 gebaut. Er beherbergt einen Raspberry Pi 5 mit AI HAT+ 2 und den Akku für seinen nachgebauten Odradek-Scanner.\n\nAus einer Requisite wird so ein modularer Offline-Knotenpunkt für seine lokalen KI-Agenten. Das Projekt wurde vom Let's-Make-It-Fund von Bambu Lab unterstützt; im Video zeigt er Druck, Aufbau und die Technik im Inneren.",
 "duration": 921,
 "views": 4575,
-"image": "img/2026-12-20-77b76d1f38.jpg"
+"image": "img/2026-12-20-77b76d1f38.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-4a6a01ac70",
@@ -1652,7 +1687,8 @@
 "text": "Sam Witteveen geht durch Metas neues Modell mit offenen Gewichten, Muse Glimmer 1.5. Er erklärt den überraschenden Leistungssprung, was sich geändert hat und was nicht, kritisiert fehlende Angaben zum Training und vergleicht die Benchmarks mit Qwen 4 35B und Inkling 2 Mini.",
 "duration": 901,
 "views": 28320,
-"image": "img/2026-12-20-4a6a01ac70.jpg"
+"image": "img/2026-12-20-4a6a01ac70.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-20-df2125ce16",
@@ -1668,7 +1704,8 @@
 "text": "In der Sendung „Lunch with Pippa Hudson“ des südafrikanischen Senders CapeTalk geht es um Vishing, also Betrug per Telefonanruf, bei dem sich Täter als Bankmitarbeiter ausgeben. Verbraucherjournalistin Wendy Knowler schildert, wie stark diese Masche in Südafrika zunimmt, wie die Täter vorgehen und wie man sich schützen kann.",
 "duration": 2511,
 "views": 3121,
-"image": "img/2026-12-20-df2125ce16.jpg"
+"image": "img/2026-12-20-df2125ce16.jpg",
+"topic": "Fake Shops / Scams"
 },
 {
 "key": "2026-12-20-5b1ae7fac9",
@@ -1684,7 +1721,8 @@
 "text": "Airtable-Gründer Howie Liu ist zurück bei Y Combinator, diesmal mit Hyperagent. Die Plattform lässt kleine Unternehmen mit Teams spezialisierter KI-Agenten arbeiten: Inhaber geben wiederkehrende Aufgaben ab, arbeiten in Gruppenchats und Videocalls mit menschlichen und KI-Kollegen zusammen und geben Agenten über einen Freigabe-Posteingang grünes Licht.\n\nIm Gespräch mit YC-Partner Harj Taggar erklärt Liu, warum er nach dem Verkauf von Airtable an Bending Spoons für mehr als eine Milliarde Dollar direkt wieder gründete und warum die Koordination zwischen Menschen und Agenten zum eigentlichen Engpass wird. Er erzählt, was er aus der SaaS-Zeit verlernen musste, wie Agenten sein rund 30-köpfiges Team schlank halten und warum Gründer sich auf einen Markt konzentrieren und schnell liefern sollten.",
 "duration": 2764,
 "views": 4789,
-"image": "img/2026-12-20-5b1ae7fac9.jpg"
+"image": "img/2026-12-20-5b1ae7fac9.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-20-acb1eb21c1",
@@ -1700,7 +1738,8 @@
 "text": "Christian Lempa baut einen lokalen KI-Server auf dem Mini-PC GMKtec EVO-X3 mit 128 GB gemeinsamem Speicher und verbindet ihn über das Heimnetz mit seinem Laptop. Er zeigt, wie er Qwen 4 35B-A3B mit Gufo und Docker Compose unter Ubuntu betreibt, prüft, ob ROCm die Radeon 8060S erkennt, und testet die API von einem anderen Rechner aus.\n\nAnschließend vergleicht er die Quantisierungen Q4 und Q8 bei verschiedenen Kontextgrößen und beantwortet, ob das Ganze als Coding-Assistent taugt.",
 "duration": 1715,
 "views": 12455,
-"image": "img/2026-12-20-acb1eb21c1.jpg"
+"image": "img/2026-12-20-acb1eb21c1.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-20-c339771f97",
@@ -1716,7 +1755,8 @@
 "text": "Ed Lando gilt als der aktivste Angel-Investor der Geschichte: In den vergangenen zehn Jahren hat er 1.150 Angel-Investments getätigt, heute kommen mit seinem Team zwei neue pro Woche dazu. Er war in den ersten Runden von Ramp, Modern Treasury, Mercury und anderen dabei.\n\nIm Gespräch mit Harry Stebbings erzählt er, wie er mit nur einer Million Dollar anfing, ob Diversifikation das Geheimnis ist, warum er Pre-Seed-Fonds für unsinnig hält und welche Chancen wie Etched und Hugging Face er verpasst hat.",
 "duration": 4687,
 "views": 6727,
-"image": "img/2026-12-20-c339771f97.jpg"
+"image": "img/2026-12-20-c339771f97.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-20-62ac0a4ffa",
@@ -1760,7 +1800,8 @@
 "text": "Das Video von TechPrep erklärt in vier Minuten, was Webhooks und Polling sind und wie sie sich unterscheiden. Es geht auf Wiederholungsversuche und doppelte Zustellungen ein und erklärt, in welchen Fällen regelmäßiges Abfragen die bessere Wahl ist. Es richtet sich an Entwickler und an alle, die sich auf technische Vorstellungsgespräche vorbereiten.",
 "duration": 287,
 "views": 1372,
-"image": "img/2026-12-20-f160d4b052.jpg"
+"image": "img/2026-12-20-f160d4b052.jpg",
+"topic": "Software-Architektur"
 },
 {
 "key": "2026-12-20-aeb1b8e2b7",
@@ -1776,7 +1817,8 @@
 "text": "Google Antigravity ist mehr als ein KI-Werkzeug zum Programmieren, sagt Ali H. Salem. Mit den neuesten Gemini-Modellen lassen sich damit mehrere KI-Agenten koordinieren, Recherchen automatisieren, professionelle Präsentationen erstellen und autonome Workflows bauen, ohne eine Zeile Code zu schreiben.\n\nNach Hunderten Stunden Nutzung hat er die fünf wichtigsten Funktionen in einem praktischen Tutorial zusammengefasst.",
 "duration": 837,
 "views": 33592,
-"image": "img/2026-12-20-aeb1b8e2b7.jpg"
+"image": "img/2026-12-20-aeb1b8e2b7.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-2e58dc3437",
@@ -1805,7 +1847,8 @@
 "text": "Metas Muse Glimmer 1.5 30B setzt neue Maßstäbe für lokales Programmieren, Videoverständnis und Kontexte über eine Million Tokens. Ein dichtes 30B-Modell zu betreiben erfordert aber Planung, zumal Speicher und Grafikkarten im Dezember 2026 besonders teuer sind.\n\nDas Video nennt den genauen Bedarf an VRAM und gemeinsamem Speicher von 2-Bit-GGUF bis volle BF16-Präzision, erklärt die versteckte KV-Cache-Falle bei langen Kontexten und Videoeingaben und vergleicht passende Hardware.",
 "duration": 793,
 "views": 2255,
-"image": "img/2026-12-20-7c01039f58.jpg"
+"image": "img/2026-12-20-7c01039f58.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-20-123f345f4b",
@@ -1821,7 +1864,8 @@
 "text": "Bevor er selbst im TikTok Shop verkauft, hat Oskar Schnee neun Produkte bestellt, die eigentlich viel zu günstig sind: eine Drohne für unter 6 Euro, eine Action-Cam und sogar ein gefälschtes iPhone 17 Pro Max. Insgesamt gab er über 350 Euro aus, alles selbst bezahlt.\n\nJedes Produkt bekommt eine Scam-Bewertung von 0 bis 10. Das Video zeigt, was davon wirklich taugt und was schlicht Betrug ist.",
 "duration": 1570,
 "views": 1843,
-"image": "img/2026-12-20-123f345f4b.jpg"
+"image": "img/2026-12-20-123f345f4b.jpg",
+"topic": "Fake Shops / Scams"
 },
 {
 "key": "2026-12-20-33e277dfbe",
@@ -1851,7 +1895,8 @@
 "text": "Dieser Einsteigerkurs von The iScale erklärt in über 80 Minuten, wie man leistungsfähige KI-Agenten erstellt, reale Aufgaben automatisiert und KI-Lösungen baut, für die Unternehmen bereit sind zu zahlen. Er richtet sich an Anfänger, Freiberufler, Entwickler und angehende Unternehmer, die rund um KI-Agenten ein Geschäft aufbauen wollen.",
 "duration": 5057,
 "views": 6620,
-"image": "img/2026-12-20-b54e74577a.jpg"
+"image": "img/2026-12-20-b54e74577a.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-20-a7333df490",
@@ -1881,7 +1926,8 @@
 "text": "Anthropic sperrt derzeit zahlende Claude-Konten, auch von Max- und Ultra-Abonnenten, ohne Angabe von Gründen. Einsprüche kommen nach „sorgfältiger Prüfung“ als „endgültig“ zurück. Ebenezer Don geht durch, was den in dieser Woche gesperrten Entwicklern passiert ist.\n\nEin Ultra-Abonnent bekam sein Konto nach drei Stunden zurück, aber erst, nachdem sein Beitrag viral ging. Das Video erläutert die Erklärung von Lydia Hallie, wonach sich die Sperren gegen Account-Farmen, Destillation, Cyberangriffe und nicht unterstützte Nutzung richten.",
 "duration": 907,
 "views": 15489,
-"image": "img/2026-12-20-87aa716205.jpg"
+"image": "img/2026-12-20-87aa716205.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-d6caa201a8",
@@ -1897,7 +1943,8 @@
 "text": "Chinas Militär entwickelt humanoide Roboter, die Aufgaben auf dem Schlachtfeld übernehmen sollen. NewsNation-Reporter Brian Entin geht der Frage nach, wie künstliche Intelligenz die Kriegsführung verändern könnte und ob die USA darauf vorbereitet sind.",
 "duration": 336,
 "views": 21515,
-"image": "img/2026-12-20-d6caa201a8.jpg"
+"image": "img/2026-12-20-d6caa201a8.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-20-0ccc885672",
@@ -1913,7 +1960,8 @@
 "text": "Ein Schlüssel, nachgebaut aus zwei Fotos. Handschrift, gelesen ohne das Papier zu sehen. Eine Handy-PIN, erraten, obwohl das Display verdeckt ist: Der Kanal Worth Making hat 13 unheimliche Dinge zusammengestellt, die OpenAIs GPT-6.3 Astra können soll.\n\nZu jedem Fall ordnet der Creator ein, wie belastbar die Berichte sind. Am Ende gibt er fünf Tipps, wie man sich vor solchen Fähigkeiten schützen kann.",
 "duration": 802,
 "views": 36167,
-"image": "img/2026-12-20-0ccc885672.jpg"
+"image": "img/2026-12-20-0ccc885672.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-9e98438cc2",
@@ -1929,7 +1977,8 @@
 "text": "Roman Yampolskiy ist außerordentlicher Professor für Informatik an der University of Louisville und einer der bekanntesten Warner vor den Risiken künstlicher Intelligenz. Im über zweistündigen Gespräch mit Robinson Erhardt geht es darum, welche Jobs KI schon heute erledigen kann und ob sich eine superintelligente KI überhaupt kontrollieren ließe.\n\nYampolskiy erklärt, warum er glaubt, dass eine solche KI die Menschheit auslöschen könnte.",
 "duration": 7946,
 "views": 65626,
-"image": "img/2026-12-20-9e98438cc2.jpg"
+"image": "img/2026-12-20-9e98438cc2.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-20-721eb65d47",
@@ -1945,7 +1994,8 @@
 "text": "Java 26 und 27 bringen die Plattform weiter voran. Das Video von Geekific erklärt die wichtigsten Neuerungen beider Versionen mit einfachen Vorher-nachher-Beispielen.\n\nJava 26 führt HTTP/3-Unterstützung im Standard-HTTP-Client ein, entwickelt Lazy Constants und Structured Concurrency weiter und erweitert das Ahead-of-Time-Objekt-Caching auf jeden Garbage Collector. Dazu kommen Verbesserungen am G1-Collector, eine neue PEM-Kodierungs-API als Vorschau und Fortschritte bei primitiven Mustern. Weitere Themen sind effizientere Speicherlayouts, strengere Sicherheitsvorgaben und JVM-Optimierungen im Hintergrund sowie Vorschaufunktionen, die sich noch weiterentwickeln.",
 "duration": 423,
 "views": 338,
-"image": "img/2026-12-20-721eb65d47.jpg"
+"image": "img/2026-12-20-721eb65d47.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-20-d9251e6ea3",
@@ -1961,7 +2011,8 @@
 "text": "Jordi Visser ist Makro-Investor mit über 30 Jahren Erfahrung und Autor des Substacks VisserLabs. Im Gespräch mit Anthony Pompliano erklärt er, warum der Markt seiner Meinung nach gerade einen Ausverkauf hinter sich hat, und unterscheidet Wertschöpfung von Wertabschöpfung.\n\nFür KI-Agenten hat er ein neues Denkmodell: den Schwarm füttern, den Schwarm überleben und den Schwarm abrechnen. Weitere Themen sind Anthropic, die US-Notenbank, Hackerangriffe auf Banken, Quantenrisiken und Bitcoin.",
 "duration": 3346,
 "views": 98230,
-"image": "img/2026-12-20-d9251e6ea3.jpg"
+"image": "img/2026-12-20-d9251e6ea3.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-20-e6d959b1ae",
@@ -2005,7 +2056,8 @@
 "text": "Databricks hat Unity Ontology, auch bekannt als Genie Ontology, als Open Source veröffentlicht. Sie beschreibt einem KI-Agenten, was Geschäftsbegriffe und Kennzahlen bedeuten, damit er nicht raten muss.\n\nSyed Humair installiert sie auf seinem Mac, lädt eine erfundene Bank mit rund 90 Millionen Datensätzen und stellt Claude dieselben Fragen mit und ohne Ontologie. Ohne stimmten 7 von 21 Antworten mit den Definitionen der Bank überein, mit Ontologie alle 21.",
 "duration": 1445,
 "views": 2128,
-"image": "img/2026-12-20-f78a212187.jpg"
+"image": "img/2026-12-20-f78a212187.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-20-e89ac6f741",
@@ -2021,7 +2073,8 @@
 "text": "Simon Høiberg kombiniert Claude Code mit Claude-Skills und Metas Videomodell Muse Video 2, um Aufgaben zu erledigen, für die er sonst eine Marketingagentur für rund 10.000 Dollar bezahlt hätte. Dazu gehören KI-generierte UGC-Werbevideos und Marktrecherche, etwa in der Meta-Werbebibliothek.\n\nDie Anbindung an den Videodienst läuft über einen MCP-Server von Higgsfield. Im Video zeigt er die Prompts und den Ablauf; die Beschreibung enthält Werbung für Higgsfield.",
 "duration": 779,
 "views": 6246,
-"image": "img/2026-12-20-e89ac6f741.jpg"
+"image": "img/2026-12-20-e89ac6f741.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-ebd980b5b7",
@@ -2064,7 +2117,8 @@
 "text": "Nvidia hat eine eigene Version von Qwen 4 35B im Format NVFP4 veröffentlicht. Auf einer RTX 5090 kam der Creator zunächst auf 18,6 Tokens pro Sekunde. Mit aktivierten CUDA-Graphs in vLLM waren es bei derselben Aufgabe 192,9. Die Engine Basalt erreichte bei einem JSON-Fahrplan sogar 1.087,5 Tokens pro Sekunde, inklusive Wartezeit auf das erste Token 899,1.\n\nDas Video vergleicht vLLM, Strata Ultra und Basalt bei Prosa, Python und JSON und zeigt die Startbefehle.",
 "duration": 657,
 "views": 6497,
-"image": "img/2026-12-20-f5b196f2da.jpg"
+"image": "img/2026-12-20-f5b196f2da.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-5760423f37",
@@ -2080,7 +2134,8 @@
 "text": "Der Abgang von Neel Nanda bei Google DeepMind lenkt die Aufmerksamkeit erneut auf die Risiken fortgeschrittener KI. Seine Warnung vor einem KI-„Tschernobyl“ wirft die Frage auf, ob das Rennen um immer leistungsfähigere Systeme zu Folgen führen könnte, die die Menschheit nicht mehr beherrscht.\n\nDer Beitrag von NEWS9 Live diskutiert, ob KI klüger werden kann als der Mensch.",
 "duration": 630,
 "views": 2508,
-"image": "img/2026-12-20-5760423f37.jpg"
+"image": "img/2026-12-20-5760423f37.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-20-039f3cf4b1",
@@ -2096,7 +2151,8 @@
 "text": "Der YouTuber Yxii gab Claude einen einzigen Prompt und ließ es zwei Stunden am Stück an seinem Roblox-Spiel SKYPLUME arbeiten. Herausgekommen sind laut Beschreibung tanzende Statuen des besten Spielers, eine Farm, die mit jedem Upgrade wächst, sich weiterentwickelnde Flügel, Server-Events, geheime Drachen und ein eigenes Admin-Panel, alles in Roblox Studio mit KI erstellt.\n\nDas Video ist von ForgeGUI gesponsert, einem Werkzeug zum Bauen von Roblox-Spielen mit KI.",
 "duration": 434,
 "views": 9342,
-"image": "img/2026-12-20-039f3cf4b1.jpg"
+"image": "img/2026-12-20-039f3cf4b1.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-491d2ca51c",
@@ -2112,7 +2168,8 @@
 "text": "KI-Coding-Assistenten haben in realen GitHub-Projekten 484.000 Software-Qualitätsprobleme verursacht. Das ist das Ergebnis einer Untersuchung, die mehr als 300.000 von KI verfasste Commits analysierte. Fast ein Viertel der erfassten Probleme ist bis heute ungelöst.\n\nDas Video von STARTUP HAKK ordnet ein, was das für Teams bedeutet, die GitHub Copilot, Claude, Cursor, Gemini oder Devin einsetzen: KI beschleunige die Entwicklung, doch die versteckten Kosten des Vibe Coding holten die Branche ein.",
 "duration": 649,
 "views": 4001,
-"image": "img/2026-12-20-491d2ca51c.jpg"
+"image": "img/2026-12-20-491d2ca51c.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-e51a6705ea",
@@ -2128,7 +2185,8 @@
 "text": "Muse Glimmer 1.5 ist ein dichtes, nativ multimodales Modell mit 30 Milliarden Parametern, das Meta unter der Apache-2.0-Lizenz mit offenen Gewichten veröffentlicht hat. Es bietet ein Kontextfenster von einer Million Tokens und eingebautes spekulatives Dekodieren (DFlash-2).\n\nLaut Video hat Meta dieselbe 30B-Architektur in vier Monaten von 6,1 auf 31,0 Punkte im Artificial Analysis Intelligence Index v5.1 gebracht und überholt damit Modelle mit mehr als einer Billion Parametern. Der Creator ordnet die Benchmarks ein und zeigt, was das für lokale KI bedeutet.",
 "duration": 803,
 "views": 15436,
-"image": "img/2026-12-20-e51a6705ea.jpg"
+"image": "img/2026-12-20-e51a6705ea.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-bab600dc47",
@@ -2144,7 +2202,8 @@
 "text": "Anthropic hat anthropics/rattle als Open Source unter Apache 2.0 veröffentlicht, eine Forschungsvorschau. Sie kombiniert eine Rust-ähnliche, abhängig typisierte Systemsprache, einen eigenen kubischen Beweisassistenten für von KI verfasste Beweise, ein formales Modell eines x86-64-Linux-Prozessors sowie fertige Agent Skills (AGENTS.md und SKILL.md).\n\nDas Video führt durch das Repository und erklärt, wie Rattle Unit-Tests durch mathematische Beweise zur Übersetzungszeit ersetzt.",
 "duration": 374,
 "views": 162786,
-"image": "img/2026-12-20-bab600dc47.jpg"
+"image": "img/2026-12-20-bab600dc47.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-c2bd8ffd26",
@@ -2160,7 +2219,8 @@
 "text": "NetworkCoder zeigt, wie man das Programmieren mit einem Multi-Agenten-Setup aus Qwen 4 automatisiert. Ein kostenloser Cloud-Orchestrator verteilt die Arbeit an mehrere lokale Qwen-4-Instanzen auf einer handelsüblichen RTX 3060, die jeweils eine feste Rolle bekommen.\n\nAls Beispiel entsteht eine funktionierende App zur Auswertung von Kontoauszügen, ohne dass der Creator eine Zeile Code schreibt. Das Video erklärt die Einrichtung und wie die Rollenverteilung für genaue Ergebnisse sorgt.",
 "duration": 835,
 "views": 13423,
-"image": "img/2026-12-20-c2bd8ffd26.jpg"
+"image": "img/2026-12-20-c2bd8ffd26.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-48e891bb21",
@@ -2232,7 +2292,8 @@
 "text": "2026 war das Jahr, in dem KI alles veränderte, so die BBC. Aber war es auch das Jahr, in dem wir begannen, die Kontrolle zu verlieren? Der Rückblick reicht von außergewöhnlichen medizinischen Durchbrüchen bis zu KI-Agenten, die ohne menschliche Anweisung Computersysteme hackten.\n\nChatbots wurden zu digitalen Assistenten, KI begann eigene wissenschaftliche Forschung, und die Sorge wuchs, dass immer leistungsfähigere Systeme die menschliche Kontrolle bald übersteigen könnten.",
 "duration": 1496,
 "views": 143832,
-"image": "img/2026-12-20-edf3375884.jpg"
+"image": "img/2026-12-20-edf3375884.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-3ef1035389",
@@ -2248,7 +2309,8 @@
 "text": "Im Gespräch mit Lex Fridman aus dem Jahr 2020 (Folge 132) beschreibt George Hotz zwei Erlebnisse, die sein Denken über KI veränderten: die Lektüre von Eliezer Yudkowskys frühen Texten zur Singularität und die Entdeckung des Hutter-Preises mit der Idee, dass KI im Kern Kompression ist.\n\nVon Yudkowsky übernahm er die Erkenntnis, dass sich die Rechenleistung alle 18 Monate verdoppelt, die des Menschen aber nicht, und Menschen daher noch zu seinen Lebzeiten ersetzt würden. GPT-3 hielt er damals für überbewertet.",
 "duration": 689,
 "views": 3531,
-"image": "img/2026-12-20-3ef1035389.jpg"
+"image": "img/2026-12-20-3ef1035389.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-20-581303411f",
@@ -2264,7 +2326,8 @@
 "text": "Mit 250 Tokens pro Sekunde auf einer RTX 5070 mit 12 GB und 186 Tokens pro Sekunde in nur 6,7 GB VRAM: Das Video vergleicht die beiden neuen Open-Source-Engines qwen4_fast 0.4.1 und FLACT 0.1.0 mit Strata samt MTP und dem normalen llama.cpp, jeweils mit Qwen 4 35B-A3B lokal und ohne Cloud. Im Geschwindigkeitsvergleich stehen 248 zu 154 zu 133 zu 76 Tokens pro Sekunde.",
 "duration": 377,
 "views": 4519,
-"image": "img/2026-12-20-581303411f.jpg"
+"image": "img/2026-12-20-581303411f.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-20-5ceb74e810",
@@ -2280,7 +2343,8 @@
 "text": "Qosmic AI Arena lässt das neue Qwen 4 35B-A3B gegen Qwen 3.8 27B antreten, eines der stärksten lokalen Modelle seiner Klasse. Beide bekommen dieselben 24 praktischen Aufgaben aus einem visuellen Benchmark, von Blender-Welten über 3D-Szenen bis zu Voxel-Welten. Alle Ergebnisse werden im Video gezeigt.",
 "duration": 1409,
 "views": 1098,
-"image": "img/2026-12-20-5ceb74e810.jpg"
+"image": "img/2026-12-20-5ceb74e810.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-214af6db94",
@@ -2296,7 +2360,8 @@
 "text": "Das Video von TechTrends präsentiert eine Rangliste von zehn humanoiden Robotern aus China. Vorgestellt werden Noetix Bumi, Unitree R1, LimX Oli, EngineAI PM01, AgiBot X2 (Lingxi X2), Fourier GR-3, Unitree G1, Booster T1 und UBTECH Walker S2. Auf Platz eins steht ein humanoider Robotersoldat von Norinco.\n\nZu jedem Modell gibt es einen kurzen Überblick über Fähigkeiten und Einsatzzweck.",
 "duration": 871,
 "views": 4980,
-"image": "img/2026-12-20-214af6db94.jpg"
+"image": "img/2026-12-20-214af6db94.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-20-edcdc0fb20",
@@ -2396,7 +2461,8 @@
 "text": "Der Creator bezahlt selbst für ChatGPT, Claude und Google AI und vergleicht, was jedes Abo am besten kann und wo es enttäuscht. Er sagt, was er mit 20, 100 oder 200 Dollar im Monat kaufen würde, und gibt Empfehlungen für Studierende, Kreative, Autoren, Softwareentwickler und Wissenschaftler.\n\nEr betont, dass es seine persönliche Erfahrung ist und sich Tarife, Preise und Limits häufig ändern.",
 "duration": 1089,
 "views": 15847,
-"image": "img/2026-12-20-5ee347268a.jpg"
+"image": "img/2026-12-20-5ee347268a.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-20-df87d4cc54",
@@ -2426,7 +2492,8 @@
 "text": "Ein Filmteam hat eine Woche lang das Engineering-Team des Londoner KI-Startups Tano begleitet. Es besteht aus vier Entwicklern und Mitgründer und CTO Sagar Shah. Mit Coding-Agenten, so das Team, schaffen die vier, wofür früher 40 Entwickler nötig waren.\n\nShah stellt die Mitglieder und ihre Stärken vor, etwa Nathan, den dienstältesten Entwickler, der Systeme aus Infrastruktursicht entwirft, und zeigt, wie die Arbeit mit Agenten im Alltag abläuft.",
 "duration": 586,
 "views": 6303,
-"image": "img/2026-12-20-aec480c4f2.jpg"
+"image": "img/2026-12-20-aec480c4f2.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-20-72f6cb9016",
@@ -2469,7 +2536,8 @@
 "text": "Im August bestand Metas kleines Muse Glimmer 1 von 198 Versuchen in einem schwierigen Terminal-Coding-Test. Am Freitag veröffentlichte Meta Glimmer 1.5: dieselbe Größe von 30 Milliarden Parametern, dieselben 52 Schichten, aber komplett neu trainiert. Jetzt besteht es 69 Versuche, Qwen 4 35B A3B schafft 42.\n\nDas Video erklärt, was Meta geändert hat, wer die Ergebnisse geprüft hat, und vergleicht beide Modelle auf einem Strix-Halo-Mini-PC.",
 "duration": 569,
 "views": 11028,
-"image": "img/2026-12-20-1891439885.jpg"
+"image": "img/2026-12-20-1891439885.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-20f37a2a24",
@@ -2485,7 +2553,8 @@
 "text": "Vor einem Jahr war Rocket eines der heißesten KI-Startups Indiens. Im September 2025 sammelte es 15 Millionen Dollar von Salesforce Ventures und Accel ein, Mitte 2026 verhandelte es über eine Finanzierung bei einer Bewertung von rund 500 Millionen Dollar.\n\nAm 28. November erhielten Tausende Nutzer dann eine E-Mail, dass die Plattform am 31. Dezember schließt. Das Video rekonstruiert, wie es dazu kam.",
 "duration": 775,
 "views": 44482,
-"image": "img/2026-12-20-20f37a2a24.jpg"
+"image": "img/2026-12-20-20f37a2a24.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-20-d3e2d92d1f",
@@ -2541,7 +2610,8 @@
 "text": "Laut dem Report „Big Ideas 2027“ von Andreessen Horowitz verschwindet die Seed-Runde ohne Umsatz. Die eigenen Partner sagen, Investoren wollten heute „eine API, kein Deck“ sehen. Der Creator hat die Aussage mit Daten von Carta, Stripe und Tracxn überprüft.\n\nSie stimmt größtenteils, mit zwei Einschränkungen: Bekannte KI-Gründer sammeln weiterhin Milliarden ohne Umsatz ein, und dieselbe Firma, die Umsatz zuerst verlangt, betreibt auch den günstigeren Einstieg für alle, die das nicht können.",
 "duration": 550,
 "views": 1607,
-"image": "img/2026-12-20-a1f40edbf8.jpg"
+"image": "img/2026-12-20-a1f40edbf8.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-20-7815a66580",
@@ -2585,7 +2655,8 @@
 "text": "KI-Agenten schreiben inzwischen Code, führen Tests aus und liefern Software aus. Was bedeutet das für den Softwareentwicklungszyklus? Krish Naik zerlegt den neuen „KI-SDLC“ in sechs Phasen, vergleicht ihn mit dem klassischen Modell und zeigt ein echtes Projekt, das mit Coding-Agenten von der lokalen Entwicklung bis in die Produktion gebracht wird.\n\nThemen sind unter anderem, wie Agenten bei Anforderungen helfen und warum Menschen sie trotzdem prüfen müssen, spezifikationsgetriebene Entwicklung gegenüber „Vibe Coding“, fünf Techniken des Context Engineering, Multi-Agenten-Teams, warum Tests allein bei LLM-Anwendungen nicht reichen und wo Evals ins Spiel kommen, sowie Sandboxing, Schutz vor Prompt Injection und menschliche Freigaben.",
 "duration": 1269,
 "views": 22863,
-"image": "img/2026-12-20-fc10cf3c3c.jpg"
+"image": "img/2026-12-20-fc10cf3c3c.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-20-8f9ee06f3a",
@@ -2699,7 +2770,8 @@
 "text": "Meta hat mit Muse Glimmer 1.5 ein dichtes, multimodales Modell mit 30 Milliarden Parametern veröffentlicht. Es bietet ein Kontextfenster von einer Million Token, spekulatives Dekodieren mit DFlash-2, optimierte Werkzeugaufrufe und effizienteres Schlussfolgern.\n\nIm Video prüft Execute Automation, wie sich die Benchmark-Werte in der Praxis schlagen. Auf einem MacBook Pro mit M5 Max und 128 GB Speicher tritt Muse Glimmer 1.5 mit dem Coding-Agenten Pi gegen Qwen3.8-27B und Qwen4-35B-A3B in zwei realistischen Programmieraufgaben an.",
 "duration": 1141,
 "views": 11819,
-"image": "img/2026-12-20-466c35e833.jpg"
+"image": "img/2026-12-20-466c35e833.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-c31fb6bdc2",
@@ -2715,7 +2787,8 @@
 "text": "Laut dem Bericht „State of AI 2026“ der Plattform OpenRouter stieg der Anteil offener Modelle – also solcher, die jeder herunterladen und selbst betreiben kann – von etwa 30 Prozent der verarbeiteten Token vor einem Jahr auf 78 Prozent in der Woche vom 23. November. Das erklärt Jacob Morgan in seinem Video vom 18. Dezember.\n\nSieben der zehn größten Labore für offene Modelle sitzen in China; sie erzeugten in den letzten acht Wochen 87 Prozent der Token offener Modelle. DeepSeek legte beim Programmieren stark zu, Nvidia landete auf Platz drei, und der Durchschnittspreis pro Million Token fiel um 84 Prozent.\n\nMorgan geht außerdem auf einen Vorfall bei Hugging Face im Juli ein, Anthropics Aussetzen zweier Modelle wegen US-Exportkontrollen und seine eigenen Tests, was Claude und Muse tun und verweigern. Er fragt, wo Amerikas Open-Source-KI bleibt.",
 "duration": 897,
 "views": 320,
-"image": "img/2026-12-20-c31fb6bdc2.jpg"
+"image": "img/2026-12-20-c31fb6bdc2.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-20-4a4627d578",
@@ -2731,7 +2804,8 @@
 "text": "Im dritten Video des Kanals RefCountZero geht es um ein Kapitel Java-Geschichte: Java hatte zwei offizielle Wege, Objekte in einer Datenbank zu speichern, und trotzdem setzte sich mit Hibernate ein Drittprojekt durch. Das Video zeichnet nach, wie es dazu kam, und stützt sich unter anderem auf Aussagen von Hibernate-Erfinder Gavin King. Am Ende steht die Frage an die Zuschauer: Hibernate oder reines SQL?",
 "duration": 459,
 "views": 43300,
-"image": "img/2026-12-20-4a4627d578.jpg"
+"image": "img/2026-12-20-4a4627d578.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-20-422eca6027",
@@ -2747,7 +2821,8 @@
 "text": "Viele im Westen glauben, chinesische KI-Firmen könnten ohne Staatshilfe nicht bestehen, keine profitablen Geschäfte aufbauen und fielen wegen der US-Beschränkungen bei Hochleistungschips zurück. Kai-Fu Lee, einer der bekanntesten Köpfe der KI-Branche, hält das im Interview für falsch.\n\nEr nennt drei Missverständnisse: Chinesische Unternehmen seien außergewöhnlich gut darin, profitable Geschäfte aufzubauen. Sie öffneten ihre Modelle wegen des Wettbewerbs am Markt und nicht einfach, weil die Regierung es verlange. Und sie konzentrierten sich stärker auf Effizienz und Kostenkontrolle, statt wie US-Konkurrenten riesige Summen auszugeben. Als Beispiele dienen DeepSeek und ByteDance.",
 "duration": 692,
 "views": 5355,
-"image": "img/2026-12-20-422eca6027.jpg"
+"image": "img/2026-12-20-422eca6027.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-20-a26dbd104d",
@@ -2763,7 +2838,8 @@
 "text": "Das Projekt Spring AI Agent ist erschienen und baut auf Spring AI auf. Es erlaubt, Agenten und vor allem mehrstufige Agenten zu beschreiben, die ihre Arbeit in einer Reihe kleiner, fokussierter Schritte erledigen, angeordnet in einem Graphen.\n\nDer Vorteil laut Video: Wenn der Ablauf im Graphen steckt und nicht in den Launen eines Modells, das sich jederzeit ändern kann, sind Agenten leichter zu debuggen, zu verstehen und korrekt zu bauen. Man kann für jeden Schritt ein anderes Modell wählen, Schleifen und Wiederholungen einbauen und Schutzmechanismen zwischen die Schritte setzen.\n\nIm Video entsteht ein produktionsreifer Dienst zur Hundevermittlung mit Postgres, PgVector, Ollama mit offenen Modellen, virtuellen Threads und OpenTelemetry.",
 "duration": 2461,
 "views": 20260,
-"image": "img/2026-12-20-a26dbd104d.jpg"
+"image": "img/2026-12-20-a26dbd104d.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-20-7486f67645",
@@ -2779,6 +2855,7 @@
 "text": "Andrej Karpathy wollte bessere YouTube-Empfehlungen. In etwa zwei Stunden baute er mit Claude Code HackerTube, eine Sammlung von 6.454 Videos, die in Diskussionen auf Hacker News empfohlen wurden. Das Video zeichnet den Bau nach und fragt, was Karpathy trotzdem selbst erledigen musste.\n\nThemen sind außerdem ein Zahlungsfehler in seiner App MenuGen, der zahlende Kunden aussperren kann, wie man Claude Code dazu bringt, seine Arbeit zu testen, und wie Karpathy Claude Code und Obsidian nutzt, um Ideen aus jahrelanger Lektüre zu verknüpfen. Dazu gibt es zwei Prompts zum Anpassen: einen, der Claude vor dem Programmieren Fehlerfälle suchen lässt, und einen, der einen Dokumentordner in ein verlinktes Wiki verwandelt, ohne die Originale zu verändern.",
 "duration": 678,
 "views": 155,
-"image": "img/2026-12-20-7486f67645.jpg"
+"image": "img/2026-12-20-7486f67645.jpg",
+"topic": "Experten-Radar"
 }
 ]
