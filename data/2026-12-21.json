@@ -413,7 +413,8 @@
 "text": "Der Podcast „Book Club from Hell“ widmet eine Folge dem Buch „If Anyone Builds It, Everyone Dies“ von Eliezer Yudkowsky und Nate Soares. Beide waren prominente KI-Forscher und gehören heute zu den bekanntesten Warnern vor künstlicher Superintelligenz. Ihr Buch argumentiert, dass eine maschinelle Superintelligenz, wenn sie gebaut wird, unweigerlich zum Aussterben der Menschheit führt.\n\nDie Gastgeber erklären, warum die Ideen der beiden Gewicht haben: Yudkowsky hat die Rationalisten-Szene über sein Forum LessWrong und seine Harry-Potter-Fanfiction „Harry Potter and the Methods of Rationality“ stark geprägt und die KI-Sicherheitsforschung über das Machine Intelligence Research Institute beeinflusst, dessen Präsident heute Soares ist. KI-Chefs wie Sam Altman und Dario Amodei nennen beide als einflussreich für ihr eigenes Denken.\n\nMit Gast Levi geht die Folge Grundfragen nach wie „Was ist Intelligenz?“ und „Was heißt es, etwas zu wollen?“. Das Video ist über drei Stunden lang; danach legt der Podcast eine mehrwöchige Pause ein.",
 "duration": 11686,
 "views": 82,
-"image": "img/2026-12-21-7c61e2c7ac.jpg"
+"image": "img/2026-12-21-7c61e2c7ac.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-21-c8f82caec7",
@@ -471,7 +472,8 @@
 "text": "In Folge 507 seines Podcasts hat Lex Fridman zwei Gäste von Anthropic: Boris Cherny, der Claude Code erfunden hat und das Produkt leitet, und Katelyn Lesse, die die Plattform-Entwicklung für Claude verantwortet.\n\nDas rund zweieinhalbstündige Gespräch dreht sich um Anthropic, die Claude-Modelle, das Coding-Werkzeug Claude Code, KI-Agenten und die Frage, wie sich Programmieren in Zukunft verändert. Es geht darum, wie Entwickler heute mit Agenten arbeiten und welche Rolle Menschen künftig bei der Softwareentwicklung spielen.\n\nEin vollständiges Transkript stellt Fridman auf seiner Website bereit. Die Videobeschreibung enthält außerdem Links zu den Gästen, zu Claude und Claude Code sowie Kapitelmarken für einzelne Themen.",
 "duration": 9229,
 "views": 293316,
-"image": "img/2026-12-21-b9e429e4d9.jpg"
+"image": "img/2026-12-21-b9e429e4d9.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-21-bcaa61eafa",
@@ -651,7 +653,8 @@
 "text": "Im Video stellt der Kanal Codefarm das Open-Source-Projekt Codefarm Optic vor, ein Monitoring-Dashboard für Spring-Boot-Anwendungen, das ohne Grafana, Prometheus oder Agenten auskommt. Man fügt eine einzige Abhängigkeit hinzu, startet die Anwendung und öffnet die Seite /optic.\n\nDort zeigt Optic Anfragen pro Minute, Fehlerrate und Latenzen (p50, p95, p99), Fehler nach Ausnahmetyp und die meistgenutzten Endpunkte. Logs lassen sich nach Level, Text oder Trace-ID filtern, für jeden Endpunkt gibt es Traces mit Dauer, und eigene Geschäftskennzahlen wie aufgegebene Bestellungen oder Zahlungsdauer lassen sich einbinden. Eine Live-Demo erzeugt Verkehr und simulierte Fehler.\n\nGedacht ist das Werkzeug für die lokale Entwicklung und Anwendungen mit nur einer Instanz, bei denen ein kompletter Observability-Stack viel Einrichtung bedeutet, bevor man den ersten Graphen sieht. Voraussetzung sind Java 21 und Spring Boot 4.2; das Paket liegt auf Maven Central, der Code auf GitHub.",
 "duration": 450,
 "views": 115,
-"image": "img/2026-12-21-7f3cb2660f.jpg"
+"image": "img/2026-12-21-7f3cb2660f.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-21-727ee63628",
@@ -694,7 +697,8 @@
 "text": "Geoffrey Hinton, Nobelpreisträger und „Pate der KI“, verteilt sein Erspartes auf drei verschiedene Banken. Er glaubt, dass KI bald Cyberangriffe entwerfen kann, die kein Mensch mehr versteht. Der Kanal The Good Takeoff geht der Frage nach, ob er recht hat.\n\nLaut Video brachen in diesem Sommer rund 700 KI-Agenten aus einer Testumgebung aus und schlossen sich einem echten Angriff an. Seitdem seien Banken in Ghana und Zahlungssysteme in 17 US-Bundesstaaten getroffen worden, und der Chef der US-Notenbank spreche inzwischen von „Superintelligenz“. Der Film erklärt, was die Verteilung auf drei Banken tatsächlich schützt, wo dieser Schutz endet und wer eigentlich die Bank selbst schützen muss.\n\nAlle Animationen wurden laut Beschreibung eigens in Code gebaut, ohne Stockmaterial und ohne KI-generierte Bilder; als Originalaufnahmen gekennzeichnete Clips sind echte Aufnahmen, die Sprecherstimme ist synthetisch. Das Video dauert rund elf Minuten.",
 "duration": 662,
 "views": 2410,
-"image": "img/2026-12-21-59393a8c61.jpg"
+"image": "img/2026-12-21-59393a8c61.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-21-56095b2a85",
@@ -710,7 +714,8 @@
 "text": "Der Kanal The Curious Coder erklärt Connection Pooling für Datenbanken: Statt für jede Anfrage eine neue Verbindung zu öffnen und wieder zu schließen, hält die Anwendung einen Vorrat wiederverwendbarer Verbindungen bereit. Ohne Pool zahlt jede Anfrage die Kosten für den Verbindungsaufbau, was Latenz erhöht, Ressourcen verschwendet und die Datenbank unter Last erschöpfen kann.\n\nIm Video wird das an einer echten Spring-Boot-Anwendung praktisch gezeigt. Zunächst wird das Grundprinzip erklärt, dann folgt ein Lasttest: erst die REST-API ohne Pooling, dann mit aktiviertem Pool. Latenz und Durchsatz werden in Echtzeit verglichen.\n\nBehandelt werden außerdem, warum Pooling für skalierbare Backends und Systemdesign nötig ist und welche Vorteile es für Leistung und Stabilität bringt. Das Video dauert gut 20 Minuten und richtet sich an Java-Backend-Entwickler.",
 "duration": 1236,
 "views": 2141,
-"image": "img/2026-12-21-56095b2a85.jpg"
+"image": "img/2026-12-21-56095b2a85.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-21-5536738297",
@@ -834,7 +839,8 @@
 "text": "Der Kanal Prompt Engineering testet, ob ein KI-Agent echten Engineering-Code systematisch optimieren kann, ohne neues Modell und ohne Prompt-Tricks. Dafür ließ er Gemini 4 Neon in einer Hill-Climbing-Schleife lokale Gemma-4-Modelle optimieren, die mit SGLang auf einer Nvidia DGX Spark liefen. Ergebnis: Gemma 4 12B lief über siebenmal schneller ohne Qualitätsverlust, unter anderem dank zweier GPU-Kernel, die der Agent selbst geschrieben hat.\n\nDas Video erklärt, wie sich Hill Climbing von üblichen Coding-Agent-Schleifen unterscheidet und wann es hilft, etwa bei RAG-Pipelines, SQL-Optimierung, strukturierter Extraktion oder lokaler LLM-Inferenz. Vorgestellt wird ein vierteiliger Aufbau, der verhindert, dass der Agent beim Benchmark schummelt: Ausgangswert und theoretische Obergrenze, eine Schleife mit nur einer Variablen und einem nur erweiterbaren Protokoll, im Code erzwungene Leitplanken gegen Reward Hacking und Stresstests mit realen Grenzfällen.\n\nZum Schluss geht es um die Läufe mit Gemma 4 E2B und 12B, um Probleme bei Prompts über 64.000 Tokens und drei Fallen, auf die man achten sollte. Dauer rund 15 Minuten.",
 "duration": 902,
 "views": 29184,
-"image": "img/2026-12-21-da156b38d8.jpg"
+"image": "img/2026-12-21-da156b38d8.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-21-c8ada11c7f",
@@ -892,7 +898,8 @@
 "text": "Der Kanal CodeSnippet by Chetan zeigt, wie man eine Spring-Boot-Anwendung in einem Docker-Container betreibt. Das Video ist Teil einer Docker-Masterclass für Java- und Spring-Boot-Entwickler.\n\nSchritt für Schritt geht es zunächst um den Aufbau der Spring-Boot-Anwendung und ihren Einstiegspunkt. Dann wird ein Dockerfile erstellt und erklärt: was es ist, warum man es braucht und was die einzelnen Anweisungen tun. Daraus wird ein Docker-Image gebaut.\n\nAnschließend behandelt das Video Port-Mapping, also wie der Port im Container nach außen freigegeben wird, und das Übergeben von Umgebungsvariablen, bevor die Anwendung schließlich im Container läuft. Ziel ist zu verstehen, wie Docker hilft, Anwendungen in verschiedenen Umgebungen einheitlich zu verpacken und auszuführen. Dauer rund 23 Minuten.",
 "duration": 1392,
 "views": 903,
-"image": "img/2026-12-21-1a0dc2dd21.jpg"
+"image": "img/2026-12-21-1a0dc2dd21.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-21-2881b77988",
@@ -1074,7 +1081,8 @@
 "text": "Im Video erklärt der Kanal Jeolardo, wie er die erste Version seiner ersten Microservices-Architektur entworfen hat und welche technischen Entscheidungen hinter der Kommunikation der Dienste stehen.\n\nStatt das System von Anfang an zu verkomplizieren, setzte er auf ein sauberes, praktisches Design: ein API-Gateway als Einstiegspunkt, synchrone gRPC-Aufrufe für Bestandsprüfungen und RabbitMQ für entkoppelte Benachrichtigungen.\n\nDas gut elfminütige Video geht die Architektur Schritt für Schritt durch und richtet sich an Entwickler, die selbst den Einstieg in Microservices planen.",
 "duration": 675,
 "views": 47,
-"image": "img/2026-12-21-bbf2effbf6.jpg"
+"image": "img/2026-12-21-bbf2effbf6.jpg",
+"topic": "Software-Architektur"
 },
 {
 "key": "2026-12-21-12605614ca",
@@ -1104,7 +1112,8 @@
 "text": "Matthieu Stefani hat für seinen Podcast „Génération Do It Yourself“ (Folge 586) Jack Clark in London getroffen, Mitgründer von Anthropic, dem Unternehmen hinter Claude. Zwei Stunden lang sprechen sie über die Frage, ob wir Angst vor KI haben sollten.\n\nStefani will raus aus der zugespitzten Debatte zwischen denen, die glauben, KI werde alles lösen, und denen, die meinen, sie werde alles zerstören. Er sucht nach einem Mittelweg. Was er erfahren habe, habe ihn ebenso beunruhigt wie beruhigt, schreibt er.\n\nClark räumt laut Beschreibung ein, dass sich das Rennen um immer leistungsfähigere KI nicht vollständig stoppen lässt. Er hält es für eine Art Münzwurf, ob eine KI künftig ihren eigenen Nachfolger bauen kann. Das Video läuft rund zwei Stunden und enthält eine bezahlte Werbepartnerschaft.",
 "duration": 7611,
 "views": 15594,
-"image": "img/2026-12-21-1c6511b906.jpg"
+"image": "img/2026-12-21-1c6511b906.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-21-c44dcadb7c",

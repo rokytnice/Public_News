@@ -139,7 +139,8 @@
 "text": "OpenAI hat Skydive vorgestellt, eine neue Funktion der ChatGPT-App für den Mac. Die KI beobachtet den Bildschirm in Echtzeit und bedient den Computer selbst: Per Sprache oder Chat kann man sie klicken, tippen und zwischen Apps wechseln lassen, statt nur Textantworten zu bekommen.\n\nCNET zeigt in zehn Minuten die Demos der Ankündigung: Skydive spielt per Sprachbefehl das Spiel 2048, entwirft und formatiert eine E-Mail in Gmail, zeichnet live in Excalidraw und findet eine bestimmte Stelle in einem Video auf dem Desktop. Außerdem spielt die KI Schere-Stein-Papier in Photo Booth und arbeitet gemeinsam mit dem Nutzer in Adobe Illustrator.\n\nZum Schluss geht es um Sicherheit, Datenschutz und Verfügbarkeit der neuen Funktion.",
 "duration": 586,
 "views": 23645,
-"image": "img/2026-12-17-c84609e1d7.jpg"
+"image": "img/2026-12-17-c84609e1d7.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-17-fe64bcefc2",
@@ -463,7 +464,8 @@
 "text": "Die indische Armee hat ihren humanoiden Roboter-Soldaten TAARA vorgestellt. Entwickelt wurde er gemeinsam mit General Autonomy, einem Robotik- und KI-Start-up aus Bengaluru. Die Präsentation fiel auf den Vijay Diwas am 16. Dezember, an dem Indien seines Sieges über Pakistan im Krieg von 1971 gedenkt.\n\nDas Video von Firstpost erklärt die technischen Daten und Fähigkeiten von TAARA und seine Herkunft. Neben dem humanoiden Roboter zeigte die Armee auch den vierbeinigen Roboterhund „Param“ und das unbemannte Drohnenboot „Shaurya“, die in künftigen Konflikten eingesetzt werden sollen.\n\nZum Abschluss ordnet der Beitrag ein, wie sich die Kriegsführung durch Robotik und KI verändert und welche Rolle Indiens wachsende Verteidigungstechnik dabei spielt.",
 "duration": 383,
 "views": 200761,
-"image": "img/2026-12-17-5832abd3a3.jpg"
+"image": "img/2026-12-17-5832abd3a3.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-17-231809fb2d",
@@ -479,7 +481,8 @@
 "text": "Die USA und China sind die größten KI-Mächte der Welt – und Rivalen. Nach einem privaten Abendessen der beiden Staatschefs erklärte das chinesische Außenministerium, Donald Trump sei bereit, mehr Chips nach China zu exportieren. Das Weiße Haus hat das bislang nicht bestätigt.\n\nDW News fragt, ob die USA ihren Vorsprung halten können, wenn sie ihre modernsten Chips an den größten Rivalen verkaufen, oder ob die Chips eher ein Faustpfand in anderen Verhandlungen sind. Moderator Jared Reed spricht darüber mit der Wiener Geostrategin Velina Tchakarova.\n\nThemen sind die geopolitischen Folgen, Chips als Machtfaktor, mögliche beiderseitige Vorteile und die Zukunft der Regulierung.",
 "duration": 1018,
 "views": 12607,
-"image": "img/2026-12-17-231809fb2d.jpg"
+"image": "img/2026-12-17-231809fb2d.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-17-b11e4ef71b",
@@ -537,7 +540,8 @@
 "text": "Seit dem Start von Qwen 4 schrumpft die Community das 35-Milliarden-Parameter-Modell immer weiter: von 24-GB-Grafikkarten über 16 und 12 GB bis zu 3,5 GB Spitzen-RAM auf einem Laptop mit 8 GB oder sogar einem Smartphone.\n\nDas Video analysiert die Projekte LookAtMyQuant und Janas-LLM. Mit einer nach Empfindlichkeit gesteuerten Aufteilung in „heiße“ und „kalte“ Experten und gezieltem Nachladen von der NVMe-SSD soll das Modell bei 3,5 GB RAM noch 85,17 Prozent Genauigkeit erreichen. Ein 14,7-GB-Build schneide sogar besser ab als das unveränderte 69-GB-Original. Janas-LLM erreicht fast 30 Tokens pro Sekunde allein auf einer Laptop-CPU.\n\nZum Schluss nennt das Video drei Haken – darunter eine Router-Einstellung, die die Genauigkeit bei Mathe und Naturwissenschaften um mehr als zehn Prozent senkt.",
 "duration": 859,
 "views": 6064,
-"image": "img/2026-12-17-2013a75bc4.jpg"
+"image": "img/2026-12-17-2013a75bc4.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-17-159fcf9207",
@@ -553,7 +557,8 @@
 "text": "DeepSeek hat V4.1 Flash 1214 veröffentlicht. Matthew Berman zeigt, was sich mit dieser Version geändert hat, und führt Demos vor, in denen das Modell Blender, Photoshop und einen Browser steuert.\n\nEr vergleicht die Benchmarks mit Claude Opus 5.5, unter anderem beim Programmieren und bei der Computerbedienung, geht auf die internen Benchmarks von DeepSeek ein und fragt, ob sich das Modell selbst verbessern kann.\n\nAußerdem erklärt Berman, was der Betrieb kostet, wo man das Modell herunterladen kann, welche Version zur eigenen Hardware passt und warum Huaweis Ascend-Chips für DeepSeek wichtig sind. Erwähnt wird auch eine unzensierte Community-Version.",
 "duration": 783,
 "views": 139812,
-"image": "img/2026-12-17-159fcf9207.jpg"
+"image": "img/2026-12-17-159fcf9207.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-17-eaf0ed7dd1",
@@ -569,7 +574,8 @@
 "text": "Everlast Robotics war mit dem China-Kenner Thomas Derksen bei UAES in Shanghai, einem Autozulieferer, an dem Bosch 51 Prozent hält. Dort arbeitet ein humanoider Roboter des Herstellers Bowintec im regulären Betrieb.\n\nDer Roboter holt ohne Fernsteuerung selbstständig die richtigen Kisten, ersetzt seit etwa drei Wochen einen Mitarbeiter und kommt auch damit zurecht, wenn Transportwagen verschoben wurden. Das Video zeigt die Abläufe direkt vor Ort.\n\nAußerdem geht es um die Frage, ob der Roboter schon günstiger ist als ein Mensch und was die Entwicklung für deutsche Unternehmen bedeutet.",
 "duration": 1393,
 "views": 84889,
-"image": "img/2026-12-17-eaf0ed7dd1.jpg"
+"image": "img/2026-12-17-eaf0ed7dd1.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-17-f7d22d938a",
@@ -585,7 +591,8 @@
 "text": "Was passiert mit Softwarearchitektur, wenn Teams – und jetzt ihre Agenten – schneller sind, als jede Architektengruppe mithalten kann? Andrew Harmel-Law von Thoughtworks, Autor des Buchs „Facilitating Software Architecture“, plädiert dafür, Entscheidungen zu dezentralisieren statt das perfekte Governance-Modell zu suchen.\n\nEr erzählt von Experimenten mit Chefarchitekt Pete Hunter, aus denen ein Artikel auf martinfowler.com und später das Buch wurden. Kern ist der „Architecture Advice Process“: Jeder darf eine Entscheidung treffen, solange er die Betroffenen und die Fachleute um Rat fragt. Das funktioniere auch in regulierten Branchen wie Banken.\n\nIn der zweiten Hälfte geht es um KI und agentisches Engineering: Entscheidungen werden zum Engpass, ein gemeinsames Domänenverständnis wird unverzichtbar, und das Weitergeben architektonischen Gespürs an die nächste Generation wird wichtiger denn je.",
 "duration": 3370,
 "views": 423,
-"image": "img/2026-12-17-f7d22d938a.jpg"
+"image": "img/2026-12-17-f7d22d938a.jpg",
+"topic": "Software-Architektur"
 },
 {
 "key": "2026-12-17-389fc7a534",
@@ -671,7 +678,8 @@
 "text": "Im April 2023 war Mistral wenige Wochen alt und wollte beweisen, dass ein kleines Team in Paris konkurrenzfähige Open-Weight-Modelle bauen kann. Dreieinhalb Jahre später spricht Mitgründer und CEO Arthur Mensch mit James Ephrati von Lightspeed über das damalige Investment-Memo: was es richtig, was es falsch vorhergesagt hat.\n\nDie größte Veränderung sei das Thema Souveränität. Was als europäische Geschichte begann, wollten Kunden inzwischen weltweit – aus drei Gründen: Geschäftskontinuität, Kontrolle über eigenes geistiges Eigentum und Daten sowie bezahlbare Kosten.\n\nMensch erklärt, warum Mistral früh auf kleine, effiziente Modelle setzte – gestützt auf seine Arbeit als Mitautor des Chinchilla-Papers zu Skalierungsgesetzen. Er spricht über Mistral Large 4, die Strategie für industrielle KI, die Entscheidung für eigene Rechenkapazität bis hin zum Gigawatt-Ziel und seine Erfahrungen als Chef eines globalen Unternehmens.",
 "duration": 2753,
 "views": 1645,
-"image": "img/2026-12-17-891dce1fdf.jpg"
+"image": "img/2026-12-17-891dce1fdf.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-17-62c6e81ee9",
@@ -757,7 +765,8 @@
 "text": "Daniel Gebler, CTO des Online-Supermarkts Picnic, teilt im Podcast „Beyond Coding“ seine Regeln für die Softwareentwicklung mit Coding-Agenten. Er hat einen einfachen Test für alle, die behaupten, KI habe sie zehnmal schneller gemacht – bestanden habe ihn noch niemand.\n\nGebler erklärt, warum Systemdenken wichtiger ist als reine Programmiergeschwindigkeit, und wie Picnic selbst gehostete Open-Weight-Modelle über einen intelligenten Router neben Frontier-Modellen einsetzt. Weitere Themen: kognitive Belastung, DORA-Metriken, höchstens drei Aufgaben pro Tag gegen Burnout und die letzte halbe Stunde des Tages, in der Entwickler die „Nachtschicht“ ihrer Agenten planen.\n\nPrototypen aus „Vibe Coding“ sollen zuerst in abgeschotteten Umgebungen laufen und dann neu gebaut werden. Nicht verhandelbar sind für Gebler drei Dinge: Sicherheit, Softwarearchitektur und Teamkultur.",
 "duration": 3772,
 "views": 16299,
-"image": "img/2026-12-17-099f362213.jpg"
+"image": "img/2026-12-17-099f362213.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-17-a882a7cc4a",
@@ -829,7 +838,8 @@
 "text": "Der Kanal Two Minute Papers widmet sich dem neuen Modell DeepSeek V4.1 Flash 1214, das DeepSeek Mitte Dezember veröffentlicht hat.\n\nDas Video zeigt anhand von Beispielen aus sozialen Netzwerken, was das Modell leisten kann, und ordnet die Neuerungen in gewohnt kurzer Form ein. Die Beschreibung verweist auf die offizielle Ankündigung in der API-Dokumentation von DeepSeek.",
 "duration": 454,
 "views": 232365,
-"image": "img/2026-12-17-6a024ac08c.jpg"
+"image": "img/2026-12-17-6a024ac08c.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-17-35af1a8604",
@@ -859,7 +869,8 @@
 "text": "Der Kanal AI and Coffee hat DeepSeek V4.1 Flash 1214 gegen Claude Opus 5.5 und Sonnet 5.5 getestet – mit gleichem Prompt über die API, je drei Durchläufen pro Modell und blinder Bewertung. Insgesamt waren es 27 Läufe.\n\nDie Aufgaben: Paris in 3D mit maßstabsgetreuem Eiffelturm, ein spielbares Minigolf mit eigener Ballphysik in three.js und eine 3D-Szene mit vier versteckten Fehlern. Opus 5.5 gewann Paris (8,3 Punkte gegen 4,8 für Sonnet und 3,7 für DeepSeek) und Minigolf (9,3 gegen 8 und 7). Alle drei Modelle behoben alle vier Fehler.\n\nDer Kostenunterschied ist enorm: Der gesamte Test kostete mit DeepSeek 0,36 Dollar, mit Sonnet 6,46 und mit Opus 13,28 Dollar. Überraschung: Bei maximalem Aufwand dachte Claude bis zu 22 Minuten nach, ohne eine Zeile Code zu schreiben.",
 "duration": 665,
 "views": 3432,
-"image": "img/2026-12-17-06f79e7d9c.jpg"
+"image": "img/2026-12-17-06f79e7d9c.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-17-285f508b6e",
@@ -1001,7 +1012,8 @@
 "text": "Quantisierung und Speculative Decoding sind die schnellsten Hebel beim Betrieb großer Sprachmodelle. Yuchen Fama und Dipika Sikka aus Red Hats Team für Modelloptimierung zeigen in dieser Session, wie man beides richtig einsetzt.\n\nEs geht um das passende Quantisierungsformat je GPU – FP8 auf Hopper, NVFP4 auf Blackwell, MXFP4 mit der Kernel-Bibliothek Humming –, um das Zurückgewinnen von Genauigkeit mit GPTQ und Imatrix und um das „Overthinking“, das quantisierte Modelle bei agentischen Aufgaben zeigen. Darauf lässt sich Speculative Decoding mit eigens trainierten Draft-Modellen setzen.\n\nRed Hat hat im eigenen Pilotprojekt in 30 Tagen über eine Billion Tokens auf diesem Stack ausgeliefert und die Token-Kosten um 40 bis 70 Prozent gesenkt. Ein Hotelkonzern habe seinen H200-Bestand von 72 auf 32 GPUs reduziert und die Latenz halbiert.",
 "duration": 2261,
 "views": 1426,
-"image": "img/2026-12-17-8fcea87043.jpg"
+"image": "img/2026-12-17-8fcea87043.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-17-9ce5d0b070",
@@ -1031,7 +1043,8 @@
 "text": "Kent Beck, Erfinder von Extreme Programming und Autor von „Test-Driven Development“, und Derek Collison, Schöpfer des Messaging-Systems NATS und Chef von Synadia, sprechen ausführlich darüber, was KI mit dem Handwerk der Softwareentwicklung macht.\n\nBeck vergleicht KI mit einem Flaschengeist: Sie beschleunigt enorm, verleitet aber zu falschem Vertrauen. Jungen Entwicklern rät er, sich auf das Bild zu konzentrieren, nicht auf den Pinsel. Die beiden diskutieren, was passiert, wenn die Kosten für Software gegen null gehen, und ob man jetzt bauen oder auf das nächste Modell warten sollte.\n\nWeitere Themen sind Post-Quanten-Kryptografie, der Verlust des Flow-Zustands, KI als unendlich geduldiger Lehrer, warum Collison eigene Hardware zu Hause betreibt und Vertrauen als letzter Wettbewerbsvorteil.",
 "duration": 3557,
 "views": 384,
-"image": "img/2026-12-17-da1815637b.jpg"
+"image": "img/2026-12-17-da1815637b.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-17-d957ed991f",
@@ -1047,7 +1060,8 @@
 "text": "Vor zwei Monaten führte die YouTuberin „marcy in china“ ein stabiles Leben mit festem Einkommen und zwei freien Tagen pro Woche. Als KI immer mehr Arbeit ihrer Firma übernahm, verlor sie ihren Job.\n\nUnerwartet griff sie zu den Werkzeugen, mit denen sie als Kind von ihrem Vater Reparaturen gelernt hatte, und arbeitet nun als Handwerkerin – etwa beim Reparieren von Toiletten. Der Jobverlust gab ihr Gelegenheit, ihr Leben neu zu überdenken und den Alltag in China für ein Publikum im Ausland zu dokumentieren.\n\nAusgerechnet KI hilft ihr nun dabei, Ideen zu finden und ihre Videos zu organisieren. Wie es weitergeht, weiß sie nicht – vorerst will sie Reparaturen und Videos verbinden. Das Video zeigt beispielhaft, wie KI den Arbeitsmarkt für junge Menschen in China verändert.",
 "duration": 502,
 "views": 38438,
-"image": "img/2026-12-17-d957ed991f.jpg"
+"image": "img/2026-12-17-d957ed991f.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-17-ce48edff12",
@@ -1063,7 +1077,8 @@
 "text": "Wie antwortet ein Sprachmodell schneller, ohne kleiner oder schlechter zu werden? Beim Speculative Decoding rät ein kleines, günstiges „Drafter“-Modell die nächsten Tokens, das große Modell prüft alle Vorschläge in einem Durchgang. Stimmen sie, entstehen mehrere Tokens zum Preis von einem; liegen sie falsch, ist man nicht langsamer als vorher.\n\nKatie und Phoebe erklären das mit einem Kochvergleich und zeigen, woher die Vorschläge kommen: von kleinen Geschwistermodellen wie Llama 3.2 1B für Llama 3 70B, von eingebauten Vorhersageköpfen wie bei DeepSeek V3 oder einfach durch Kopieren aus dem Prompt.\n\nSie nennen Zahlen aus der Praxis: DeepSeek erreicht 85 bis 90 Prozent Trefferquote und 1,8-fache Geschwindigkeit; im DFlash-Benchmark sind es etwa das Fünffache bei einer Anfrage, aber unter das Dreifache bei 32 gleichzeitigen. Die Lehre: Der Nutzen hängt vom Verkehrsmuster ab, nicht nur vom Modell.",
 "duration": 2383,
 "views": 209,
-"image": "img/2026-12-17-ce48edff12.jpg"
+"image": "img/2026-12-17-ce48edff12.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-17-691466980e",
@@ -1079,6 +1094,7 @@
 "text": "Der Kanal AI Search fasst die KI-Neuheiten der Woche zusammen. Im Mittelpunkt steht OpenAIs neues Modell GPT-6.3 Astra. Außerdem geht es um Googles Musikmodell Magenta RealTime 3, den Bildgenerator Nano Banana 3, AlphaFold Kinome von DeepMind zur Kartierung zellulärer Signalwege sowie MiniMax Sparse Attention 2 und MFlashKV.\n\nWeitere Themen sind Videomodelle wie Vidu Stream, HappyWan und FLUX 3.1 Video, das Musikmodell ACE Music V1 Flash, Gemini Transcribe, das Weltmodell Kandinsky 1.5, Ideogram 4.6 Dev sowie Robotik-Neuheiten von Engine AI und Unitree.\n\nAuch Anthropics persönlicher Agent Claude Duet, Muse Ember 1.1 und mehrere Mathematik-Durchbrüche werden kurz vorgestellt.",
 "duration": 2344,
 "views": 311363,
-"image": "img/2026-12-17-691466980e.jpg"
+"image": "img/2026-12-17-691466980e.jpg",
+"topic": "KI"
 }
 ]

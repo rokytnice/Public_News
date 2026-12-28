@@ -1487,7 +1487,8 @@
 "text": "Im Silicon Valley heißt es oft, man könne beim KI-Wettlauf nicht bremsen, sonst baue China die Technik zuerst. Novara Media fragt in diesem knapp einstündigen Gespräch, ob das stimmt oder ob China nur als bequemes Feindbild dient.\n\n2016 kündigte China an, bis 2030 weltweit führend in KI zu sein, und wurde dafür belächelt. Drei Jahre vor diesem Ziel liege das Land nur noch Monate zurück. Kyle Chan, Fellow am John L. Thornton China Center der Brookings Institution, erklärt Richard Hames, wie das chinesische Innovationssystem aus Staat und Privatunternehmen das Land in Robotik, Elektroautos und Drohnen an die technologische Spitze gebracht hat. Weitere Themen sind KI-Sicherheit, Jobverluste und die Gig-Economy.",
 "duration": 3174,
 "views": 39451,
-"image": "img/2026-12-14-ea00326b02.jpg"
+"image": "img/2026-12-14-ea00326b02.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-14-110d0fee4d",
@@ -1573,7 +1574,8 @@
 "text": "Der .NET-Entwickler Milan Jovanović hat dieselbe Anwendung einmal mit Clean Architecture und einmal mit Vertical Slice Architecture gebaut und dann ein KI-Modell fünf identische Aufgaben in beiden Varianten umsetzen lassen. Bewertet wurde der Code mit Tests, die der Agent nicht kannte.\n\nSeine These: Agenten arbeiten mit vertikalen Schnitten besser, weil sie weniger Dateien durchsuchen müssen, um die gewünschte Stelle zu finden. Ergebnis: Die Kosten lagen mit Vertical Slices rund zehn Prozent niedriger. Jovanović räumt ein, dass die Testanwendung sehr klein ist, und will den Vergleich an einem größeren Projekt wiederholen. Das Benchmark-Repository steht auf GitHub zum Nachmachen bereit.",
 "duration": 731,
 "views": 49607,
-"image": "img/2026-12-14-185a9c70be.jpg"
+"image": "img/2026-12-14-185a9c70be.jpg",
+"topic": "Software-Architektur"
 },
 {
 "key": "2026-12-14-2eb94b3b1a",
@@ -1589,7 +1591,8 @@
 "text": "New-York-Times-Kolumnist Thomas L. Friedman war neun Tage in China, sein erster Besuch im KI-Zeitalter. In diesem Meinungsvideo beschreibt er, was er gesehen hat: Die USA und China verfolgen völlig unterschiedliche KI-Strategien.\n\nWährend Amerika Milliarden in superintelligente Modelle steckt, setze China auf das, was Friedman „KI-Zucker“ nennt: kleine, praktische Modelle, die Fabriken beschleunigen und menschliche Arbeit durch Roboter ersetzen. Das Rennen sei noch lange nicht entschieden. Friedman formuliert eine Warnung an die USA und zugleich Ratschläge für China.",
 "duration": 451,
 "views": 300588,
-"image": "img/2026-12-14-2eb94b3b1a.jpg"
+"image": "img/2026-12-14-2eb94b3b1a.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-14-302d0dbc2b",
@@ -1633,7 +1636,8 @@
 "text": "Zubair Lutfullah Kakakhel erklärt den Vorschlag für den US-amerikanischen TRACE Act, der Downloads offener KI-Modelle nachverfolgen will, und die in Schlagzeilen genannten Strafen von bis zu 10.000 Dollar für Nutzer. Er schildert, warum Regulierer solche Downloads erfassen wollen, und die Gegenreaktion der Open-Source-KI-Community.\n\nIm zweiten Teil vergleicht er offene und geschlossene Modelle und zeigt praktisch, wie man Qwen 4 von Hugging Face mit Ollama auf dem eigenen Rechner ausführt: mit zwei Befehlen, über die Ollama-Desktop-App und mit Open WebUI, um einem Team Modelle im Browser bereitzustellen.",
 "duration": 387,
 "views": 191566,
-"image": "img/2026-12-14-2a26dac763.jpg"
+"image": "img/2026-12-14-2a26dac763.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-14-1b3e43d851",
@@ -1649,7 +1653,8 @@
 "text": "Im Podcast des Future of Life Institute spricht der Informatiker und Nobelpreisträger Geoffrey Hinton über die Risiken fortgeschrittener künstlicher Intelligenz. Themen sind katastrophale Risiken durch Kontrollverlust, mögliche Massenarbeitslosigkeit und die Verwundbarkeit von Finanzsystemen.\n\nHinton erklärt, warum kommerzielle Anreize die KI-Sicherheit in den Hintergrund drängen, wie besserer Schutz für Whistleblower die Aufsicht stärken könnte und warum er internationale Zusammenarbeit zwischen den USA und China für unverzichtbar hält, um ein unsicheres Wettrennen hin zur Superintelligenz zu verhindern.",
 "duration": 846,
 "views": 657935,
-"image": "img/2026-12-14-1b3e43d851.jpg"
+"image": "img/2026-12-14-1b3e43d851.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-14-0c8bdf8724",
@@ -1665,7 +1670,8 @@
 "text": "Die Affäre um Jensen Huang hat Chinas Suche nach fortschrittlichen KI-Chips erneut in den Fokus gerückt. Diese Dokumentation von Bloomberg Originals zeigt, dass China mit Modellen wie DeepSeek bei KI schnell vorankommt, seine größte Schwäche aber die fehlende Fähigkeit bleibt, Spitzenchips wie die von Nvidia selbst herzustellen.\n\nDer Film beleuchtet, wie US-Beschränkungen den Zugang zu den fortschrittlichsten amerikanischen Halbleitern und zu niederländischen Chipfertigungsanlagen begrenzen, und welche Umwege Peking gefunden hat. Ein ASML-Zulieferer sieht China bei den wichtigsten Fertigungswerkzeugen rund 15 Jahre im Rückstand.",
 "duration": 703,
 "views": 598195,
-"image": "img/2026-12-14-0c8bdf8724.jpg"
+"image": "img/2026-12-14-0c8bdf8724.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-14-2ef8d0dd66",
@@ -1695,7 +1701,8 @@
 "text": "Was, wenn auch das Hinauszögern von Superintelligenz existenzielle Risiken birgt? Der Philosoph Nick Bostrom untersucht in diesem rund 70-minütigen Gespräch die konkurrierenden Gefahren von technologischem Fortschritt und Verzögerung.\n\nEr räumt mit Missverständnissen über seine Positionen auf und spricht über KI-Alignment, Governance und die Ethik digitaler Geister, rekursive Selbstverbesserung und internationale Zusammenarbeit, die Definition von AGI und Superintelligenz, die kurze Ära der Mensch-Maschine-Teams im Schach, die Schwelle heutiger Spitzenmodelle zur AGI sowie die Frage, welchen Wert menschliche Leistung künftig noch hat.",
 "duration": 4278,
 "views": 38294,
-"image": "img/2026-12-14-2bb1f0de58.jpg"
+"image": "img/2026-12-14-2bb1f0de58.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-14-885ecfa891",
@@ -1711,7 +1718,8 @@
 "text": "Agenten schreiben inzwischen mehr Code, als Menschen Zeile für Zeile lesen können. In diesem rund siebenminütigen Video erklären Morgan und Qing, die bei Anthropic das Code-Review-Team leiten, warum sie Code Review gebaut haben und wie sie einem Agenten beibrachten, was ein gutes Review ausmacht.\n\nIm Mittelpunkt steht die Frage, ob man den gemeldeten Problemen trauen kann, sowie Lehren für eigene Review-Systeme. Code Review ist in den Team- und Enterprise-Tarifen von Claude verfügbar; Anthropic weist darauf hin, dass die KI Fehler oder Sicherheitslücken übersehen kann.",
 "duration": 417,
 "views": 599181,
-"image": "img/2026-12-14-885ecfa891.jpg"
+"image": "img/2026-12-14-885ecfa891.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-14-3e7c0a0ff6",
@@ -1727,7 +1735,8 @@
 "text": "Australiens Cyber- und Finanzaufsicht hat sich mit der Finanzbranche getroffen, weil immer mehr australische Unternehmen von KI-gestützten Cyberangriffen getroffen werden. Gleichzeitig sind führende KI-Entwickler und Investoren zur Konferenz NeurIPS in Sydney.\n\nUnter ihnen ist Professor Yoshua Bengio, einer der Gründerväter der modernen KI und Gründer der gemeinnützigen Organisation Law Zero, die sichere KI entwickeln will, indem sie Maschinen den Anreiz zum Schummeln und Schaden nimmt. Im Interview mit Sarah Ferguson begründet er, warum er eine schnelle Regulierung fordert.",
 "duration": 491,
 "views": 40526,
-"image": "img/2026-12-14-3e7c0a0ff6.jpg"
+"image": "img/2026-12-14-3e7c0a0ff6.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-14-c17ea55af3",
@@ -1743,7 +1752,8 @@
 "text": "In seinem gewohnt kurzen Format greift der Kanal Fireship eine Meldung aus der Mathematik auf: Der bei Anthropic tätige Mathematiker Levent Alpoge sagt, er und Claude hätten acht weitere berühmte mathematische Probleme gelöst, darunter die abc-Vermutung und das Skolem-Problem.\n\nDas rund fünfminütige Video ordnet die Behauptungen ein und spielt im Titel auf die Konkurrenz zwischen Anthropic und OpenAI im Bereich KI-Mathematik an.",
 "duration": 304,
 "views": 1271541,
-"image": "img/2026-12-14-c17ea55af3.jpg"
+"image": "img/2026-12-14-c17ea55af3.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-14-3aa50ac930",
@@ -1759,7 +1769,8 @@
 "text": "JetBrains-CEO Kirill Skrygan erklärt im Podcast Beyond Coding, warum die großen KI-Labore die Token-Kosten der Teams nicht senken werden und was das für alle bedeutet, die Coding-Agenten einsetzen.\n\nIDEs verschieben sich seiner Ansicht nach vom primären Editor hin zu einer Schicht für Verifikation, Code-Review und tiefes Codeverständnis neben Agenten wie Claude Code und Codex. JetBrains hängt dafür Repository-Wissen über eigene Werkzeuge an Agenten an; in einer Fallstudie mit Netflix sank der Tokenverbrauch um bis zu 30 Prozent. Außerdem geht es um sichere, berechtigungsbasierte Software-Fabriken mit Menschen in der Schleife, generative Oberflächen und Cloud-Sandboxen.",
 "duration": 3160,
 "views": 25411,
-"image": "img/2026-12-14-3aa50ac930.jpg"
+"image": "img/2026-12-14-3aa50ac930.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-14-f65cd4895b",
@@ -1775,7 +1786,8 @@
 "text": "GTA 6 ist bislang nur für Konsolen erschienen, eine PC-Version gibt es noch nicht. Genau das nutzen Betrüger aus, die angeblich kostenlose PC-Versionen anbieten. Der YouTuber Tranium hat solche Angebote untersucht und die Dateien installiert, um zu zeigen, was dann passiert.\n\nDas rund halbstündige Video dient laut Autor der Aufklärung. Links zu den Downloads werden bewusst nicht gezeigt, und er warnt ausdrücklich davor, solche Dateien auf dem eigenen Rechner zu öffnen oder das Experiment nachzumachen.",
 "duration": 1909,
 "views": 700101,
-"image": "img/2026-12-14-f65cd4895b.jpg"
+"image": "img/2026-12-14-f65cd4895b.jpg",
+"topic": "Fake Shops / Scams"
 },
 {
 "key": "2026-12-14-19d921127b",
@@ -1791,7 +1803,8 @@
 "text": "Ollama macht es einfach, offene KI-Modelle lokal und in der Cloud auszuführen. Bei der Startup School in Taipeh spricht Mitgründer Michael Chiang mit YC-Partnerin Diana Hu über den Wandel vom Kubernetes-Infrastruktur-Start-up zu Ollama und die Wette auf Open-Source-KI.\n\nThemen sind, wie ein Team von 16 Leuten zehn Millionen Entwickler bedient und KI dabei hilft, schlank zu bleiben, Chiangs Weg vom Hardware-Ingenieur zum Gründer sowie die Chance, Taiwans Hardware-Ökosystem mit der KI-Szene im Silicon Valley zu verbinden.",
 "duration": 1431,
 "views": 24976,
-"image": "img/2026-12-14-19d921127b.jpg"
+"image": "img/2026-12-14-19d921127b.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-14-c63ec08746",
@@ -1807,7 +1820,8 @@
 "text": "Wie bringen KI-Ingenieure Tausende GPUs dazu, gemeinsam ein einziges Sprachmodell mit einer Billion Parametern zu trainieren, ohne Rechenleistung zu verschwenden? Dieses rund 23-minütige Erklärvideo des Kanals bycloud zerlegt die fünf Dimensionen der Parallelisierung: Daten-, Tensor-, Pipeline-, Kontext- beziehungsweise Sequenz- und Experten-Parallelität.\n\nDas Video zeigt anschaulich die komplexe Technik hinter der Skalierung moderner KI-Modelle. Es enthält einen Sponsorenteil.",
 "duration": 1410,
 "views": 45023,
-"image": "img/2026-12-14-c63ec08746.jpg"
+"image": "img/2026-12-14-c63ec08746.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-14-1b22b25b72",
@@ -1823,7 +1837,8 @@
 "text": "Mit diesem Video beginnt Apple Developer eine Reihe zum agentischen Programmieren. Die erste Folge zeigt, wie Coding-Agenten den Prozess der App-Entwicklung verändern.\n\nEs geht darum, die eigene Absicht klar auszudrücken und dem Agenten dennoch Raum für Überraschungen zu lassen, sowie darum, trotz Agent die Verbindung zum eigenen Code nicht zu verlieren.",
 "duration": 1347,
 "views": 36148,
-"image": "img/2026-12-14-1b22b25b72.jpg"
+"image": "img/2026-12-14-1b22b25b72.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-14-d99e6e6072",
@@ -1839,7 +1854,8 @@
 "text": "Sicherer Code ist nur ein Teil sicherer KI-Entwicklung. Jeff Crume von IBM Technology erklärt in rund elf Minuten, wie DevSecOps KI-Coding-Agenten steuern kann: mit Scans, Tests, Zugriffskontrollen, Validierung und menschlicher Freigabe.\n\nEr vergleicht DevSecOps mit Shift-Left-Security, zeigt, wie man festlegt, was Agenten dürfen, wie eine Pipeline für KI-gestützte Entwicklung aussieht und wie Sicherheitsfunde in eine Feedbackschleife fließen. Fazit: Agentische Sicherheit muss über den generierten Code hinausgehen, und der Mensch muss die Kontrolle behalten.",
 "duration": 662,
 "views": 41823,
-"image": "img/2026-12-14-d99e6e6072.jpg"
+"image": "img/2026-12-14-d99e6e6072.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-14-9f46b49f25",
@@ -1855,6 +1871,7 @@
 "text": "Die GPU des Raspberry Pi 5, eine Broadcom V3D 7.1, wurde für Grafik entworfen. Mit lokalen Sprachmodellen landen nun aber reine Rechenlasten auf dem Vulkan-Treiber V3DV. In diesem Vortrag von der X.Org Developer's Conference 2026 berichtet Igalia, was seit Anfang 2026 nötig war.\n\nML-Inferenz belastet den Treiber anders als Grafik: Tausende winzige Puffer-Kopien pro Token, viele Speicherzuweisungen gegen die 4-GB-Grenze, Shader mit hohem Registerdruck und Bedarf an schnellem fp16. Nach den Änderungen laufen offene Modelle mit Ollama, llama.cpp und LiteRT-LM. Zum Schluss geht es um offene Baustellen.",
 "duration": 2722,
 "views": 211,
-"image": "img/2026-12-14-9f46b49f25.jpg"
+"image": "img/2026-12-14-9f46b49f25.jpg",
+"topic": "LLM-Inferenz"
 }
 ]

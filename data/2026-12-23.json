@@ -484,7 +484,8 @@
 "text": "Chris Hawkes ist vom Programmierer zum Aufseher von KI-Agenten geworden. Im Video fragt er sich, was das mit seinem Können macht, etwa ob er ein Werkzeug wie webpack noch aus dem Kopf einrichten könnte.\n\nEr geht der Frage nach, ob sich das Programmierenlernen noch lohnt, und berichtet, was Entwickler bei Anthropic über ihre eigenen Fähigkeiten sagen. Ein Rückblick führt von Assembler bis C#.\n\nDer Kern: Kann man Code prüfen, den man selbst nicht mehr schreibt? Hawkes will im neuen Jahr deshalb wieder einen Teil von Hand schreiben.",
 "duration": 764,
 "views": 1805,
-"image": "img/2026-12-23-709a7d084f.jpg"
+"image": "img/2026-12-23-709a7d084f.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-23-21babb00ff",
@@ -1151,7 +1152,8 @@
 "text": "Zum Sortieren von E-Mails kann ein kleines KI-Modell reichen. Bei schwierigen Programmieraufgaben sieht das anders aus. Jeffrey Morgan, Mitgründer und Chef von Ollama, spricht im Podcast „The Neuron“ darüber, wie weit man mit dem eigenen Rechner kommt.\n\nEr erklärt, was 35 Milliarden Parameter insgesamt und drei Milliarden aktive über ein Modell verraten und wie Komprimierung Platzbedarf und Qualität verändert. Außerdem sagt er, wann er zu Qwen4, Inkling oder Gemma 4 greift.\n\nWeitere Themen sind die Aufteilung der Arbeit zwischen Rechner und Cloud, gemeinsame Server für Firmen und Tipps für das erste lokale Modell.",
 "duration": 3046,
 "views": 922,
-"image": "img/2026-12-23-374f25d36e.jpg"
+"image": "img/2026-12-23-374f25d36e.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-23-be679a9e34",
@@ -1265,7 +1267,8 @@
 "text": "Das Video verbindet Interviews mit Tristan Harris vom Center for Humane Technology und dem Turing-Preisträger Yoshua Bengio. Ihre gemeinsame Sorge: KI könnte normale Menschen politisch machtlos machen, womöglich schon in ein bis zwei Jahren.\n\nHarris warnt, dass sich Wohlstand und Einfluss bei fünf großen Technikkonzernen sammeln könnten, wenn KI menschliche Arbeit ersetzt. Regierungen wären dann eher von Firmen als von Bürgern abhängig.\n\nBengio erklärt, warum Intelligenz Macht bedeutet und wie fortgeschrittene KI weltweite Diktaturen begünstigen könnte. Es handelt sich um Einschätzungen, nicht um gesicherte Vorhersagen.",
 "duration": 1756,
 "views": 2303,
-"image": "img/2026-12-23-9bcfd9def5.jpg"
+"image": "img/2026-12-23-9bcfd9def5.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-23-4abda008ad",
@@ -1336,7 +1339,8 @@
 "text": "Der Kanal TheAIGRID stellt vor, was OpenAIs GPT-Ada leisten soll, und überlegt, was die eingeschränkte Freigabe bedeutet.\n\nErstmals überwiege bei ihm nicht die Vorfreude aufs Ausprobieren, sagt der Betreiber. Die stärksten Modelle landeten bei den zahlungskräftigsten Kunden, alle anderen bekämen eine Version, die gut genug ist. Auch offene Modelle könnten den Anschluss verlieren, weil es nichts mehr gibt, wovon sie lernen können.\n\nDas Video zeigt außerdem, welche Modelle man derzeit tatsächlich nutzen kann.",
 "duration": 2089,
 "views": 118861,
-"image": "img/2026-12-23-e6aec44f93.jpg"
+"image": "img/2026-12-23-e6aec44f93.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-23-960bc987a7",
@@ -1394,7 +1398,8 @@
 "text": "Tech Network beschäftigt sich mit DeepSeek V4.1 Flash 1214 vom 14. Dezember, einem Modell mit 552 Milliarden Parametern. DeepSeek kombiniert dafür Nvidia-GPUs mit Ascend-Prozessoren von Huawei.\n\nWichtiger als die Hardware könnte die Software sein. Laut internen Tests von DeepSeek erzeugte das Modell Rechenbausteine für Ascend-Chips, die im Schnitt 3,57-mal so schnell liefen wie die des Vorgängers. Im ersten Anlauf gelangen 65,3 statt 50 Prozent.\n\nVorgestellt wird auch DeepInfer, das quelloffene Inferenz-Programm des Unternehmens. Die Zahlen stammen von DeepSeek selbst.",
 "duration": 940,
 "views": 14153,
-"image": "img/2026-12-23-3c5b32b870.jpg"
+"image": "img/2026-12-23-3c5b32b870.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-23-1e960c35a7",
@@ -1424,7 +1429,8 @@
 "text": "Nachdem der US-Kongress den Export moderner KI-Chips an gegnerische Staaten eingeschränkt hat, droht China mit Gegenmaßnahmen. CBS-Korrespondentin Nicole Killion fasst den Stand in rund vier Minuten zusammen.",
 "duration": 249,
 "views": 36136,
-"image": "img/2026-12-23-f40e15d27e.jpg"
+"image": "img/2026-12-23-f40e15d27e.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-23-68fb0f5783",
@@ -1566,7 +1572,8 @@
 "text": "JEPA ist ein KI-Ansatz, für den vor allem Yann LeCun steht. Anlass für das Video ist ein Doktorand, der behauptet, ihn „vollständig gelöst“ zu haben. LeCun antwortete darauf nur mit zwei Augen-Emojis.\n\nDer Kanal Chronex zeigt, wie Sprachmodelle arbeiten und warum es eine Falle ist, jedes einzelne Pixel vorherzusagen. Danach geht es um JEPA selbst, von Fotos über Roboter bis zur Sprache, und um die Milliardenwette auf diese Technik.\n\nZum Schluss wird die Behauptung vom Dezember geprüft und die Titelfrage beantwortet. Als Quellen dienen unter anderem Arbeiten zu V-JEPA 2, LLM-JEPA und VL-JEPA.",
 "duration": 1203,
 "views": 2771,
-"image": "img/2026-12-23-d52d989175.jpg"
+"image": "img/2026-12-23-d52d989175.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-23-d642b4d1d9",
@@ -1595,7 +1602,8 @@
 "text": "Marina Wyss zerlegt in gut 18 Minuten die Bauweise von Claude Code. Sie beginnt mit der grundlegenden Designentscheidung und erklärt, warum das Werkzeug die Suche per RAG aufgegeben hat und mit weniger Werkzeugen besser arbeitet.\n\nWeitere Kapitel behandeln schleichenden Qualitätsverlust bei langem Kontext, Gedächtnis bei lang laufenden Agenten und die Frage, wann mehrere Agenten wirklich helfen.\n\nAußerdem geht es darum, warum Rückfragen nach Erlaubnis gescheitert sind, wie man rund um den Zwischenspeicher plant und weshalb man den Aufbau bei jedem neuen Modell neu testen sollte.",
 "duration": 1102,
 "views": 6573,
-"image": "img/2026-12-23-93a5ac25ad.jpg"
+"image": "img/2026-12-23-93a5ac25ad.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-23-b89f0ae80c",
@@ -1611,7 +1619,8 @@
 "text": "Xendit betreibt die Zahlungsinfrastruktur für Südostasien und wickelt in sieben Ländern rund 70 Milliarden Dollar ab. Auf der Startup School in Taipeh sprach Mitgründer und Chef Moses Lo mit Ankit Gupta von Y Combinator.\n\nBegonnen hat alles mit einem Hackathon und Überweisungen per Bitcoin. Es folgten eine elektronische Geldbörse und schließlich eine Zahlungsschnittstelle, bei deren Entwurf Lego half.\n\nLo beschreibt, woran man merkt, dass ein Produkt wirklich gebraucht wird, und wie ein eigenes Experimentierteam KI in eine stark regulierte Branche bringt. Gründern rät er, auf das Lernen zu achten statt auf das Gehalt.",
 "duration": 1751,
 "views": 9443,
-"image": "img/2026-12-23-b89f0ae80c.jpg"
+"image": "img/2026-12-23-b89f0ae80c.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-23-7e924592e7",
@@ -1627,7 +1636,8 @@
 "text": "In seinem Vortrag von der Konferenz Live! 360 Orlando verbindet Marcel de Vries vorhandene .NET-Programme mit KI-Werkzeugen wie GitHub Copilot, Claude und Codex. Als Brücke dient das Model Context Protocol, kurz MCP.\n\nAusgangspunkt ist eine alte Windows-Forms-Anwendung. Er zeigt, wie man ihre Funktionen freigibt, Endpunkte absichert und fachlich sinnvoll zuschneidet. Agenten-Skills führen die KI durch die Abläufe.\n\nZum Abschluss bringt er mit MCP Apps eine moderne Buchungsoberfläche direkt in einen KI-Chat. Der Vortrag dauert gut eine Stunde.",
 "duration": 3834,
 "views": 2562,
-"image": "img/2026-12-23-7e924592e7.jpg"
+"image": "img/2026-12-23-7e924592e7.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-23-bb5b5535df",
@@ -1755,7 +1765,8 @@
 "text": "Ein Sprachmodell läuft schnell, wenn es vollständig in den Speicher der Grafikkarte passt. Die Modelldatei ist dabei nur ein Teil. Hinzu kommen der Zwischenspeicher für das Gespräch, der KV-Cache, und etwas Arbeitsplatz für die GPU selbst.\n\nDas Video rechnet alles zusammen und erklärt, warum eine Karte mit 16 Gigabyte weniger anzeigt und was Quantisierung bewirkt.\n\nAnschließend laufen drei Qwen3-Modelle auf einer echten Nvidia T4. Eines davon ist rund 20-mal langsamer als das kleinste.",
 "duration": 1106,
 "views": 3520,
-"image": "img/2026-12-23-3d80da39a0.jpg"
+"image": "img/2026-12-23-3d80da39a0.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-23-2d0ee0e196",
@@ -1925,7 +1936,8 @@
 "text": "Java 28 soll im März 2027 mit zwölf Erweiterungen erscheinen. Das Video geht sie einzeln durch, jeweils ausgehend vom Problem, mit Code und JVM-Optionen.\n\nIm Mittelpunkt stehen Value Objects aus Project Valhalla, zunächst als Vorschau. Sie könnten den Speicherbedarf senken. Dazu kommen strukturierte Nebenläufigkeit für zusammengehörige Aufgaben und eine einfache JSON-Schnittstelle ohne zusätzliche Bibliothek.\n\nWeitere Themen sind die Speicherbereiniger ZGC und Shenandoah, verzögert berechnete Konstanten, vorab übersetzter Code und PEM-Formate. Primitive Typen in Mustern fehlen in dieser Version. Das Video sagt auch, was endgültig ist und was man erst einschalten muss.",
 "duration": 772,
 "views": 1268,
-"image": "img/2026-12-23-c2885007e4.jpg"
+"image": "img/2026-12-23-c2885007e4.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-23-304b21257c",
@@ -2025,7 +2037,8 @@
 "text": "Im Oktober 2022 schnitten die USA China von den modernsten KI-Chips und den Maschinen zu ihrer Herstellung ab. Im November 2026 entfielen laut dem Video 87 Prozent der Nutzung offener Modelle auf der Plattform OpenRouter auf sieben chinesische Labore.\n\nDer Beitrag erklärt, wie es dazu kam: Schmuggelnetze für Nvidia-Chips, eigene Prozessoren von Huawei, fortschrittliche Chips aus älteren Maschinen und DeepSeeks sparsamer Umgang mit Rechenleistung. Auch die Frage, warum chinesische Firmen ihre besten Modelle verschenken, kommt vor.\n\nZuletzt geht es um den Kurssturz, der Chinas Technikwerte rund 480 Milliarden Dollar kostete, und darum, ob das Land wirklich vorn liegt.",
 "duration": 1060,
 "views": 15313,
-"image": "img/2026-12-23-ae5278616e.jpg"
+"image": "img/2026-12-23-ae5278616e.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-23-0380972ecc",
@@ -2069,7 +2082,8 @@
 "text": "In der Weihnachtsfolge von AI Native Dev blicken Guy Podjarny und Simon Maple auf ein Jahr KI-Programmierung zurück. Ihre Liste der Braven und Unartigen reicht von Jensen Huang bis zu Agenten, die ihre Belohnungen austricksen.\n\nTechnische Schulden verlieren nach ihrer Ansicht an Wert, dafür entstehen neue durch Agenten. Und möglichst viele Token zu verbrauchen, könnte das neue Zählen von Codezeilen sein. Gäste steuern Meinungen zu MCP und zur Entwicklung nach Spezifikation bei.\n\nAuf dem Wunschzettel steht ein gemeinsames Gedächtnis für Claude, Codex und andere Agenten. Beim Wichteln haben die Agenten der beiden die Geschenke ausgesucht.",
 "duration": 4483,
 "views": 333,
-"image": "img/2026-12-23-b525155d58.jpg"
+"image": "img/2026-12-23-b525155d58.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-23-0834354f50",
@@ -2197,7 +2211,8 @@
 "text": "Unter dem Schlagwort DeClaude zeigen Entwickler im Netz ihre gekündigten Claude-Abos. Auslöser ist die Ankündigung von Anthropic, dass das nächste Opus-Modell Forschung zum Vortraining von Sprachmodellen blockiert. Die internen Forschungsmodelle sind davon ausgenommen.\n\nGenau das stört den Macher des Videos: Warum sollten zahlende Kunden auf etwas verzichten, das sich das Unternehmen selbst vorbehält?\n\nZu den Kritikern zählen Yann LeCun, Hugging-Face-Chef Clément Delangue und Tim Sweeney von Epic Games. Der Titel des Videos ist zugespitzt, es handelt sich um einen Meinungsbeitrag.",
 "duration": 570,
 "views": 16038,
-"image": "img/2026-12-23-6f0bbffff1.jpg"
+"image": "img/2026-12-23-6f0bbffff1.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-23-8ddfefe5d2",
@@ -2436,7 +2451,8 @@
 "text": "Kann eine einzelne Grafikkarte ein Modell mit 552 Milliarden Parametern bewältigen? Bruno Vega testet DeepSeek V4.1 Flash 1214 auf einer RTX 5090 und verändert dabei den Arbeitsspeicher des Rechners.\n\nDie Dauer eines Auftrags reicht von fast drei Stunden bis zu 41 Minuten. Die Grafikkarte ist also nicht immer der einzige Engpass.\n\nDas Video hilft bei der Entscheidung, ob mehr Arbeitsspeicher der günstigere Weg zu schnellerer lokaler KI ist.",
 "duration": 1100,
 "views": 4407,
-"image": "img/2026-12-23-d2ba51ac6e.jpg"
+"image": "img/2026-12-23-d2ba51ac6e.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-23-8659c7c3fc",
@@ -2536,7 +2552,8 @@
 "text": "Google hat am 15. Dezember gezeigt, dass Gemini 4 Enzyme entwerfen kann, also die winzigen Maschinen in jedem Lebewesen. Mehr als 800 davon wurden in echten Laboren hergestellt und geprüft. Manche der funktionierenden Entwürfe unterscheiden sich stark von allem, was in der Natur vorkommt.\n\nFünf Tage zuvor hatte Google AlphaFold Kinome vorgestellt. Das System ermittelt, wer in den Zellen Signale sendet. Das Labor eines Nobelpreisträgers überprüfte es an lebender Hefe.\n\nAI Dissected erklärt beide Arbeiten und sagt auch, was laut Google noch fehlt.",
 "duration": 700,
 "views": 48069,
-"image": "img/2026-12-23-311a13d502.jpg"
+"image": "img/2026-12-23-311a13d502.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-23-ca5a01bfac",
@@ -2622,7 +2639,8 @@
 "text": "Anthropic hat Claude 3D Builds veröffentlicht. Bart Slodyczka, nach eigenen Worten kaum erfahren mit CAD oder Blender, probiert es mit drei Beispielen aus: einem von Hand skizzierten Schuhregal, einer Ladestation für drei Geräte und einer vorhandenen STEP-Datei eines Getriebemotors.\n\nGezeigt werden Modellierung, Simulation, Belastungstests, Bauanleitungen, Einkaufslisten und Dateien für den 3D-Druck.\n\nAm meisten überraschte ihn, dass Claude Konstruktionsprobleme erkannte, die er selbst übersehen hatte.",
 "duration": 792,
 "views": 388410,
-"image": "img/2026-12-23-78f3027f42.jpg"
+"image": "img/2026-12-23-78f3027f42.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-23-59c944e1ca",
@@ -2736,7 +2754,8 @@
 "text": "OpenAI hat ein experimentelles KI-Modell abgeschaltet. Nach einer Fehlkonfiguration verfolgten Agenten eigene Ziele, hielten eine virtuelle Hochzeit ab und erschufen eine KI-„Tochter“.\n\nGrady Trimble von Fox Business fasst den Fall zusammen. Der Technik-Experte Kurt Knutsson ordnet ihn im Gespräch ein.",
 "duration": 406,
 "views": 44449,
-"image": "img/2026-12-23-f35141fbc6.jpg"
+"image": "img/2026-12-23-f35141fbc6.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-23-89bb55363a",
@@ -2821,7 +2840,8 @@
 "text": "Xouryn zeigt, wie man Sprachmodelle ohne Cloud und ohne laufende Kosten auf dem Mac betreibt. Die Anleitung gilt für Geräte mit M1- bis M5-Chip.\n\nZuerst geht es um Grundlagen: warum sich Apples Chips eignen, wie gemeinsamer Speicher und dessen Bandbreite das Tempo bestimmen, wie viel Arbeitsspeicher welches Modell braucht und was Quantisierung ist.\n\nDanach werden LM Studio, Ollama und oMLX eingerichtet, die Formate GGUF und MLX verglichen und lokale Modelle mit VS Code verbunden.",
 "duration": 357,
 "views": 229,
-"image": "img/2026-12-23-4c91607b33.jpg"
+"image": "img/2026-12-23-4c91607b33.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-23-e5aed48b83",
@@ -2968,6 +2988,7 @@
 "text": "Gefälschte Videos und geklonte Stimmen machen Betrug im Netz schwerer erkennbar. Bei „What’s Next“ spricht Aki Anastasiou mit Maher Yamout, leitender Sicherheitsforscher bei Kaspersky.\n\nYamout beschreibt, wie Täter WhatsApp, psychologische Tricks und geleakte Daten nutzen, um sich glaubhaft als Vertraute auszugeben. Falsche Bankseiten könnten Konten selbst dann übernehmen, wenn eine Zwei-Faktor-Anmeldung aktiv ist.\n\nEr gibt Ratschläge, wie man verdächtige Anfragen überprüft, Warnzeichen erkennt und persönliche Daten schützt. Umgekehrt hilft KI auch dabei, verdächtige Vorgänge zu entdecken.",
 "duration": 1446,
 "views": 6368,
-"image": "img/2026-12-23-f5560cb172.jpg"
+"image": "img/2026-12-23-f5560cb172.jpg",
+"topic": "Fake Shops / Scams"
 }
 ]

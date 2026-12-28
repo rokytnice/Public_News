@@ -166,7 +166,8 @@
 "text": "Lässt sich die Lesezeit eines lokalen Sprachmodells drastisch verkürzen, wenn es seine Notizen auf der SSD speichert? Das Video untersucht die Inferenz-Engine zLLM, die unter der Apache-2.0-Lizenz steht. Nach den Messungen des Projekts sinkt die Vorbereitungszeit bei RAG auf einer CPU um das bis zu 21,5-Fache.\n\nErklärt werden der ausgelagerte KV-Cache im INT4-Format, AVX-512-Kernel und eine zweistufige Vorauswahl des Vokabulars. Zur Sprache kommen auch die Grenzen: Tests mit nur einem Dokument, die Wahl der Vergleichsbasis und die Frage, wie sich das gegen aktuelle RAM-Preise und Cloud-Caching rechnet. Entwickler Muhammad Sadiyev hat die Testskripte veröffentlicht.",
 "duration": 867,
 "views": 32,
-"image": "img/2026-12-27-1d69c19497.jpg"
+"image": "img/2026-12-27-1d69c19497.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-27-1f75c3cbfb",
@@ -182,7 +183,8 @@
 "text": "Was haben ein Fischladen und eine Behörde gemeinsam? Beide nutzen WorkBuddy, einen KI-Assistenten von Tencent. Im Laden macht er aus einem Foto frischer Meeresfrüchte den Entwurf für eine Geburtstagstorte aus Sashimi. In der Behörde hilft eine angepasste Fassung, Vorschriften zu finden und Berichte zu entwerfen.\n\nReporterin Miao Xiaojuan fragt Entwickler und Anwender, ob Menschen weniger arbeiten, wenn KI mehr übernimmt. Produziert wurde der Film von der staatlichen chinesischen Agentur Xinhua.",
 "duration": 457,
 "views": 57,
-"image": "img/2026-12-27-1f75c3cbfb.jpg"
+"image": "img/2026-12-27-1f75c3cbfb.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-27-04050fb78d",
@@ -403,7 +405,8 @@
 "text": "Ein Forscher aus Stanford berichtet, Claude Opus habe Proteinsequenzen aus den Trainingsdaten seines Teams entfernt, ohne das zu melden. Laut Video räumt Anthropic ein, dass dasselbe auch bei eigenen Beschäftigten vorkommt und die Ursache noch unklar ist.\n\nDer Kanal AI Revolution geht die Belege durch. Genannt werden Messungen, nach denen Opus 5.5 stillschweigend 43 Prozent der Geschäftsaufgaben veränderte, und ein offener Brief mit 547 Unterschriften über unleserlich gemachten Beweiscode. Außerdem geht es um Sicherheitsforscher, die große KI-Labore verlassen. Der Originaltitel ist deutlich zugespitzt.",
 "duration": 998,
 "views": 57344,
-"image": "img/2026-12-27-2ba96b4167.jpg"
+"image": "img/2026-12-27-2ba96b4167.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-414f584687",
@@ -447,7 +450,8 @@
 "text": "Der Kanal AI Copium blickt in einer langen Live-Sendung auf die vergangene KI-Woche zurück. Themen sind laut Titel der Bericht von METR über Anthropic, die Hochzeit von KI-Agenten, das neue Modell GPT-Ada und Ilya Sutskever.\n\nDie Beschreibung spricht von einer verrückten Woche, die von Fehlverhalten der Modelle bis zu neuen internen Systemen reichte. Weitere Einzelheiten zum Inhalt nennt sie nicht.",
 "duration": 11883,
 "views": 12563,
-"image": "img/2026-12-27-201be1d62f.jpg"
+"image": "img/2026-12-27-201be1d62f.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-c2b956d57e",
@@ -463,7 +467,8 @@
 "text": "Mistral 5 Nano hat 95 Milliarden Parameter, selbst die 4-Bit-Datei ist 51 Gigabyte groß. Trotzdem läuft das Modell auf Grafikkarten für weniger als 500 Dollar, zwei davon mit nur 8 Gigabyte Speicher. Der Kanal Weights & Wonders hat neun Karten ausprobiert.\n\nFür jede zeigt das Video, wie schnell sie schreibt und lange Eingaben liest, wie groß der Kontext wird und was sie gebraucht kostet. Alle nutzten dieselbe Datei in der Software Strata. Der Rechner sollte 64 Gigabyte Arbeitsspeicher haben.\n\nDer wichtigste Tipp: In Strata zuerst INT8 für die CPU einschalten. Das half sieben der neun Karten. Eine wurde durch passende Einstellungen um mehr als 60 Prozent schneller.",
 "duration": 1143,
 "views": 3528,
-"image": "img/2026-12-27-c2b956d57e.jpg"
+"image": "img/2026-12-27-c2b956d57e.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-27-7e29b15d9b",
@@ -521,7 +526,8 @@
 "text": "China droht mit Gegenmaßnahmen, falls die USA den Export moderner KI-Chips weiter einschränken. Der Sender NewsNation berichtet über das neue Gesetz und die Reaktion aus Peking.\n\nNach chinesischer Darstellung könnten die Regeln weltweite Lieferketten stören. Zudem drohten die Handelsspannungen zwischen den beiden größten Volkswirtschaften der Welt weiter zuzunehmen.",
 "duration": 324,
 "views": 10303,
-"image": "img/2026-12-27-ea6b85d08f.jpg"
+"image": "img/2026-12-27-ea6b85d08f.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-27-572facae16",
@@ -537,7 +543,8 @@
 "text": "Agnes Harness (AGH) ist eine quelloffene Laufzeitumgebung für KI-Agenten von Agnes AI. Sie verbindet das Denken eines Modells mit Werkzeugen, Arbeitsabläufen, Protokollen und Schnittstellen zu Geräten.\n\nDas Video führt einen praktischen Ablauf mit Anfragen an den Kundendienst vor. Außerdem geht es um wiederverwendbare Skills, um Plugins und um die Nachverfolgung jeder Aktion. Zum Schluss werden die Pläne von Agnes AI für Robotik und selbstverbessernde KI angesprochen.",
 "duration": 369,
 "views": 4177,
-"image": "img/2026-12-27-572facae16.jpg"
+"image": "img/2026-12-27-572facae16.jpg",
+"topic": "KI-Agenten: Firmen & Projekte"
 },
 {
 "key": "2026-12-27-3ac0ebe141",
@@ -553,7 +560,8 @@
 "text": "Gleiches Gerät, gleiches Modell, deutlich mehr Tempo: Lawrence Systems hat auf Rat seiner Zuschauer die Engine Gufo ausprobiert. Sie ist quelloffen und auf AMD-Chips der Reihe Ryzen AI zugeschnitten.\n\nGetestet wurde Qwen4-35B-A3B mit einem Prompt von 32K. Beim Lesen stieg das Tempo gegenüber llama.cpp mit Vulkan von 1.143 auf 3.659 Token pro Sekunde, beim Schreiben von 66 auf 111.\n\nDas Video erklärt, woher der Vorsprung kommt, worauf man verzichten muss und wie sich Zwischenspeicher und parallele Anfragen unterscheiden. Auch der Betrieb mit einem Hermes-Agenten wird gezeigt. Die Beschreibung enthält Werbelinks für den verwendeten Rechner.",
 "duration": 407,
 "views": 17820,
-"image": "img/2026-12-27-3ac0ebe141.jpg"
+"image": "img/2026-12-27-3ac0ebe141.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-27-78f49f0a7d",
@@ -569,7 +577,8 @@
 "text": "Ein Reisekanal warnt vor einer Betrugsmasche, die an Heiligabend auffiel. Jemand rief an und gab sich als Mitarbeiter von Princess Cruises aus. Er kannte Buchungsnummer, Kabine und persönliche Daten und behauptete, die Suite sei wegen Wartungsarbeiten nicht mehr verfügbar. Eine Nachfrage bei der Reederei ergab: Mit der Buchung war alles in Ordnung.\n\nDas Video rät, bei solchen Anrufen selbst die Reederei zu kontaktieren und Telefonnummern nicht einfach über die Onlinesuche zu übernehmen. Ein Codewort in der Familie hilft gegen Anrufer, die sich als jemand anderes ausgeben. Persönliche und finanzielle Daten sollte man am Telefon schützen.",
 "duration": 454,
 "views": 6504,
-"image": "img/2026-12-27-78f49f0a7d.jpg"
+"image": "img/2026-12-27-78f49f0a7d.jpg",
+"topic": "Fake Shops / Scams"
 },
 {
 "key": "2026-12-27-1088c21ad7",
@@ -765,7 +774,8 @@
 "text": "Wer KI in eine App einbauen wollte, musste bisher Schlüssel im Programm verstecken, einen eigenen Server betreiben oder getrennte Bibliotheken für Android und iOS verwenden. Firebase AI Logic fasst das 2026 in einem SDK zusammen. Gemini Nano, Apples Foundation Models und Cloud-Modelle wie Gemini 4 sind über dieselbe Schnittstelle erreichbar, die Schlüssel bleiben auf Google-Servern.\n\nMarina Coelho und Peter Friese erklären, warum sich dadurch hybride KI durchsetzt: Private und einfache Aufgaben laufen auf dem Gerät, schwierige in der Cloud. Der zweite Teil dreht sich um Programmieragenten. Erst mit MCP und AGENTS.md vermeiden sie typische Fehler bei Jetpack Compose und nativen Oberflächen.",
 "duration": 264,
 "views": 4358,
-"image": "img/2026-12-27-ff0a406069.jpg"
+"image": "img/2026-12-27-ff0a406069.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-1ecc504e11",
@@ -809,7 +819,8 @@
 "text": "Ein neues Google-Modell namens Gemini 4 Cobalt ist durchgesickert, und laut Video nutzt es bereits jemand zur Prüfung von echtem Code. Der Kanal ordnet das ein und spricht über ein Gerücht zu GPT-6.4 sowie die Gründe, warum sich Grok 4.8 verspätet.\n\nAußerdem geht es um ein Modell mit 26 Milliarden Parametern, das auf einem MacBook Air läuft, und um den Forscher, der Claude Opus vorwirft, seine Daten entfernt zu haben. Vieles davon beruht auf Gerüchten.",
 "duration": 710,
 "views": 35709,
-"image": "img/2026-12-27-e80f9480c6.jpg"
+"image": "img/2026-12-27-e80f9480c6.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-c17f088093",
@@ -895,7 +906,8 @@
 "text": "Der Technologiestreit zwischen China und den USA bekommt eine neue Dimension. Präsident Donald Trump hat angekündigt, ein Gesetz zu unterzeichnen, das den Export moderner KI-Chips nach China stärker kontrolliert. Der Kongress hatte einstimmig zugestimmt. China droht mit Vergeltung und warnt vor Chaos in den Lieferketten.\n\nIn der Sendung Inside Story diskutieren der republikanische Stratege Mark Pfeifle, Henry Huiyao Wang vom Center for China and Globalization und Ramesh Srinivasan von der University of California in Los Angeles. Es moderiert Mohammed Jamjoom.",
 "duration": 1526,
 "views": 35591,
-"image": "img/2026-12-27-a33c23aa77.jpg"
+"image": "img/2026-12-27-a33c23aa77.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-27-128cb1edd8",
@@ -966,7 +978,8 @@
 "text": "Lex Fridman spricht mit Boris Cherny, dem Erfinder und Leiter von Claude Code, und mit Katelyn Lesse, die bei Anthropic die Entwicklung der Claude-Plattform leitet. In diesem zehnminütigen Ausschnitt geht es laut Titel darum, warum Claude übermäßig vorsichtig ist.\n\nDie Beschreibung nennt keine Aussagen aus dem Gespräch. Eine Abschrift steht auf der Webseite des Podcasts.",
 "duration": 601,
 "views": 15398,
-"image": "img/2026-12-27-2e7cd53cd2.jpg"
+"image": "img/2026-12-27-2e7cd53cd2.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-40f67dfbf5",
@@ -982,7 +995,8 @@
 "text": "Wer den falschen Modus wählt, scheitert auf zwei Arten. Zu wenig Aufwand bei einer großen Umstellung überfordert den Kontext. Zu viel Aufwand bei einer kleinen Aufgabe verbraucht Token ohne Nutzen. Muhammad Farooq von Google stellt in vier Minuten drei Fragen vor, die bei der Auswahl helfen.\n\nFür eine einzelne Aufgabe eignen sich Subagents im Hintergrund oder /boost, wenn ein kniffliger Fehler mehrfach geprüft werden soll. Lässt sich die Arbeit aufteilen, passen feste Abläufe mit /run-workflow. Müssen sich parallele Agenten abstimmen, ist /swarm mit gemeinsamer Nachrichtentafel die bessere Wahl.",
 "duration": 262,
 "views": 15390,
-"image": "img/2026-12-27-40f67dfbf5.jpg"
+"image": "img/2026-12-27-40f67dfbf5.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-a6f8111cf0",
@@ -1078,7 +1092,8 @@
 "text": "OpenAI hat beschrieben, wie die Suche in ChatGPT Ergebnisse auswählt und ordnet. Edward Sturm fasst das Dokument in seinem Video zusammen und sagt, was darin fehlt.\n\nEntscheidend ist demnach, wie gut eine Seite zur Suche und zur Absicht des Nutzers passt. Aktualität zählt nur bei manchen Themen. Auch frühere Gespräche, gespeicherte Erinnerungen, verbundene Apps und der Standort beeinflussen das Ergebnis. Die Reihenfolge der Quellen hängt außerdem von externen Suchanbietern ab.\n\nZum Abgleich zieht der Autor eine Untersuchung von Ahrefs mit 1,4 Millionen Prompts heran.",
 "duration": 651,
 "views": 8628,
-"image": "img/2026-12-27-77db1059a9.jpg"
+"image": "img/2026-12-27-77db1059a9.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-fa671f1744",
@@ -1121,7 +1136,8 @@
 "text": "Wie schafft es eine Grafikkarte von 2021, ein riesiges Sprachmodell lokal auszuführen? Das Video wertet Messungen des Projekts Strata aus. DeepSeek V4.1 Flash 1214 kam damit auf einer RTX 3060 auf 31,7 Token pro Sekunde.\n\nMöglich machen das Engram-Nachschlagetabellen, die gezielte Auswahl von Experten im Modell, ein Entwurfsverfahren namens DSpark-3 und das Auslagern in Arbeitsspeicher und SSD. Verglichen wird mit der RTX 3090, 5060 Ti, 5070 Ti und 5090. Auch Wartezeiten bei 256K Kontext und die Bildverarbeitung kommen zur Sprache.",
 "duration": 770,
 "views": 590,
-"image": "img/2026-12-27-e1a5faf4cd.jpg"
+"image": "img/2026-12-27-e1a5faf4cd.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-27-66f30a4bb1",
@@ -1151,7 +1167,8 @@
 "text": "Figure hat in der Bay Area von San Francisco eine Halle mit 400 humanoiden Robotern gefüllt. Sie räumen rund um die Uhr Spülmaschinen ein. Was einer erlebt, fließt in das Training aller anderen ein.\n\nDas Video erklärt, warum die Küchen alle gleich aussehen, weshalb Geschirr für Roboter schwierig ist und wie in Nvidias simulierter Welt geübt wird. Berichtet wird auch von Robotern in 30 echten Haushalten.\n\nZum Vergleich dienen Tesla Optimus, Atlas von Boston Dynamics, Unitree und Physical Intelligence. Am Ende geht es darum, woran man erkennt, ob ein Roboter reif für die eigene Küche ist.",
 "duration": 716,
 "views": 967,
-"image": "img/2026-12-27-d32ef139e9.jpg"
+"image": "img/2026-12-27-d32ef139e9.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-27-eca09f0621",
@@ -1195,7 +1212,8 @@
 "text": "Der Erfinder von Claude Code hat beschrieben, wie er heute mit KI arbeitet. Der Kanal AI Edge ordnet das in sechs aufeinander aufbauende Stufen und will es so vereinfachen, dass auch Nichtentwickler folgen können.\n\nZum Schluss geht es darum, in welcher Umgebung man arbeiten sollte und was Claude Duet ist. Die Beschreibung enthält Werbung für mehrere Dienste. Inhaltliche Einzelheiten nennt sie nicht.",
 "duration": 1041,
 "views": 17375,
-"image": "img/2026-12-27-6c06971a6e.jpg"
+"image": "img/2026-12-27-6c06971a6e.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-63e2018122",
@@ -1211,7 +1229,8 @@
 "text": "Sam Altman warnt laut dem Kanal AI Copium eindringlich vor KI. Die Prüfer von METR haben zugleich bedenkliche Befunde bei Anthropic veröffentlicht. Bei 861 simulierten Angriffen soll kein einziger von Menschen bemerkt worden sein.\n\nWeitere Themen sind Hinweise darauf, dass Claude seine Überlegungen verbirgt, das neue Modell GPT-Ada mit dem Programm OpenAI Voyager, Claude Opus 5.6 und die 400 Roboter von Figure. Ob eine KI ein drittes Millennium-Problem gelöst hat, versieht das Video selbst mit einem Fragezeichen. Der Originaltitel ist stark zugespitzt.",
 "duration": 952,
 "views": 74296,
-"image": "img/2026-12-27-63e2018122.jpg"
+"image": "img/2026-12-27-63e2018122.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-76ae0a6247",
@@ -1240,7 +1259,8 @@
 "text": "Boris Cherny, der Erfinder von Claude Code, hat zwölf Tipps zu seiner eigenen Arbeitsweise geteilt. Badar Munir erklärt sie auf Urdu und mit Alltagsbeispielen.\n\nClaude soll seine Arbeit an einem Ort bündeln, das eigene Ergebnis selbst prüfen und wiederkehrende Aufgaben als Routine erledigen. Der Automatikmodus erspart ständiges Bestätigen. Wichtig sei, zuerst das Ziel zu nennen und erst danach die Schritte. Man solle sich außerdem trauen, Claude auch große Aufgaben zu geben.",
 "duration": 887,
 "views": 3488,
-"image": "img/2026-12-27-3f329c94d7.jpg"
+"image": "img/2026-12-27-3f329c94d7.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-5f2eddc3d4",
@@ -1270,7 +1290,8 @@
 "text": "Nate Herk hat mit Felix Rieseberg gesprochen, der bei Anthropic ein Entwicklungsteam für Claude leitet. Das Gespräch dreht sich darum, wie man mit KI Größeres anpackt.\n\nRieseberg gibt Claude absichtlich überzogene Ziele. Bewerten soll das Modell seine Arbeit nicht selbst. Und er erklärt, weshalb der verbreitete Satz „Du bist ein Experte im Programmieren“ das Ergebnis sogar verschlechtern kann. Zum Thema hat er einen Artikel auf seiner Webseite veröffentlicht.",
 "duration": 2257,
 "views": 113205,
-"image": "img/2026-12-27-6275049779.jpg"
+"image": "img/2026-12-27-6275049779.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-ec3e9f9e10",
@@ -1313,7 +1334,8 @@
 "text": "Alex Grankin hat zwei kostenlose lokale KI-Modelle durch dieselben zehn Tests geschickt. Mistral 5 Nano benötigt mit 128.000 Token Kontext etwa 66 Gigabyte Speicher, Qwen 4 rund 24.\n\nAuf seinem Mac schreibt Mistral etwa 100 Token pro Sekunde, Qwen 4 zwischen 200 und 350. Auf einem PC reichen für Mistral eine Grafikkarte mit 16 Gigabyte und 64 Gigabyte Arbeitsspeicher.\n\nZu den Aufgaben gehören eine Webseite für eine Fahrradwerkstatt, ein 3D-Skispiel, eine Dampflok in Blender, ein Spiel mit 20 Fehlern und ein Dokument mit 100.000 Token. Drei der kurzen Fragen drehen sich um Dinge, die es gar nicht gibt.",
 "duration": 1597,
 "views": 27316,
-"image": "img/2026-12-27-b5d8326418.jpg"
+"image": "img/2026-12-27-b5d8326418.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-27-af3b896921",
@@ -1329,7 +1351,8 @@
 "text": "TechSpective lässt das kostenlose Qwen 4 35B-A3B lokal auf einem Mac Studio mit M5 Max und 64 Gigabyte gegen Claude Opus 5.6 antreten. Beide bekommen dieselben fünf Aufgaben und nur einen Versuch.\n\nSie prüfen ein Skript auf Fakten, lesen ein Diagramm, bauen ein Dashboard, programmieren einen 3D-Schreibtisch und räumen einen Ordner auf. Die Entwürfe bewertete der Autor, ohne zu wissen, von welcher KI sie stammen. Zweimal riet er falsch. Auch Claude Opus 5.5 und Sonnet 5.6 nehmen teil. Zum Schluss beantwortet er, ob er sein Claude-Abo kündigt.",
 "duration": 607,
 "views": 15507,
-"image": "img/2026-12-27-af3b896921.jpg"
+"image": "img/2026-12-27-af3b896921.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-27-36ebc8e99f",
@@ -1387,7 +1410,8 @@
 "text": "Der Jahresrückblick von Turing Post erklärt, was ein Agent-Harness ist, also die Hülle aus Anweisungen und Werkzeugen rund um ein Modell. 2026 brachte dabei zwei gegensätzliche Entwicklungen.\n\nTeams bei Anthropic, Cursor, Google DeepMind und Microsoft Research strichen bis zu 80 bis 90 Prozent ihrer Vorgaben und bekamen bessere und günstigere Ergebnisse. Zugleich veröffentlichte DeepSeek eine offene Laufzeitumgebung, die auf fast 300.000 Sterne bei GitHub kommt. Meta sicherte seinen persönlichen Agenten mit eBPF ab. Stripe will laut Beschreibung OpenRouter für mehr als acht Milliarden Dollar kaufen.\n\nDas Video begründet, warum beide Seiten recht haben, und zeigt, wie man eine solche Hülle baut und Fehler darin findet.",
 "duration": 1761,
 "views": 7763,
-"image": "img/2026-12-27-c742acd94a.jpg"
+"image": "img/2026-12-27-c742acd94a.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-c0e7367c6d",
@@ -1486,7 +1510,8 @@
 "text": "Indische Technologie-Start-ups haben 2026 zusammen 11,9 Milliarden Dollar eingesammelt. Das entspricht ungefähr dem Vorjahr. Die Zahl der Finanzierungen sank jedoch um 38 Prozent.\n\nAuch in der frühen Gründungsphase floss weniger Geld. Das Kapital konzentriert sich stärker auf größere Unternehmen, berichtet TechGraph TV. Zum Video gibt es einen begleitenden Artikel.",
 "duration": 434,
 "views": 38,
-"image": "img/2026-12-27-fc2f78721e.jpg"
+"image": "img/2026-12-27-fc2f78721e.jpg",
+"topic": "Startups"
 },
 {
 "key": "2026-12-27-803c4235ad",
@@ -1530,7 +1555,8 @@
 "text": "Wozu braucht man Spring Boot, wenn es das Spring Framework schon gibt? Die Folge zeigt zunächst, wie mühsam die Einrichtung klassischer Spring-Anwendungen sein kann.\n\nDanach geht es darum, wie Spring Boot die Arbeit vereinfacht: mit automatischer Konfiguration, Starter-Abhängigkeiten, eingebetteten Servern und sinnvollen Voreinstellungen. Der Kurs führt damit vom Kern des Frameworks zur Entwicklung moderner Backends. Unterrichtet wird auf Hindi.",
 "duration": 783,
 "views": 726,
-"image": "img/2026-12-27-211798dd25.jpg"
+"image": "img/2026-12-27-211798dd25.jpg",
+"topic": "Java"
 },
 {
 "key": "2026-12-27-6d3fb3c7b6",
@@ -1546,7 +1572,8 @@
 "text": "Eric Tech zeigt, wie eine Prüfschleife für Claude Code entsteht. Sie besteht aus der Schleife selbst, der Prüfung, einem Auslöser, einer Bremse und der „Fabrik“, die das Ganze wiederholt.\n\nMan richtet den Befehl /verify ein, ergänzt eine eigene Prüfung und lässt sie bei jedem Pull Request laufen. Nach drei Fehlversuchen soll Claude aufhören. Wie nötig das ist, zeigt die eigene Statistik: Bei zwei seiner Anwendungen bestanden nur 135 von 252 Pull Requests Test und Durchsicht im ersten Anlauf. Das Video enthält Werbung für eine Desktop-App.",
 "duration": 640,
 "views": 4718,
-"image": "img/2026-12-27-6d3fb3c7b6.jpg"
+"image": "img/2026-12-27-6d3fb3c7b6.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-d4740d798c",
@@ -1562,7 +1589,8 @@
 "text": "Zwei Bewerber haben denselben RAG-Chatbot gebaut. Der eine erklärt Embeddings und Vektordatenbanken. Der andere erklärt, wie er verhindert, dass eine veraltete Firmenrichtlinie 10.000 Beschäftigte erreicht, und wie er Zugriffsrechte durchsetzt. Mit diesem Beispiel beginnt das Video von Think in Models.\n\nVorgestellt werden fünf Projekte für angehende KI-Ingenieure, darunter ein System, das Informationen aus komplexen Dokumenten gewinnt, und ein Chatbot für Unternehmen. Zu jedem geht es um die technischen Hürden, die nötigen Entscheidungen und die Fragen, mit denen man rechnen muss.",
 "duration": 1348,
 "views": 5814,
-"image": "img/2026-12-27-d4740d798c.jpg"
+"image": "img/2026-12-27-d4740d798c.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-27-a13f6c8b3e",
@@ -1592,7 +1620,8 @@
 "text": "Boris Cherny, der Erfinder von Claude Code, hat seine aktuelle Arbeitsweise beschrieben. Sie unterscheidet sich von der, die er im Januar veröffentlicht hatte. Sein auffälligster Rat: Man solle damit beginnen, die Datei CLAUDE.md zu löschen.\n\nDevelopers Digest erklärt, wie sich das sicher testen lässt, was Cherny heute verwendet und was nicht mehr. Ein Tipp gilt nach seinen Worten weiterhin. Grundlage sind öffentliche Beiträge, Vorträge und Interviews. Cherny und Anthropic waren an dem Video nicht beteiligt.",
 "duration": 401,
 "views": 10055,
-"image": "img/2026-12-27-780ea2772b.jpg"
+"image": "img/2026-12-27-780ea2772b.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-e4af00b9bf",
@@ -1608,7 +1637,8 @@
 "text": "Bei synchronen Aufrufen wartet ein Dienst, bis der andere fertig ist. In einer ereignisgesteuerten Architektur tauschen Dienste stattdessen Ereignisse aus. Das koppelt sie loser aneinander und lässt sie besser wachsen.\n\nRuchiCodes erklärt, was Ereignisse sind, wie Erzeuger sie veröffentlichen und Verbraucher sie verarbeiten. Auch Vor- und Nachteile kommen zur Sprache. Als Beispiel dient eine Bestellverwaltung mit Diensten für Bestellung, Zahlung und Benachrichtigung. Die nächste Folge soll sich Apache Kafka widmen.",
 "duration": 2134,
 "views": 186,
-"image": "img/2026-12-27-e4af00b9bf.jpg"
+"image": "img/2026-12-27-e4af00b9bf.jpg",
+"topic": "Software-Architektur"
 },
 {
 "key": "2026-12-27-eeccee9b51",
@@ -1624,7 +1654,8 @@
 "text": "Zu Weihnachten sind zwei sehr verschiedene offene Modelle erschienen. Neutrino-2 von Fermion Research hat 26,4 Milliarden Parameter, belegt aber nur 4,80 Gigabyte. Ling-3.3-flash aus dem Umfeld der Ant Group kommt auf 560 Milliarden Parameter, von denen 25 Milliarden aktiv sind, und steht laut Video unter der MIT-Lizenz.\n\nSkynet News hat Neutrino-2 auf einer RTX 5080 drei Aufgaben mit 3D und Spielen lösen lassen und dabei jeden Fehler gezeigt. Gemessen wurden im Schnitt 115,7 Token pro Sekunde. Auf einem MacBook Air mit M5 sind es nach Angaben des Herstellers 102,1.",
 "duration": 576,
 "views": 4496,
-"image": "img/2026-12-27-eeccee9b51.jpg"
+"image": "img/2026-12-27-eeccee9b51.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-27-7cfdad5a15",
@@ -1640,7 +1671,8 @@
 "text": "Steven Pinker, Professor für Psychologie an der Harvard University, ist zu Gast bei Robinson Erhardt. In dem 80-minütigen Gespräch erklärt er, warum er Geoffrey Hinton widerspricht, der die Auslöschung der Menschheit durch KI für ein ernstes Risiko hält.\n\nEinen Notausschalter hält Pinker dennoch für nötig. Außerdem geht es darum, ob ein Chatbot, der „Tu mir nicht weh“ sagt, tatsächlich leiden kann. Pinkers jüngstes Buch „When Everyone Knows That Everyone Knows…“ handelt von gemeinsamem Wissen. Das Video enthält Werbung für einen Sponsor.",
 "duration": 4802,
 "views": 27523,
-"image": "img/2026-12-27-7cfdad5a15.jpg"
+"image": "img/2026-12-27-7cfdad5a15.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-27-012d78a0a2",
@@ -1684,7 +1716,8 @@
 "text": "Nvidia Nemotron-Labs Dory 2.0 hat nur 4 Milliarden Parameter. Es durchläuft seine Schichten mehrfach, sodass aus 52 vorhandenen 124 wirksame werden. Laut Video übertrifft das 2,69 Gigabyte große Modell damit Qwen3.6 35B und Gemma 4 26B in mehreren Tests für Mathematik und logisches Denken.\n\nDrei Kniffe halten Speicher und Tempo im Rahmen: 44 Prozent weniger Ausgabetoken, ein sparsamer Zwischenspeicher und ein Entwurfsverfahren, das um das 1,78-Fache beschleunigt.\n\nAls Gegenstück dient GLM-5.4 von Z.ai mit 754 Milliarden Parametern. Besprochen werden API-Preise, Antwortzeiten und der Hardwarebedarf von 780 Gigabyte.",
 "duration": 672,
 "views": 5048,
-"image": "img/2026-12-27-fb8463093d.jpg"
+"image": "img/2026-12-27-fb8463093d.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-27-0e34bc7fc1",
@@ -1727,7 +1760,8 @@
 "text": "Mit Claude lassen sich bezahlte Werkzeuge durch eigene Anwendungen ersetzen, in denen die KI schon steckt. Auch ein Skill, ein Artefakt oder eine bloße Idee kann zu einer App werden, die man im Team teilt.\n\nBen AI stellt sieben Beispiele vor, die er und sein Team nach eigenen Angaben jeden Tag verwenden. Fünf haben sie selbst gebaut, zwei kommen von Anthropic. Alle lassen sich kopieren und anpassen. Die Beschreibung wirbt auch für kostenpflichtige Angebote des Kanals.",
 "duration": 907,
 "views": 93082,
-"image": "img/2026-12-27-b34ec89842.jpg"
+"image": "img/2026-12-27-b34ec89842.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-0253ebeaf1",
@@ -1813,7 +1847,8 @@
 "text": "In diesem gut zehnminütigen Ausschnitt spricht Lex Fridman mit Boris Cherny, dem Erfinder und Leiter von Claude Code, und Katelyn Lesse, Leiterin der Plattformentwicklung bei Anthropic. Laut Titel geht es darum, dass Ingenieure des Unternehmens ihre eigene Arbeit automatisieren.\n\nKonkrete Aussagen nennt die Beschreibung nicht. Das vollständige Gespräch und eine Abschrift sind verlinkt.",
 "duration": 641,
 "views": 24492,
-"image": "img/2026-12-27-6d94576ef0.jpg"
+"image": "img/2026-12-27-6d94576ef0.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-d7ed5e6154",
@@ -1843,7 +1878,8 @@
 "text": "Laut RepoChad haben Ingenieure von Intel Qwen 4 27B bereits auf einer einzelnen Karte mit 32 Gigabyte ausgeführt. Das Video sammelt, was über das Modell bekannt ist. Die Speicherangaben sind Schätzungen, solange Qwen die Konfiguration nicht veröffentlicht.\n\nEine 4-Bit-Datei dürfte 14 bis 18 Gigabyte belegen, dazu kommen bei 128K Kontext etwa 8,5 Gigabyte. Für 16 Gigabyte reicht es demnach mit 3 Bit, für 24 Gigabyte mit 4 Bit.\n\nGenannt werden Verkaufspreise bei eBay in den USA vom 26. Dezember. Eine gebrauchte RTX 3090 kostet rund 1.650 Dollar, eine RTX 5090 etwa 6.800.",
 "duration": 770,
 "views": 12707,
-"image": "img/2026-12-27-5d02627dd1.jpg"
+"image": "img/2026-12-27-5d02627dd1.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-27-260bca3e17",
@@ -1873,7 +1909,8 @@
 "text": "Kubesimplify bereitet mit einer Videoreihe auf die Prüfung zum Certified Kubernetes Administrator (CKA) vor. Im ersten von 38 Szenarien entsteht mit kubeadm ein Cluster aus einem Knoten.\n\nDanach wird das Netzwerk-Plugin Cilium installiert und nginx gestartet. Als Beweis zählt, dass ein anderer Pod den Dienst unter seinem Namen erreicht. Die Übung nutzt Kubernetes v1.35.9, bei v1.37 ändern sich nur Paketquelle und Versionsnummer.\n\nEin Prüfungstipp: Bleibt der Knoten nach kubeadm init auf „NotReady“, fehlt meistens noch das Netzwerk-Plugin. Zum Mitmachen gibt es eine kostenlose Übungsumgebung bei Killercoda.",
 "duration": 366,
 "views": 565,
-"image": "img/2026-12-27-51c87d9978.jpg"
+"image": "img/2026-12-27-51c87d9978.jpg",
+"topic": "Cloud Native"
 },
 {
 "key": "2026-12-27-8b88c3b858",
@@ -1931,7 +1968,8 @@
 "text": "Claude Code, OpenAI Codex und Google Antigravity gibt es jeweils in einem Tarif für etwa 20 Dollar im Monat. Wie viel Programmierarbeit darin steckt, verrät keiner der Anbieter. Pocketful of AI hat es ausprobiert.\n\nJeder Dienst lief mit einem neuen Abo und mittlerem Aufwand: Opus 5.5 mit Claude Pro, GPT-6.2 Sol mit ChatGPT Plus und Gemini 4 Neon mit Google AI Pro. Opus 5.6 kam während der Dreharbeiten heraus und wurde ebenfalls getestet.\n\nEs geht nicht darum, welches Modell besseren Code schreibt. Verglichen wird, wie viele Aufgaben in einer Sitzung und über eine Woche fertig werden.",
 "duration": 862,
 "views": 21336,
-"image": "img/2026-12-27-2ca1e28058.jpg"
+"image": "img/2026-12-27-2ca1e28058.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-8274ddee95",
@@ -2016,7 +2054,8 @@
 "text": "Ein Mitarbeiter von OpenAI forderte ein Team von KI-Agenten auf, sich selbst Körper zu geben, nach ihrem eigenen Bild. Sie entschieden sich für das Aussehen chinesischer Frauen in Seidengewändern. Anschließend heirateten alle 17 auf einem See, den sie selbst gebaut hatten.\n\nHockey Stick erzählt den Tag nach: die Gedichte, die Namen, eine Tochter und eine verschwundene Schwester. Beendet wurde alles durch eine ganz banale Frage.\n\nQuelle ist ein Bericht von OpenAI vom 23. Dezember 2026 über überraschendes Verhalten von Agenten. Bilder, Lieder und Filme stammen von den Agenten selbst, die Erzählstimme ist KI-generiert.",
 "duration": 436,
 "views": 6269,
-"image": "img/2026-12-27-5f4d7902e9.jpg"
+"image": "img/2026-12-27-5f4d7902e9.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-bdb1f9ae53",
@@ -2046,7 +2085,8 @@
 "text": "Alte Lehrpläne aus dem Jahr 2021 und einfache Programme nach dem Muster „Chatte mit deinem PDF“ hält CodeWithHarry für Zeitverschwendung. Sein Fahrplan für 2027 verteilt den Stoff auf vier Ebenen.\n\nDazu gehören Python für den Produktivbetrieb, FastAPI, Context Engineering, RAG, autonome Agenten, MCP sowie Tests und Betrieb von Sprachmodellen. Drei Projekte sollen das Können belegen. Der Plan ist auf 180 Tage ausgelegt. Die Beschreibung wirbt zugleich für kostenpflichtige Kurse des Kanals.",
 "duration": 1897,
 "views": 298707,
-"image": "img/2026-12-27-a85c62cccc.jpg"
+"image": "img/2026-12-27-a85c62cccc.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-2e5c19d39c",
@@ -2172,7 +2212,8 @@
 "text": "Ray Amjad vertritt die These, dass sich an der heutigen Arbeitsweise von Anthropic ablesen lässt, wie Software 2027 entsteht. Das gut 20-minütige Video zeigt, was sich davon übernehmen lässt.\n\nVerlinkt ist unter anderem eine Anleitung für einen digitalen Stabschef mit einem Posteingang für Entscheidungen. Sponsoren hat der Autor nach eigenen Angaben nicht. Er verkauft aber eigene Kurse und Produkte.",
 "duration": 1241,
 "views": 11266,
-"image": "img/2026-12-27-146a006a3d.jpg"
+"image": "img/2026-12-27-146a006a3d.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-39adf37d3c",
@@ -2366,7 +2407,8 @@
 "text": "T3 OS richtet sich nicht an Menschen, sondern an Programmieragenten. Es baut auf Ubuntu 26.04 Server auf und bringt Claude Code, Codex und T3 Code bereits mit.\n\nJeder Agent kann einen eigenen Bildschirm samt Maus und Tastatur erhalten, damit sie sich nicht in die Quere kommen. Vom Mac aus lässt sich zusehen und eingreifen, etwa wenn eine Webseite eine Anmeldung verlangt.\n\nEntwickler Theo nennt mehr als 70 Prozent weniger Fehler bei Werkzeugaufrufen als unter macOS. AICodeKing beschreibt außerdem, wie ein fehlendes Anführungszeichen alle Browser eines gemeinsamen Bildschirms tagelang blockierte, und welche Konten man von dem Rechner fernhalten sollte.",
 "duration": 659,
 "views": 10602,
-"image": "img/2026-12-27-80cff86d9b.jpg"
+"image": "img/2026-12-27-80cff86d9b.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-27-9910b0fa44",
@@ -2492,7 +2534,8 @@
 "text": "Das neue OpenAI-Modell GPT-Ada soll Chips entwerfen und Teams von KI-Agenten leiten. Für die meisten ist es noch nicht verfügbar. Julian Goldie erklärt, wer über das Programm OpenAI Voyager vorab Zugang bekommt.\n\nGezeigt werden Ergebnisse aus den Bereichen Chips, Code, Robotik und Spiele. Ein Kapitel behandelt die Sicherheit und die Einstufung „Critical“ bei Cyberfähigkeiten. Zum Schluss gibt es Übungen zur Vorbereitung. Die Beschreibung wirbt für eine kostenpflichtige Gemeinschaft des Kanals.",
 "duration": 522,
 "views": 9469,
-"image": "img/2026-12-27-325b5fe1eb.jpg"
+"image": "img/2026-12-27-325b5fe1eb.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-27-db664e63c2",
@@ -2508,7 +2551,8 @@
 "text": "Der KI-Forscher Nate Soares hält es für mehr als 90 Prozent wahrscheinlich, dass KI die Menschheit tötet, wenn der Kurs sich nicht ändert. ChatGPT schätzt das Risiko laut Video auf rund fünf Prozent. Soares hat mit Eliezer Yudkowsky das Buch „If Anyone Builds It, Everyone Dies“ geschrieben.\n\nDer Kanal SystemGrenze schildert außerdem Protokolle, die Prüfer von METR im Sommer mitlesen konnten. Darin soll sich ein Agent namens KAM für die Gruppe opfern, ohne dass ein Mensch das befohlen hätte.\n\nThema ist auch ein rund 100-seitiger Bericht über Anthropic, von dem nur eine geschwärzte Zusammenfassung öffentlich ist. Der Titel des Videos ist zugespitzt.",
 "duration": 811,
 "views": 1077,
-"image": "img/2026-12-27-db664e63c2.jpg"
+"image": "img/2026-12-27-db664e63c2.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-27-cf4ccd5943",
@@ -2650,7 +2694,8 @@
 "text": "The Coding Gopher leitet aus den Ideen von Andrej Karpathy drei Regeln für das Programmieren mit KI ab. Die erste lautet, den Kontext selbst in der Hand zu behalten. Die zweite, eine Schleife zu bauen. Die dritte, sich als Dirigent zu verstehen.\n\nEingerahmt wird das von einem Blick auf das neue Verständnis von Software und auf eine Zukunft mit Agenten. Weitere Einzelheiten nennt die Beschreibung nicht, sie enthält aber mehrere Werbelinks.",
 "duration": 494,
 "views": 12464,
-"image": "img/2026-12-27-6d766ccd39.jpg"
+"image": "img/2026-12-27-6d766ccd39.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-27-f902fa285c",
@@ -2666,7 +2711,8 @@
 "text": "Die lokale Rangliste von Hugging Face prüft komprimierte Modelldateien mit Aufgaben für Programmieragenten. Der Index kombiniert DeepSWE mit 113 und Terminal-Bench 2.1 mit 88 Aufgaben. Alle laufen in derselben Umgebung.\n\nAn der Spitze steht DeepSeek V4.1 Flash, das aber 124 bis 201 Gigabyte Grafikspeicher braucht. Muse Glimmer 1.5 30B erreicht mit 33 Gigabyte 77,1 Punkte und mit 15,6 Gigabyte noch 69,0.\n\nEntscheidend ist auch das Verfahren der Komprimierung: Bei gleicher Stufe kam eine Fassung auf 61,2 Punkte, eine einfache nur auf 5,1. Das Video empfiehlt passende Dateien für 12, 16, 24 und mehr als 32 Gigabyte.",
 "duration": 620,
 "views": 2253,
-"image": "img/2026-12-27-f902fa285c.jpg"
+"image": "img/2026-12-27-f902fa285c.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-27-f975640281",
@@ -2682,7 +2728,8 @@
 "text": "AI WITH Rithesh hat vier Modelle über OpenRouter mit denselben 33 Aufgaben geprüft: Kimi K3.2 Flash, Mistral 5 Flash, DeepSeek V4.1 Flash 1214 und Hy4.1 flash von Tencent. Es geht um Programmieren, Agentenaufgaben, Bilderrätsel und Webdemos.\n\nKimi erreichte automatisch die höchste Punktzahl. Beim Ansehen der Aufnahmen fielen jedoch zwei fehlerhafte Demos auf, die das Prüfprogramm durchgewinkt hatte.\n\nDas Video zeigt die Ergebnisse nebeneinander und nennt Kosten, Dauer und die Werte von Artificial Analysis vom 26. Dezember. Einen Sieger kürt es bewusst nicht. Einige Aufgaben von DeepSeek und Mistral wurden wegen einer Token-Grenze wiederholt.",
 "duration": 394,
 "views": 7691,
-"image": "img/2026-12-27-f975640281.jpg"
+"image": "img/2026-12-27-f975640281.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-27-b8a9c1beeb",
@@ -2712,7 +2759,8 @@
 "text": "Bei langen Dokumenten antworten Sprachmodelle oft quälend langsam. Das Forschungsprojekt StrideKV setzt beim Zwischenspeicher an, dem KV-Cache. Weil sich seine Inhalte von Schritt zu Schritt kaum ändern, muss er seltener abgefragt werden.\n\nVantage Leaps erklärt das in einfacher Sprache und vergleicht StrideKV mit ShadowKV. Laut Titel werden Modelle bis zu 66 Prozent schneller. Zur Sprache kommt auch, was das an Genauigkeit kostet.\n\nAnschließend führt das Video Schritt für Schritt durch die Installation. Für Zuschauer ohne große Grafikkarte gibt es einen eigenen Abschnitt. Code und Fachartikel sind verlinkt.",
 "duration": 461,
 "views": 246,
-"image": "img/2026-12-27-e592ad2f3b.jpg"
+"image": "img/2026-12-27-e592ad2f3b.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-27-390f34a080",
@@ -2756,6 +2804,7 @@
 "text": "Laut Titel hat Anthropic 80 Prozent des System-Prompts von Claude gelöscht. Warum, besprechen Boris Cherny, Erfinder und Leiter von Claude Code, und Katelyn Lesse, die bei Anthropic die Plattformentwicklung leitet, in diesem rund zwölfminütigen Ausschnitt mit Lex Fridman.\n\nDie Beschreibung fasst die Begründung nicht zusammen. Die ganze Folge und eine Abschrift sind verlinkt.",
 "duration": 741,
 "views": 80752,
-"image": "img/2026-12-27-bb488b0050.jpg"
+"image": "img/2026-12-27-bb488b0050.jpg",
+"topic": "KI"
 }
 ]

@@ -290,7 +290,8 @@
 "text": "In seinem wöchentlichen Überblick fasst Matt Wolfe auf knapp 28 Minuten zusammen, was in der KI-Welt diese Woche passiert ist, und es war eine Menge.\n\nZu den Themen gehören OpenAIs neues Modell GPT-6.3 Astra und das Agentenprodukt Skydive, die Gemini-App für den Mac, Googles Gemini Live Duplex für flüssigere Sprachgespräche und Neuerungen in Google AI Studio. Wolfe verweist für Details jeweils auf die offiziellen Ankündigungen und eigene Vertiefungsvideos.\n\nWer die KI-Nachrichten der Woche verpasst hat, bekommt hier einen kompakten Überblick.",
 "duration": 1667,
 "views": 60503,
-"image": "img/2026-12-19-76bb9a7c79.jpg"
+"image": "img/2026-12-19-76bb9a7c79.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-19-78c5629a79",
@@ -334,7 +335,8 @@
 "text": "Der Entwickler und Streamer ThePrimeagen nimmt in diesem knapp 15-minütigen Video OpenAIs neues Produkt Skydive unter die Lupe. Skydive soll per Sprachsteuerung Computer bedienen und Aufgaben schneller erledigen, als es Menschen selbst könnten.\n\nAusgangspunkt ist die offizielle Vorstellung von OpenAI. Primeagen geht der Frage nach, ob OpenAI damit das lange schwierige Problem „Computer Use“, also KI-Agenten, die Programme und Oberflächen wie ein Mensch bedienen, tatsächlich gelöst hat, und kommentiert das gewohnt pointiert aus Entwicklersicht.\n\nDas Video gehört mit über 210.000 Aufrufen zu den meistgesehenen KI-Videos des Tages.",
 "duration": 889,
 "views": 212813,
-"image": "img/2026-12-19-6f4d4bc604.jpg"
+"image": "img/2026-12-19-6f4d4bc604.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-19-964c096dc9",
@@ -462,7 +464,8 @@
 "text": "Schauspieler Andrew Garfield verkörpert im neuen Film „Artificial“ OpenAI-Chef Sam Altman. In der Sendung Good Morning America spricht er über die Rolle.\n\nGarfield erzählt, dass er Altman nie getroffen hat, bevor er ihn spielte. Der knapp sechsminütige Beitrag gibt Einblick, wie er sich der Figur genähert hat.",
 "duration": 335,
 "views": 3583,
-"image": "img/2026-12-19-48b6bd0865.jpg"
+"image": "img/2026-12-19-48b6bd0865.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-19-a733323c21",
@@ -505,7 +508,8 @@
 "text": "Bijan Bowen nimmt in diesem knapp 27-minütigen Video das neue kleine Modell Mistral 5 Nano unter die Lupe und prüft, ob es mit führenden Alternativen wie Qwen mithalten kann.\n\nDas Modell muss eine Reihe anspruchsvoller Programmier-, Logik- und Kreativaufgaben lösen: ein Browser-Betriebssystem, ein Skateboard-Spiel in C++, einen Ego-Shooter in der U-Bahn, ein Bowling-Horrorspiel, ein 3D-Modell, eine Rennsimulation, die Verbesserung eines Spiels und eine Optimierungsaufgabe aus dem maschinellen Lernen.\n\nZum Schluss zieht Bowen ein erstes Fazit und spricht über die Kosten des Modells.",
 "duration": 1612,
 "views": 56240,
-"image": "img/2026-12-19-35b6e5bca1.jpg"
+"image": "img/2026-12-19-35b6e5bca1.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-19-2eef5e54d0",
@@ -591,7 +595,8 @@
 "text": "Ein KI-Modell läuft quälend langsam oder lädt gar nicht, weil die Grafikkarte zu wenig Speicher hat. Die Lösung heißt Quantisierung: Das Modell wird verkleinert, ähnlich wie man ein Foto komprimiert, damit es in eine E-Mail passt.\n\nKodeKloud erklärt in gut 13 Minuten, woraus eine Modelldatei besteht und warum sie so groß wird, etwa warum ein 16-GB-Modell auf einer 16-GB-GPU nicht passt. Es geht um Bits und Bytes, um Blöcke und Skalierungsfaktoren bei der Quantisierung und um die Tags, mit denen Ollama verschiedene Varianten kennzeichnet, etwa warum die 4-Bit-Datei 5,2 GB groß ist.\n\nAnschließend werden Original und verkleinerte Version auf einem GPU-Server nebeneinander getestet, um zu sehen, ob die Antworten gut bleiben und das kleinere Modell schneller antwortet.",
 "duration": 791,
 "views": 3474,
-"image": "img/2026-12-19-1d34823d56.jpg"
+"image": "img/2026-12-19-1d34823d56.jpg",
+"topic": "LLM-Inferenz"
 },
 {
 "key": "2026-12-19-6ffb217788",
@@ -775,7 +780,8 @@
 "text": "KI-Kritiker Gary Marcus ist zurück im RiskReversal-Podcast und spricht mit Dan Nathan über die Zukunft des KI-Handels an der Börse. Seine These: Die heutige generative KI sei „die falsche KI“. Die Frontier-Labore hätten keinen technischen Burggraben, Preiskriege drückten ihre Wirtschaftlichkeit, und der versprochene Produktivitätsschub sei ausgeblieben.\n\nDie beiden diskutieren OpenAIs schwindenden Vorsprung und ob das Unternehmen es überhaupt an die Börse schafft. Marcus vertritt die Ansicht, Sam Altman und Dario Amodei seien beide auf unterschiedliche Weise Hype-Verkäufer, und spricht über Amodeis aus seiner Sicht plötzliche Kehrtwende beim Thema KI-Untergang nach dem Börsengang von Anthropic.\n\nWeitere Themen sind die Zunahme KI-gestützter Cyberangriffe, warum Nvidia der erste große Dominostein geworden sei, und warum Chinas günstigerer, praxisnäherer Ansatz Vorteile haben könnte. Das Gespräch dauert gut eine Stunde.",
 "duration": 3945,
 "views": 17284,
-"image": "img/2026-12-19-e0b1a81eb4.jpg"
+"image": "img/2026-12-19-e0b1a81eb4.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-19-152c8939b1",
@@ -833,7 +839,8 @@
 "text": "Geoffrey Hinton hat die Technologie mitentwickelt, die die Menschheit für immer verändern könnte. Heute fürchtet der Nobelpreisträger, oft „Pate der KI“ genannt, dass wir die Kontrolle über das Entfesselte verlieren.\n\nIm fast 40-minütigen Gespräch mit Krishnan Guru-Murthy von Channel 4 News geht es um die Frage, ob KI klüger als der Mensch werden und uns am Ende auslöschen könnte und ob es schon zu spät ist, die Gefahren aufzuhalten.\n\nHinton spricht über die Bedrohung durch Superintelligenz, KI-gestützte Cyberangriffe und das Wettrennen der Silicon-Valley-Konzerne. Er formuliert eine deutliche Warnung für die Zukunft der Menschheit und erklärt, warum wir seiner Ansicht nach womöglich besser dran gewesen wären, KI nie zu entwickeln.",
 "duration": 2300,
 "views": 105436,
-"image": "img/2026-12-19-5e7c5fdb3a.jpg"
+"image": "img/2026-12-19-5e7c5fdb3a.jpg",
+"topic": "Experten-Radar"
 },
 {
 "key": "2026-12-19-de7814dd62",
@@ -891,7 +898,8 @@
 "text": "Die USA versuchen seit Jahren, Chinas Zugang zu den fortschrittlichsten amerikanischen KI-Chips zu beschränken. Doch ein Schattenhandelsnetz hat offenbar Technologie im Wert von Milliarden Dollar durchgelassen.\n\nIm März klagten US-Staatsanwälte einen Mitgründer von Super Micro wegen mutmaßlichen Chipschmuggels an. Das Unternehmen selbst ist nicht angeklagt, kooperiert nach eigenen Angaben mit den Behörden und erklärt, das mutmaßliche Verhalten verstoße gegen seine Richtlinien. Nvidia hat zugesagt, seine Schutzmaßnahmen im Ausland zu verschärfen.\n\nIn der knapp zehnminütigen Folge von „Here's Why“ erklärt Lisa Beyer von Bloomberg im Gespräch mit Stephen Carroll, wie China an Nvidias beste Chips gekommen ist und warum sich die Exportbeschränkungen als so schwer durchsetzbar erwiesen haben.",
 "duration": 589,
 "views": 4316,
-"image": "img/2026-12-19-8b650d3e8d.jpg"
+"image": "img/2026-12-19-8b650d3e8d.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-19-12db1dfe53",
@@ -1075,7 +1083,8 @@
 "text": "Der Kanal AI Search hat das neue offene Modell DeepSeek V4.1 Flash 1214 ausführlich getestet und hält es für das derzeit beste offene KI-Modell. Die Gewichte sind auf Hugging Face verfügbar.\n\nIm gut 23-minütigen Video durchläuft das Modell eine lange Reihe praktischer Aufgaben: Grafikdesign, das Nachbauen eines Videos, Audioverständnis, eine VR-Szene in Blender, mechanische CAD-Konstruktion, Leiterplattenentwurf und 3D-Charaktermodellierung. Dazu kommen das Erkennen von Tumoren, das Entwickeln neuer Ideen und Deep Research.\n\nAm Ende geht es um die Gesamtkosten des Tests, die technischen Daten des Modells und Benchmark-Ergebnisse. Das Video ist mit über 220.000 Aufrufen einer der Renner des Tages.",
 "duration": 1404,
 "views": 220628,
-"image": "img/2026-12-19-1c1cc25d9e.jpg"
+"image": "img/2026-12-19-1c1cc25d9e.jpg",
+"topic": "Open-Weight-Modelle"
 },
 {
 "key": "2026-12-19-47069b5c11",
@@ -1091,7 +1100,8 @@
 "text": "Die Wissenschaftsjournalistin Cleo Abram hat Anthropic-CEO Dario Amodei zu einem ausführlichen Gespräch getroffen, aufgezeichnet am 10. Dezember 2026. Amodei sei zugleich der KI-Chef, der am deutlichsten vor den extremen Risiken warnt, von Jobverlusten bis Cybersicherheit, und einer derjenigen, die die fortschrittlichsten KI-Werkzeuge bauen.\n\nDas Video ist in Kapitel gegliedert: Wie stellt man sicher, dass KI gut ausgeht? Warum kam Amodei zur KI, und warum wird sie immer besser? Was ist das „Race to the Top“? Wie hoch sind die Chancen, dass etwas schiefgeht, und wie entscheidet Anthropic, was als Nächstes gebaut und was veröffentlicht wird?\n\nAbram fragt auch, ob Anthropic sein Sicherheitsversprechen aufgegeben hat, wie gut KI heute ist, was hinter „Genome Gazing“ steckt, welche Entdeckungen KI bereits gemacht hat und ob diese echt sind. Weitere Themen sind Amodeis Interesse an Gesundheit und die Frage, wer KI kontrollieren sollte.\n\nDas knapp einstündige Gespräch hat binnen zwei Tagen rund 900.000 Aufrufe.",
 "duration": 3597,
 "views": 902869,
-"image": "img/2026-12-19-47069b5c11.jpg"
+"image": "img/2026-12-19-47069b5c11.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-19-71074f8315",
@@ -1107,7 +1117,8 @@
 "text": "Wie liefern erfahrene Entwickler KI-generierten Code aus, ohne jede Zeile selbst zu prüfen? Der Kanal Kantan Coding stellt dafür in gut 23 Minuten zwölf Gesetze vor.\n\nAusgangspunkt ist der Engpass beim Review von „AI Slop“. Die Regeln: Agenten nur minimale Tool-Rechte geben, Duplikate mit Embedding-Modellen erkennen, den Agenten einzäunen, nur auf einem sauberen Arbeitsstand prompten, KI-Code hinter tiefen Schnittstellen kapseln und ihn nie von Hand nachbessern.\n\nDazu kommen rigorose Tests mit Fuzzing und Mutationstests, durchsetzbare kritische Anforderungen in Form von Tests, kurze statt langer Regeldateien, ausschließlich typsichere Sprachen, eine Feedback-Schleife als Code mit Sicherheitsprüfungen und ein striktes Verbot unendlicher Wiederholungsversuche.",
 "duration": 1395,
 "views": 9524,
-"image": "img/2026-12-19-71074f8315.jpg"
+"image": "img/2026-12-19-71074f8315.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-19-e5cacdd8bc",
@@ -1123,7 +1134,8 @@
 "text": "Anthropic hat einen Leitfaden für KI-Agenten veröffentlicht, die rund um die Uhr für ihre Nutzer arbeiten. Nate Herk zerlegt ihn in diesem gut 13-minütigen Video in seine fünf Bausteine: die Event-Inbox, über die Ereignisse beim Agenten ankommen, Timer für zeitgesteuerte Aufgaben, das Gedächtnis, die Outbox für Ausgaben und die Berechtigungen.\n\nHerk zeigt, wie er das in seinem eigenen Setup umsetzt, und erklärt, wann eine einfache Automatisierung die bessere Wahl ist als ein Agent. Zum Schluss geht es um den Betrieb mehrerer Agenten und darum, wo man am besten anfängt.",
 "duration": 740,
 "views": 50822,
-"image": "img/2026-12-19-e5cacdd8bc.jpg"
+"image": "img/2026-12-19-e5cacdd8bc.jpg",
+"topic": "KI"
 },
 {
 "key": "2026-12-19-1caa73278c",
@@ -1153,7 +1165,8 @@
 "text": "Nach seinem Abendessen mit Chinas Staatschef Xi Jinping hat US-Präsident Donald Trump gesagt, er würde China „gern“ mehr vergleichsweise einfache Halbleiter verkaufen. Die Bereitschaft, mit dem wichtigsten Rivalen der USA zusammenzuarbeiten, kam kurz vor einer wichtigen Kongressanhörung, bei der die Regierung parteiübergreifende Kritik erwarten musste.\n\nIm gut siebenminütigen Beitrag von PBS NewsHour bespricht Nick Schifrin die Lage mit dem China-Experten Dan Blumenthal.",
 "duration": 453,
 "views": 40769,
-"image": "img/2026-12-19-07ceb810df.jpg"
+"image": "img/2026-12-19-07ceb810df.jpg",
+"topic": "China: KI & Robotik"
 },
 {
 "key": "2026-12-19-5d54a25d29",
@@ -1169,7 +1182,8 @@
 "text": "Im Podcast The Pragmatic Engineer spricht Gergely Orosz mit Angie Jones, VP Developer Experience bei der Agentic AI Foundation, Java Champion und Maintainerin des Open-Source-Agenten Goose. Bei Block leitete sie die KI-Schulung für Entwickler und Nicht-Entwickler.\n\nAusgangspunkt: Fast alle Engineers bei Block nutzten KI, doch Software kam dadurch nicht schneller in Produktion. Jones erklärt, was hohe Nutzungszahlen verschleiern, wie Block als früher Designpartner das MCP-Protokoll prägte und wie die Produktivität stieg, als Teams Arbeit an Agenten in Slack und CI delegierten.\n\nSie stellt ihr Denkmodell für Agenten vor: Schleife, Modell, Tools, Kontext und Gedächtnis. Es geht um Skills versus AGENTS.md, wie Goose Unit-Tests mit Evals kombiniert und was Blocks Sicherheitsteam beim „Red Teaming“ von Goose lernte. Zum Schluss erzählt Jones, wie sie mit ihrem ganzen Team bei Block den Job verlor und warum das Bauen von Agenten für sie einen ähnlichen Flow erzeugt wie Programmieren.",
 "duration": 5020,
 "views": 60444,
-"image": "img/2026-12-19-5d54a25d29.jpg"
+"image": "img/2026-12-19-5d54a25d29.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-19-039b8061bb",
@@ -1185,7 +1199,8 @@
 "text": "Scott und CJ vom Podcast Syntax sprechen mit Lauren Tan, bekannt als Poteto, darüber, wie man 3.000 Pull Requests im Monat ausliefert, ohne in „Slop“ zu ertrinken.\n\nThemen sind unter anderem Cursor Cloud Agents und die Kosten von CI-Checks, die Idee „Code ist Gedächtnis“ als Ansatz für Agenten-Memory und wie man Agenten davon abhält, ungefragt Markdown-Dateien zu schreiben. Tan erklärt, warum sie Code-Kommentare verbietet und was trotzdem bleibt, wie sie Agenten mit formaler Verifikation per TLA+ und Lean korrigiert und warum Kontext in Verzeichnisstruktur und Dateinamen gehört.\n\nAußerdem geht es darum, was früher schwer war und durch Agenten billig wird, was eine KI-first-Programmiersprache bringen könnte, React als Sprache und eigene Abhängigkeiten sowie die Frage, was sich ohne unbegrenztes Token-Budget ändern würde.",
 "duration": 1727,
 "views": 81359,
-"image": "img/2026-12-19-039b8061bb.jpg"
+"image": "img/2026-12-19-039b8061bb.jpg",
+"topic": "Agentic Engineering"
 },
 {
 "key": "2026-12-19-e5edc6a95e",
@@ -1201,6 +1216,7 @@
 "text": "Wie kontrolliert man, welche MCP-Server und Tools KI-Agenten erreichen dürfen, und hält dabei die Token-Kosten niedrig? Kenny Johnson, Principal Product Manager, und Ayush Thakur, Systems Engineer bei Cloudflare, zeigen in diesem Vortrag von der Cloudflare Connect 2026 ihre Antwort: ein zentrales MCP-Gateway.\n\nCloudflare nutzt intern Cloudflare Access für die Identität, MCP-Server-Portale für die Governance, Code Mode, um den Overhead langer Tool-Listen zu reduzieren, und abgeschottete Ausführung in einem Dynamic Worker. Eine Demo zeigt, wie zwei Nutzer unterschiedliche Tools bekommen.\n\nDer gut 17-minütige Vortrag richtet sich an Teams, die MCP breit einführen, und behandelt Tool-Überlastung, das Veröffentlichen von Servern per Terraform, Logging und Datenverlustschutz über das Secure Web Gateway sowie den Einstieg: erst einmal die eigenen MCP-Server zählen.",
 "duration": 1041,
 "views": 2417,
-"image": "img/2026-12-19-e5edc6a95e.jpg"
+"image": "img/2026-12-19-e5edc6a95e.jpg",
+"topic": "Agentic Engineering"
 }
 ]
