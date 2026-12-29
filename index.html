@@ -109,7 +109,7 @@ let days=[],day=null,cat='',list=[],cur=-1,preview=false,all=false;const byDay={
 const LISA=['Politik','Klatsch','Familiengericht','Aktien','Polizei & Fahndung'];
 const catOf=it=>it.category||'Allgemein',inLisa=c=>c==='Lisa'||LISA.includes(c),ANDRE='André';
 // Frühere Namen aus der Zeit, als die Rubriken nur Berlin umfassten (Ausgaben bis 23.12.2026)
-const REN={'Berlin-Politik':'Politik','Berlin-Klatsch':'Klatsch'};
+const REN={'Berlin-Politik':'Politik','Berlin-Klatsch':'Klatsch','China: KI & Robotik':'Embodied AI'};
 // Tab „arXiv“: alle Papiere eines Tages, eigene Datei data/<Tag>-arxiv.json, erst beim Öffnen geladen. cat = 'arXiv' oder 'arXiv:<Fachgebiet>'
 const inAx=c=>/^arXiv(:|$)/.test(c),papers={},PAGE=60;let lim=PAGE;
 const field=s=>({'cs.AI':'KI','cs.LG':'Maschinelles Lernen','cs.RO':'Robotik','cs.SE':'Software','cs.DC':'Verteilte Systeme',math:'Mathematik',physics:'Physik'}[String(s).split(' ')[1]]||s);
@@ -123,7 +123,7 @@ const pick=()=>{const h=decodeURIComponent(location.hash.slice(1));return days.f
 function pool(){
   const q=$('q').value.trim().toLowerCase();
   if(q)needAll();else need(day);
-  const row=(it,d)=>({...it,category:REN[it.category]||it.category,_d:d});
+  const row=(it,d)=>({...it,category:REN[it.category]||it.category,topic:REN[it.topic]||it.topic,_d:d});
   let p=q?days.flatMap(d=>its(d.id).map(it=>row(it,d.id))):its(day).map(it=>row(it,day));
   if(q)p=p.filter(it=>[it.title,it.title_original,it.source,it.category,txt(it)].join(' ').toLowerCase().includes(q));
   return p;
@@ -134,7 +134,7 @@ const srcList=(label,a)=>a?.length?`<h3>${label}</h3><ul>${a.map(s=>`<li>${link(
 function renderSources(){
   $('h').textContent='Quellen';list=[];
   if(!sources?.groups){$('out').innerHTML=`<p class="empty">${sources?'Die Quellenliste ist noch nicht da. Der nächste tägliche Lauf legt sie an.':'Quellen werden geladen …'}</p>`;return}
-  $('out').innerHTML=`<div class="src"><p class="note">${+sources.media} Medien und ${+sources.videos} YouTube-Kanäle, nach Rubrik sortiert. Die Zahl zeigt, wie viele Meldungen der Quelle im Archiv stehen. Manche Medien liefern für mehrere Rubriken.</p>${sources.groups.map(g=>`<section><h2>${esc(g.category)}</h2>${srcList('Täglich abgerufen',g.feeds)}${srcList('Aus der Websuche',g.research)}${srcList('YouTube-Kanäle',g.channels)}</section>`).join('')}</div>`;
+  $('out').innerHTML=`<div class="src"><p class="note">${+sources.media} Medien und ${+sources.videos} YouTube-Kanäle, nach Rubrik sortiert. Die Zahl zeigt, wie viele Meldungen der Quelle im Archiv stehen. Manche Medien liefern für mehrere Rubriken.</p>${sources.groups.map(g=>`<section><h2>${esc(REN[g.category]||g.category)}</h2>${srcList('Täglich abgerufen',g.feeds)}${srcList('Aus der Websuche',g.research)}${srcList('YouTube-Kanäle',g.channels)}</section>`).join('')}</div>`;
 }
 function render(){
   $('days').innerHTML=days.map(d=>`<button data-d="${esc(d.id)}" aria-pressed="${d.id===day}">${esc(short(d.id))}<small>${d.n??its(d.id).length} Meldungen</small></button>`).join('');
