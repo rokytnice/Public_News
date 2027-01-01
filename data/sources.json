@@ -1,20 +1,25 @@
 {
-"updated": "2026-12-31T05:09:52+00:00",
-"media": 287,
-"videos": 437,
+"updated": "2027-01-01T05:06:54+00:00",
+"media": 288,
+"videos": 492,
 "groups": [
 {
 "category": "Politik",
 "feeds": [
 {
+"name": "Berlin Story News",
+"url": "https://www.berlinstory-news.de/",
+"n": 1
+},
+{
 "name": "Berliner Morgenpost Berlin",
 "url": "https://www.morgenpost.de/",
-"n": 15
+"n": 20
 },
 {
 "name": "Deutschlandfunk Politik",
 "url": "https://www.deutschlandfunk.de/",
-"n": 3
+"n": 4
 },
 {
 "name": "Drucksachen",
@@ -24,7 +29,7 @@
 {
 "name": "rbb24 Politik",
 "url": "https://www.rbb24.de/",
-"n": 3
+"n": 4
 },
 {
 "name": "Senat Berlin",
@@ -34,7 +39,7 @@
 {
 "name": "SPIEGEL Politik Deutschland",
 "url": "https://www.spiegel.de/",
-"n": 20
+"n": 21
 },
 {
 "name": "tagesschau Innenpolitik",
@@ -44,12 +49,12 @@
 {
 "name": "Tagesspiegel Berlin",
 "url": "https://www.tagesspiegel.de/",
-"n": 154
+"n": 173
 },
 {
 "name": "taz Berlin",
 "url": "https://taz.de/",
-"n": 5
+"n": 6
 },
 {
 "name": "ZEIT Politik Deutschland",
@@ -81,22 +86,22 @@
 {
 "name": "Berliner Kurier",
 "url": "https://www.berliner-kurier.de/",
-"n": 23
+"n": 27
 },
 {
 "name": "n-tv Leute",
 "url": "https://www.n-tv.de/",
-"n": 40
+"n": 42
 },
 {
 "name": "Promiflash",
 "url": "https://feeds2.feedburner.com/",
-"n": 23
+"n": 24
 },
 {
 "name": "rbb24 Panorama",
 "url": "https://www.rbb24.de/",
-"n": 12
+"n": 14
 },
 {
 "name": "SPIEGEL Leute",
@@ -106,12 +111,12 @@
 {
 "name": "t-online Stars",
 "url": "https://www.t-online.de/",
-"n": 85
+"n": 99
 },
 {
 "name": "Tagesspiegel Berlin",
 "url": "https://www.tagesspiegel.de/",
-"n": 154
+"n": 173
 }
 ]
 },
@@ -131,7 +136,7 @@
 {
 "name": "LTO",
 "url": "https://www.lto.de/",
-"n": 0
+"n": 1
 },
 {
 "name": "Rechtslupe Familienrecht",
@@ -188,7 +193,7 @@
 {
 "name": "BigGo Finance",
 "url": "https://finance.biggo.com/",
-"n": 3
+"n": 4
 },
 {
 "name": "Börse Express",
@@ -346,6 +351,11 @@
 "n": 1
 },
 {
+"name": "TradingNews",
+"url": "https://www.tradingnews.com/",
+"n": 1
+},
+{
 "name": "wallstreetONLINE",
 "url": "https://www.wallstreet-online.de/",
 "n": 1
@@ -353,7 +363,7 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/",
-"n": 10
+"n": 14
 },
 {
 "name": "Yahoo Finance / Investing.com",
@@ -373,12 +383,12 @@
 {
 "name": "Berliner Kurier",
 "url": "https://www.berliner-kurier.de/",
-"n": 23
+"n": 27
 },
 {
 "name": "n-tv Panorama",
 "url": "https://www.n-tv.de/",
-"n": 24
+"n": 26
 },
 {
 "name": "Polizei Berlin",
@@ -388,12 +398,12 @@
 {
 "name": "Presseportal.de - Polizei Hamburg",
 "url": "https://www.presseportal.de/",
-"n": 5
+"n": 6
 },
 {
 "name": "rbb24 Panorama",
 "url": "https://www.rbb24.de/",
-"n": 12
+"n": 14
 },
 {
 "name": "SPIEGEL Justiz",
@@ -403,12 +413,12 @@
 {
 "name": "Tagesspiegel Berlin",
 "url": "https://www.tagesspiegel.de/",
-"n": 154
+"n": 173
 },
 {
 "name": "WELT Vermischtes",
 "url": "https://www.welt.de/",
-"n": 12
+"n": 17
 }
 ],
 "research": [
@@ -629,7 +639,7 @@
 {
 "name": "Papier",
 "url": "https://huggingface.co/",
-"n": 15
+"n": 19
 },
 {
 "name": "Qwen",
@@ -679,29 +689,34 @@
 "n": 0
 },
 {
+"name": "Max Nardit — Articles",
+"url": "https://max.nardit.com/",
+"n": 0
+},
+{
 "name": "MIT Technology Review",
 "url": "https://www.technologyreview.com/",
-"n": 19
+"n": 20
 },
 {
 "name": "SiliconANGLE",
 "url": "https://siliconangle.com/",
-"n": 40
+"n": 46
 },
 {
 "name": "TechCrunch AI",
 "url": "https://techcrunch.com/",
-"n": 72
+"n": 74
 },
 {
 "name": "The Decoder",
 "url": "https://the-decoder.com/",
-"n": 44
+"n": 48
 },
 {
 "name": "The Verge",
 "url": "https://www.theverge.com/",
-"n": 21
+"n": 22
 },
 {
 "name": "UX Planet - Medium",
@@ -709,19 +724,14 @@
 "n": 0
 },
 {
-"name": "VentureBeat AI",
-"url": "https://venturebeat.com/",
-"n": 0
-},
-{
 "name": "Wired",
 "url": "https://www.wired.com/",
-"n": 28
+"n": 29
 },
 {
 "name": "ZDNet",
 "url": "https://www.zdnet.com/",
-"n": 8
+"n": 9
 }
 ],
 "research": [
@@ -758,7 +768,7 @@
 {
 "name": "DevOps.dev - Medium",
 "url": "https://blog.devops.dev/",
-"n": 0
+"n": 3
 },
 {
 "name": "Discuss Kubernetes - Latest posts",
@@ -773,12 +783,7 @@
 {
 "name": "Kubernetes Blog",
 "url": "https://kubernetes.io/",
-"n": 1
-},
-{
-"name": "The New Stack",
-"url": "https://thenewstack.io/",
-"n": 0
+"n": 2
 }
 ]
 },
@@ -788,7 +793,7 @@
 {
 "name": "Adam Bien",
 "url": "https://adambien.blog/",
-"n": 10
+"n": 11
 },
 {
 "name": "Baeldung",
@@ -818,7 +823,7 @@
 {
 "name": "Java Code Geeks",
 "url": "https://www.javacodegeeks.com/",
-"n": 31
+"n": 33
 },
 {
 "name": "JavaBrahman - Java, Python and AI Engineering Tutorials",
@@ -828,7 +833,7 @@
 {
 "name": "JAVAPRO International",
 "url": "https://javapro.io/",
-"n": 1
+"n": 2
 },
 {
 "name": "JetBrains IntelliJ IDEA Blog",
@@ -843,7 +848,7 @@
 {
 "name": "Kotlin on Medium",
 "url": "https://medium.com/",
-"n": 4
+"n": 8
 },
 {
 "name": "nipafx (Nicolai Parlog)",
@@ -863,7 +868,7 @@
 {
 "name": "Spring Boot on Medium",
 "url": "https://medium.com/",
-"n": 2
+"n": 9
 },
 {
 "name": "Thorben Janssen",
@@ -961,11 +966,6 @@
 "n": 0
 },
 {
-"name": "Domain Language (Eric Evans, DDD)",
-"url": "https://www.domainlanguage.com/",
-"n": 0
-},
-{
 "name": "Enterprise Craftsmanship (DDD)",
 "url": "https://enterprisecraftsmanship.com/",
 "n": 0
@@ -978,7 +978,7 @@
 {
 "name": "Kafka on Medium",
 "url": "https://medium.com/",
-"n": 2
+"n": 5
 },
 {
 "name": "Kai Waehner (Event Streaming)",
@@ -988,7 +988,7 @@
 {
 "name": "Microservices on Medium",
 "url": "https://medium.com/",
-"n": 2
+"n": 9
 },
 {
 "name": "Microservices.io (Chris Richardson)",
@@ -1011,6 +1011,11 @@
 "category": "KI Software Engineering",
 "feeds": [
 {
+"name": "Association for Computing Machinery: ACM Transactions on…",
+"url": "https://dl.acm.org/",
+"n": 0
+},
+{
 "name": "GitHub Blog",
 "url": "https://github.blog/",
 "n": 3
@@ -1018,7 +1023,7 @@
 {
 "name": "InfoQ Development",
 "url": "https://www.infoq.com/",
-"n": 43
+"n": 46
 },
 {
 "name": "Stack Overflow Blog",
@@ -1028,13 +1033,18 @@
 {
 "name": "World Scientific Publishing Co.: International Journal of…",
 "url": "https://www.worldscientific.com/",
-"n": 0
+"n": 4
 }
 ]
 },
 {
 "category": "Agentic Engineering",
 "feeds": [
+{
+"name": "Docker",
+"url": "https://www.docker.com/",
+"n": 0
+},
 {
 "name": "Evil Martians",
 "url": "https://evilmartians.com/",
@@ -1048,7 +1058,7 @@
 {
 "name": "Latent Space",
 "url": "https://www.latent.space/",
-"n": 17
+"n": 20
 },
 {
 "name": "Lil'Log",
@@ -1058,7 +1068,7 @@
 {
 "name": "MarkTechPost",
 "url": "https://www.marktechpost.com/",
-"n": 5
+"n": 6
 },
 {
 "name": "METR",
@@ -1078,7 +1088,7 @@
 {
 "name": "Simon Willison",
 "url": "https://simonwillison.net/",
-"n": 19
+"n": 22
 }
 ]
 },
@@ -1136,14 +1146,9 @@
 "n": 0
 },
 {
-"name": "r/LocalLLaMA",
-"url": "https://www.reddit.com/r/LocalLLaMA/",
-"n": 0
-},
-{
 "name": "Sebastian Raschka, PhD",
 "url": "https://sebastianraschka.com/",
-"n": 0
+"n": 1
 }
 ]
 },
@@ -1153,12 +1158,12 @@
 {
 "name": "Ars Technica",
 "url": "https://arstechnica.com/",
-"n": 39
+"n": 41
 },
 {
 "name": "Golem.de",
 "url": "https://www.golem.de/",
-"n": 117
+"n": 128
 },
 {
 "name": "heise Developer",
@@ -1168,37 +1173,37 @@
 {
 "name": "heise online",
 "url": "https://www.heise.de/",
-"n": 152
+"n": 162
 },
 {
 "name": "InfoQ",
 "url": "https://www.infoq.com/",
-"n": 12
+"n": 17
 },
 {
 "name": "LWN.net",
 "url": "https://lwn.net/",
-"n": 7
+"n": 9
 },
 {
 "name": "netzpolitik.org",
 "url": "https://www.netzpolitik.org/",
-"n": 17
+"n": 18
 },
 {
 "name": "Phoronix",
 "url": "https://www.phoronix.com/",
-"n": 82
+"n": 90
 },
 {
 "name": "Slashdot",
 "url": "https://slashdot.org/",
-"n": 62
+"n": 67
 },
 {
 "name": "The Register",
 "url": "https://www.theregister.com/",
-"n": 68
+"n": 79
 }
 ]
 },
@@ -1213,7 +1218,7 @@
 {
 "name": "ByteByteGo",
 "url": "https://blog.bytebytego.com/",
-"n": 3
+"n": 4
 },
 {
 "name": "Cloudflare Blog",
@@ -1223,7 +1228,7 @@
 {
 "name": "DEV Community",
 "url": "https://dev.to/",
-"n": 73
+"n": 84
 },
 {
 "name": "Google Cloud Blog",
@@ -1233,7 +1238,7 @@
 {
 "name": "Hacker News",
 "url": "https://news.ycombinator.com/",
-"n": 134
+"n": 149
 },
 {
 "name": "High Scalability",
@@ -1243,7 +1248,7 @@
 {
 "name": "Lobsters",
 "url": "https://lobste.rs/",
-"n": 93
+"n": 109
 },
 {
 "name": "Martin Fowler",
@@ -1268,7 +1273,7 @@
 {
 "name": "Schneier on Security",
 "url": "https://www.schneier.com/",
-"n": 3
+"n": 4
 },
 {
 "name": "The Changelog",
@@ -1285,11 +1290,6 @@
 {
 "category": "Startups",
 "feeds": [
-{
-"name": "CNBC Technology",
-"url": "https://www.cnbc.com/",
-"n": 0
-},
 {
 "name": "Crunchbase News",
 "url": "https://news.crunchbase.com/",
@@ -1318,7 +1318,7 @@
 {
 "name": "TechCrunch Startups",
 "url": "https://techcrunch.com/",
-"n": 16
+"n": 17
 },
 {
 "name": "The Startup Magazine",
@@ -1355,12 +1355,12 @@
 {
 "name": "SiliconANGLE AI",
 "url": "https://siliconangle.com/",
-"n": 2
+"n": 3
 },
 {
 "name": "TechCrunch AI",
 "url": "https://techcrunch.com/",
-"n": 72
+"n": 74
 },
 {
 "name": "TechCrunch Startups (Agenten)",
@@ -1370,7 +1370,7 @@
 {
 "name": "The Decoder",
 "url": "https://the-decoder.de/",
-"n": 44
+"n": 48
 }
 ],
 "research": [
@@ -1402,7 +1402,7 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/",
-"n": 10
+"n": 14
 }
 ]
 },
@@ -1439,7 +1439,7 @@
 {
 "name": "Agentic AI Foundation",
 "url": "https://aaif.io/",
-"n": 1
+"n": 2
 },
 {
 "name": "Anadolu Ajansı",
@@ -1504,7 +1504,7 @@
 {
 "name": "Yahoo Finance",
 "url": "https://finance.yahoo.com/",
-"n": 10
+"n": 14
 }
 ]
 },
@@ -1519,7 +1519,12 @@
 {
 "name": "BleepingComputer",
 "url": "https://www.bleepingcomputer.com/",
-"n": 83
+"n": 88
+},
+{
+"name": "DeXpose",
+"url": "https://dexpose.io/",
+"n": 0
 },
 {
 "name": "Krebs on Security",
@@ -1529,12 +1534,12 @@
 {
 "name": "Malware Analysis, News and Indicators - Latest posts",
 "url": "https://malware.news/",
-"n": 11
+"n": 22
 },
 {
 "name": "Malware News: Ransomware, Infostealers & Analysis",
 "url": "https://securityonline.info/",
-"n": 1
+"n": 2
 },
 {
 "name": "Phishing News",
@@ -1544,12 +1549,12 @@
 {
 "name": "Scamicide",
 "url": "https://scamicide.com/",
-"n": 5
+"n": 6
 },
 {
 "name": "The Hacker News",
 "url": "https://thehackernews.com/",
-"n": 70
+"n": 76
 }
 ],
 "research": [
@@ -1566,7 +1571,7 @@
 {
 "name": "China Technology News",
 "url": "https://www.technologynewschina.com/",
-"n": 11
+"n": 14
 },
 {
 "name": "Hello China Tech",
@@ -1581,17 +1586,17 @@
 {
 "name": "SCMP Big Tech",
 "url": "https://www.scmp.com/",
-"n": 19
+"n": 23
 },
 {
 "name": "SCMP Tech",
 "url": "https://www.scmp.com/",
-"n": 40
+"n": 42
 },
 {
 "name": "TechNode",
 "url": "https://technode.com/",
-"n": 53
+"n": 58
 }
 ],
 "research": [
@@ -1642,7 +1647,7 @@
 "channels": [
 {
 "name": "0xSero",
-"n": 1
+"n": 2
 },
 {
 "name": "20VC with Harry Stebbings",
@@ -1681,8 +1686,12 @@
 "n": 1
 },
 {
+"name": "Ademola Joshua",
+"n": 1
+},
+{
 "name": "AgenticEngineering",
-"n": 2
+"n": 3
 },
 {
 "name": "AI and Coffee",
@@ -1722,7 +1731,7 @@
 },
 {
 "name": "AI PI",
-"n": 2
+"n": 3
 },
 {
 "name": "Ai Podcast",
@@ -1770,7 +1779,7 @@
 },
 {
 "name": "AIM Network",
-"n": 3
+"n": 4
 },
 {
 "name": "Aish Reganti",
@@ -1825,6 +1834,10 @@
 "n": 1
 },
 {
+"name": "Amtul Saboor | Your DevOps bestie",
+"n": 1
+},
+{
 "name": "Andrew Codesmith",
 "n": 1
 },
@@ -1861,6 +1874,10 @@
 "n": 1
 },
 {
+"name": "Astro K Joseph",
+"n": 1
+},
+{
 "name": "Austin Marchese",
 "n": 1
 },
@@ -1882,7 +1899,7 @@
 },
 {
 "name": "Bart Explains Local AI",
-"n": 1
+"n": 2
 },
 {
 "name": "Bart Slodyczka",
@@ -1893,6 +1910,10 @@
 "n": 2
 },
 {
+"name": "Behrupiya",
+"n": 1
+},
+{
 "name": "Ben AI",
 "n": 3
 },
@@ -1901,12 +1922,20 @@
 "n": 1
 },
 {
+"name": "Benji’s AI Playground",
+"n": 1
+},
+{
 "name": "Better Stack",
 "n": 6
 },
 {
+"name": "BetterWay",
+"n": 1
+},
+{
 "name": "Beyond Coding",
-"n": 2
+"n": 3
 },
 {
 "name": "Bijan Bowen",
@@ -1945,6 +1974,10 @@
 "n": 1
 },
 {
+"name": "Brett J. Fox",
+"n": 1
+},
+{
 "name": "Brock Mesarich | AI for Non Techies",
 "n": 2
 },
@@ -1954,7 +1987,7 @@
 },
 {
 "name": "Bruno Vega",
-"n": 3
+"n": 4
 },
 {
 "name": "bycloud",
@@ -2002,6 +2035,10 @@
 },
 {
 "name": "Chase AI",
+"n": 1
+},
+{
+"name": "China in Focus - NTD",
 "n": 1
 },
 {
@@ -2057,6 +2094,10 @@
 "n": 1
 },
 {
+"name": "Cloudsoft Solutions",
+"n": 1
+},
+{
 "name": "CNBC-TV18",
 "n": 1
 },
@@ -2097,6 +2138,10 @@
 "n": 1
 },
 {
+"name": "CodeHunt",
+"n": 1
+},
+{
 "name": "Coder Army",
 "n": 1
 },
@@ -2110,14 +2155,22 @@
 },
 {
 "name": "CodeWithUsman",
-"n": 1
+"n": 2
 },
 {
 "name": "Coding with Aman",
-"n": 3
+"n": 4
 },
 {
 "name": "Coffee + Software",
+"n": 1
+},
+{
+"name": "Coin Bureau",
+"n": 1
+},
+{
+"name": "Collider Interviews",
 "n": 1
 },
 {
@@ -2154,6 +2207,10 @@
 },
 {
 "name": "Dad, the engineer",
+"n": 1
+},
+{
+"name": "Damian Malliaros",
 "n": 1
 },
 {
@@ -2218,6 +2275,10 @@
 },
 {
 "name": "Educative",
+"n": 1
+},
+{
+"name": "edureka!",
 "n": 1
 },
 {
@@ -2297,6 +2358,10 @@
 "n": 1
 },
 {
+"name": "forward deployed chud",
+"n": 1
+},
+{
 "name": "Forward Intelligence",
 "n": 1
 },
@@ -2327,6 +2392,10 @@
 {
 "name": "GabrySolution",
 "n": 1
+},
+{
+"name": "Gareth on Tech",
+"n": 2
 },
 {
 "name": "Geekific",
@@ -2369,11 +2438,19 @@
 "n": 2
 },
 {
+"name": "Guney Topcu | AI Made Easy",
+"n": 1
+},
+{
 "name": "Harper Insurance",
 "n": 1
 },
 {
 "name": "Hasan Aboul Hasan",
+"n": 1
+},
+{
+"name": "Hasgeek TV",
 "n": 1
 },
 {
@@ -2406,14 +2483,26 @@
 },
 {
 "name": "IBM Technology",
-"n": 5
+"n": 6
 },
 {
 "name": "Igalia",
 "n": 1
 },
 {
+"name": "Impactables with Rishav",
+"n": 1
+},
+{
+"name": "In the Loop AI",
+"n": 1
+},
+{
 "name": "Income stream surfers",
+"n": 2
+},
+{
+"name": "Independence Institute TV",
 "n": 1
 },
 {
@@ -2457,6 +2546,18 @@
 "n": 1
 },
 {
+"name": "Java Guides",
+"n": 1
+},
+{
+"name": "Java is Awesome",
+"n": 1
+},
+{
+"name": "Jenny's Lectures CS IT",
+"n": 1
+},
+{
 "name": "Jeolardo",
 "n": 1
 },
@@ -2469,8 +2570,20 @@
 "n": 1
 },
 {
+"name": "JohnnyTube",
+"n": 1
+},
+{
+"name": "JPLoft",
+"n": 1
+},
+{
+"name": "Julia McCoy",
+"n": 1
+},
+{
 "name": "Julian Goldie SEO",
-"n": 2
+"n": 3
 },
 {
 "name": "Kai",
@@ -2490,6 +2603,10 @@
 },
 {
 "name": "Kevin Stratvert",
+"n": 1
+},
+{
+"name": "Khabar Gaam 2.0",
 "n": 1
 },
 {
@@ -2514,7 +2631,7 @@
 },
 {
 "name": "KodeKloud",
-"n": 6
+"n": 7
 },
 {
 "name": "Komputer Mechanic",
@@ -2561,6 +2678,10 @@
 "n": 1
 },
 {
+"name": "LearnerMap",
+"n": 1
+},
+{
 "name": "Lei's Real Talk",
 "n": 1
 },
@@ -2594,11 +2715,11 @@
 },
 {
 "name": "little five flower starfish",
-"n": 1
+"n": 2
 },
 {
 "name": "Locally",
-"n": 4
+"n": 5
 },
 {
 "name": "Lukasz Gawenda",
@@ -2626,6 +2747,10 @@
 },
 {
 "name": "Mansel Scheffel",
+"n": 1
+},
+{
+"name": "ManuAGI - AutoGPT Tutorials",
 "n": 1
 },
 {
@@ -2725,6 +2850,10 @@
 "n": 1
 },
 {
+"name": "MS NOW",
+"n": 1
+},
+{
 "name": "My 50 cents",
 "n": 1
 },
@@ -2742,11 +2871,15 @@
 },
 {
 "name": "Nate Herk | AI Automation",
-"n": 4
+"n": 6
+},
+{
+"name": "National Geographic",
+"n": 1
 },
 {
 "name": "Nerra Network",
-"n": 1
+"n": 2
 },
 {
 "name": "NetworkCoder",
@@ -2775,6 +2908,10 @@
 {
 "name": "NewsNation",
 "n": 3
+},
+{
+"name": "Newsthink",
+"n": 1
 },
 {
 "name": "Next Tech and AI",
@@ -2809,6 +2946,10 @@
 "n": 1
 },
 {
+"name": "Omar Farook | Building with AI",
+"n": 1
+},
+{
 "name": "Onur Sinoplu",
 "n": 1
 },
@@ -2829,6 +2970,14 @@
 "n": 1
 },
 {
+"name": "Other Machine",
+"n": 1
+},
+{
+"name": "Otis's AI Lab",
+"n": 1
+},
+{
 "name": "Palisade Research",
 "n": 1
 },
@@ -2845,6 +2994,10 @@
 "n": 1
 },
 {
+"name": "penguinz0",
+"n": 1
+},
+{
 "name": "Perry Belcher",
 "n": 1
 },
@@ -2854,7 +3007,7 @@
 },
 {
 "name": "Ping Herald",
-"n": 2
+"n": 3
 },
 {
 "name": "Pocket Finance",
@@ -2897,12 +3050,20 @@
 "n": 2
 },
 {
+"name": "ProgrammingKnowledge",
+"n": 1
+},
+{
 "name": "Prompt Engineering",
 "n": 2
 },
 {
 "name": "Qosmic AI Arena",
 "n": 3
+},
+{
+"name": "Rajeev Mehta",
+"n": 1
 },
 {
 "name": "Ray Amjad",
@@ -2930,7 +3091,7 @@
 },
 {
 "name": "RepoChad",
-"n": 5
+"n": 6
 },
 {
 "name": "Reuters",
@@ -2965,8 +3126,24 @@
 "n": 2
 },
 {
+"name": "Ron Medlin",
+"n": 1
+},
+{
+"name": "RTS with 24 Plus",
+"n": 1
+},
+{
 "name": "RuchiCodes",
 "n": 2
+},
+{
+"name": "Sabrina Ramonov 🍄",
+"n": 1
+},
+{
+"name": "Sal Explains",
+"n": 1
 },
 {
 "name": "Salvatore Sanfilippo",
@@ -3021,15 +3198,27 @@
 "n": 1
 },
 {
+"name": "Singularity Unlocked",
+"n": 1
+},
+{
 "name": "Sky News",
 "n": 1
 },
 {
 "name": "Skynet News",
-"n": 3
+"n": 4
 },
 {
 "name": "Sluker",
+"n": 1
+},
+{
+"name": "Soheib Kiani",
+"n": 1
+},
+{
+"name": "SPACE DESIGN WAREHOUSE",
 "n": 1
 },
 {
@@ -3049,12 +3238,16 @@
 "n": 1
 },
 {
-"name": "Superintelligence, Explored",
+"name": "Sudarshan Shah",
 "n": 1
 },
 {
+"name": "Superintelligence, Explored",
+"n": 2
+},
+{
 "name": "Swag Professor Explainer",
-"n": 1
+"n": 2
 },
 {
 "name": "Syed Humair",
@@ -3101,6 +3294,10 @@
 "n": 2
 },
 {
+"name": "Tech With Mahdi",
+"n": 1
+},
+{
 "name": "Tech with Sahand",
 "n": 1
 },
@@ -3113,6 +3310,14 @@
 "n": 1
 },
 {
+"name": "Technologia Świata",
+"n": 1
+},
+{
+"name": "Technomics",
+"n": 1
+},
+{
 "name": "TechPrep",
 "n": 1
 },
@@ -3122,6 +3327,10 @@
 },
 {
 "name": "TechTrends",
+"n": 1
+},
+{
+"name": "Telusko",
 "n": 1
 },
 {
@@ -3171,6 +3380,10 @@
 {
 "name": "The Dark Factory",
 "n": 3
+},
+{
+"name": "The Dossier",
+"n": 1
 },
 {
 "name": "The Economist",
@@ -3226,6 +3439,10 @@
 },
 {
 "name": "The PrimeTime",
+"n": 2
+},
+{
+"name": "The Real Hustle",
 "n": 1
 },
 {
@@ -3266,7 +3483,7 @@
 },
 {
 "name": "Turing Post TV",
-"n": 3
+"n": 4
 },
 {
 "name": "Two Minute Papers",
@@ -3285,12 +3502,16 @@
 "n": 1
 },
 {
+"name": "Unseen Tech",
+"n": 1
+},
+{
 "name": "Uplatz",
 "n": 1
 },
 {
 "name": "Vaibhav Sisinty",
-"n": 3
+"n": 4
 },
 {
 "name": "Vantage Leaps",
@@ -3318,7 +3539,7 @@
 },
 {
 "name": "Weights & Wonders",
-"n": 4
+"n": 5
 },
 {
 "name": "Wes Roth",
@@ -3333,8 +3554,12 @@
 "n": 1
 },
 {
+"name": "wisdomtalks podcast",
+"n": 1
+},
+{
 "name": "WorldofAI",
-"n": 5
+"n": 6
 },
 {
 "name": "Worth Making | KI. Produkt. Business.",
@@ -3378,7 +3603,7 @@
 },
 {
 "name": "Zoom Vantage",
-"n": 2
+"n": 3
 },
 {
 "name": "Zubair Lutfullah Kakakhel",
