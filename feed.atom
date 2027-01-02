@@ -4,17 +4,14 @@
 <link href="https://rokytnice.github.io/Public_News/"/>
 <link rel="self" href="https://rokytnice.github.io/Public_News/feed.atom"/>
 <id>https://rokytnice.github.io/Public_News/</id>
-<updated>2027-01-02T05:06:34+00:00</updated>
+<updated>2027-01-02T05:10:26+00:00</updated>
 <entry>
 <title>„ns control“: Steuerungsseite der NetScaler-Schadsoftware nsvmd ist weiter online</title>
 <link href="https://malware.news/t/ns-control-a-live-panel-on-the-server-behind-the-nsvmd-netscaler-malware/128933#post_1"/>
 <id>https://malware.news/t/ns-control-a-live-panel-on-the-server-behind-the-nsvmd-netscaler-malware/128933#post_1</id>
 <updated>2027-01-02T04:41:23+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Auf dem Server hinter der Schadsoftware nsvmd für Citrix NetScaler lief am 2. Januar noch immer eine Anmeldeseite namens „ns control“. Auch das Installationsskript wurde weiter ausgeliefert.
-Mehr als zwei Monate nach der ersten öffentlichen Beschreibung ist die Infrastruktur hinter nsvmd noch in Betrieb. Das Sicherheitsunternehmen Rapid7 hatte den Proxy-Agenten für Citrix-NetScaler-Geräte im Oktober 2026 vorgestellt. Am 2. Januar 2027 war auf dem Server weiterhin eine Anmeldeseite mit der Überschrift „ns control“ erreichbar, die nur ein Passwort und keinen Benutzernamen verlangt.
-
-Die Autoren ordnen dem Server vier Dateien zu: drei Fassungen eines Installationsskripts und den Agenten selbst. Das Skript legt einen versteckten Ordner an, lädt den Agenten herunter, startet ihn nach einem Absturz oder Neustart wieder und schützt seine Datei vor dem Löschen. Die Erkennung ist lückenhaft: Eine Fassung wurde von 21 der 61 Prüfprogramme bei VirusTotal gemeldet, eine andere von einem, eine dritte von keinem.</summary>
+<summary>Auf dem Server hinter der Schadsoftware nsvmd für Citrix NetScaler lief am 2. Januar noch immer eine Anmeldeseite namens „ns control“. Auch das Installationsskript wurde weiter ausgeliefert.</summary>
 </entry>
 <entry>
 <title>Warum aus einem POST nach der 302-Weiterleitung ein GET wird und bei 307 nicht</title>
@@ -22,10 +19,7 @@ Die Autoren ordnen dem Server vier Dateien zu: drei Fassungen eines Installation
 <id>https://dev.to/aikotanaka26/why-a-post-becomes-a-get-after-a-302-redirect-but-keeps-its-body-after-a-307-1kj5</id>
 <updated>2027-01-02T04:37:17+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein kleiner Versuch zeigt, wie unterschiedlich Weiterleitungen mit gesendeten Daten umgehen. Wer Methode und Inhalt behalten muss, braucht Statuscode 307 oder 308.
-Zieht eine Schnittstelle auf eine neue Adresse um, wirkt eine Weiterleitung wie eine Formalie. Der Statuscode entscheidet aber, was beim Ziel ankommt. Bei 301 und 302 wandeln Clients eine POST-Anfrage aus historischen Gründen oft in ein GET um. Die mitgeschickten Daten gehen dabei verloren. Bei 307 und 308 muss der Client die Methode beibehalten und den Inhalt erneut senden.
-
-Der Autor hat dafür einen kleinen lokalen Testserver gebaut. Zwei Endpunkte erhalten dieselben Daten, zum Beispiel „price=1999“, und leiten an dieselbe Zieladresse weiter. Einziger Unterschied ist der Statuscode. Beide Male meldet das Ziel am Ende 200, also Erfolg. Im einen Fall kommt jedoch ein GET ohne Inhalt an, im anderen ein POST mit den vollständigen Daten.</summary>
+<summary>Ein kleiner Versuch zeigt, wie unterschiedlich Weiterleitungen mit gesendeten Daten umgehen. Wer Methode und Inhalt behalten muss, braucht Statuscode 307 oder 308.</summary>
 </entry>
 <entry>
 <title>Fehler finden statt raten: Der Debugger in VS Code für Einsteiger</title>
@@ -33,10 +27,7 @@ Der Autor hat dafür einen kleinen lokalen Testserver gebaut. Zwei Endpunkte erh
 <id>https://dev.to/sodhuumendsanaaoss/stop-guessing-why-your-code-is-wrong-debug-it-in-vs-code-2f15</id>
 <updated>2027-01-02T04:36:42+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Beitrag erklärt, wie man ein Programm in VS Code anhält und Schritt für Schritt durchgeht. Das ersetzt das übliche Ändern und Hoffen.
-Liefert ein Programm das falsche Ergebnis, ändern viele Anfänger eine Zeile, starten neu und hoffen. Ruhiger geht es mit dem Debugger: Man hält das Programm an, sieht sich die Werte aller Variablen an und geht Zeile für Zeile weiter, bis der Fehler sichtbar wird.
-
-Ein Haltepunkt entsteht durch einen Klick neben die Zeilennummer oder mit F9. F5 startet den Ablauf. Hält das Programm an, zeigen die Bereiche „Variables“ und „Call Stack“ den aktuellen Zustand. Mit F10 läuft genau eine Zeile weiter, mit F5 geht es bis zum nächsten Haltepunkt. In der Debug-Konsole lassen sich zusätzlich Ausdrücke ausprobieren.</summary>
+<summary>Ein Beitrag erklärt, wie man ein Programm in VS Code anhält und Schritt für Schritt durchgeht. Das ersetzt das übliche Ändern und Hoffen.</summary>
 </entry>
 <entry>
 <title>KI-Videos nach brauchbaren Sekunden abrechnen, nicht nach Durchläufen</title>
@@ -44,10 +35,7 @@ Ein Haltepunkt entsteht durch einen Klick neben die Zeilennummer oder mit F9. F5
 <id>https://dev.to/tdjiwhmoznae/price-ai-video-by-the-usable-second-not-by-the-run-11jb</id>
 <updated>2027-01-02T04:36:01+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein kleines Rechenblatt vergleicht Videogenerierung nach Kosten pro verwendbarer Sekunde. Billige Durchläufe können teuer sein, wenn viel Material im Müll landet.
-Wiederholungen, verworfene Aufnahmen und abgeschnittene Sekunden bestimmen mit, was ein KI-Video wirklich kostet. Das Projekt wan-video-cost-comparison ist ein HTML-Arbeitsblatt, das zwei Durchläufe des Modells Wan 2.2 gegenüberstellt: nach Kosten pro brauchbarer Sekunde, nach angenommenen Clips und nach Gesamtausgaben. Es erzeugt selbst keine Videos und läuft ohne Internetverbindung.
-
-Wichtig ist, die Kriterien vor dem Ansehen festzulegen, etwa eine abgeschlossene Bewegung, gleichbleibende Kleidung und einen ruhigen Hintergrund. Gemessen wird nach dem Schnitt: Zwei Clips mit je fünf Sekunden, die jeweils eine verlieren, ergeben acht brauchbare Sekunden und nicht zehn. Bei der Erzeugung aus einem Bild zählen auch die Kosten für das Startbild.</summary>
+<summary>Ein kleines Rechenblatt vergleicht Videogenerierung nach Kosten pro verwendbarer Sekunde. Billige Durchläufe können teuer sein, wenn viel Material im Müll landet.</summary>
 </entry>
 <entry>
 <title>Alle Stripe-Rechnungen eines Jahres für die Steuerberatung herunterladen</title>
@@ -55,10 +43,7 @@ Wichtig ist, die Kriterien vor dem Ansehen festzulegen, etwa eine abgeschlossene
 <id>https://dev.to/wobbl/how-to-download-all-your-stripe-invoices-for-your-accountant-449p</id>
 <updated>2027-01-02T04:35:40+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Stripe exportiert Rechnungsdaten als CSV, aber nicht die PDF-Dateien. Ein kurzes Python-Skript holt sie gesammelt über die Schnittstelle.
-Zuerst sollte man klären, was die Steuerberatung braucht. Reicht eine Liste, genügt der CSV-Export im Dashboard. Einzelne Dokumente lassen sich über das Menü der Rechnung speichern. Bei bezahlten Rechnungen lädt dieser Knopf allerdings einen Zahlungsbeleg herunter, die eigentliche Rechnung findet man auf der Detailseite.
-
-Für ein ganzes Jahr schlägt der Autor ein Python-Skript vor, das ohne zusätzliche Pakete auskommt. Dazu legt man in Stripe einen eingeschränkten Schlüssel an, der nur Rechnungen und Gutschriften lesen darf. Das Skript fragt ihn beim Start ab, statt ihn zu speichern. Danach kann man ihn löschen.</summary>
+<summary>Stripe exportiert Rechnungsdaten als CSV, aber nicht die PDF-Dateien. Ein kurzes Python-Skript holt sie gesammelt über die Schnittstelle.</summary>
 </entry>
 <entry>
 <title>AlmaLinux oder Rocky Linux für den Webserver?</title>
@@ -66,10 +51,7 @@ Für ein ganzes Jahr schlägt der Autor ein Python-Skript vor, das ohne zusätzl
 <id>https://dev.to/fleatly/almalinux-vs-rocky-linux-for-a-hosting-server-18a0</id>
 <updated>2027-01-02T04:35:39+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Beide Systeme bauen auf Red Hat Enterprise Linux auf und verhalten sich im Alltag gleich. Unterschiede gibt es bei Trägerschaft, Nähe zum Original und Umzugswerkzeugen.
-Pakete, Pfade, SELinux, Firewall und Laufzeiten sind bei AlmaLinux und Rocky Linux identisch, ein Webserver mit Apache, PHP und MariaDB läuft auf beiden gleich. Die Entscheidung hängt deshalb an anderen Punkten.
-
-AlmaLinux wird von einer gemeinnützigen Stiftung mit stimmberechtigten Mitgliedern herausgegeben, Rocky Linux von der Rocky Enterprise Software Foundation. Rocky will fehlergenau mit Red Hat übereinstimmen. AlmaLinux sichert seit Version 9 zu, dass für RHEL gebaute Programme laufen, kann Sicherheitskorrekturen aber früher ausliefern und ältere Hardware länger unterstützen. Für normale Hosting-Server ist das selten spürbar. Wichtig wird es bei Software, die eine exakte Versionskennung prüft, oder bei speziellen Treibern.</summary>
+<summary>Beide Systeme bauen auf Red Hat Enterprise Linux auf und verhalten sich im Alltag gleich. Unterschiede gibt es bei Trägerschaft, Nähe zum Original und Umzugswerkzeugen.</summary>
 </entry>
 <entry>
 <title>210.236 Namen aus dem US-Zensus: Von 6,5 auf 1,7 Megabyte geschrumpft</title>
@@ -77,10 +59,7 @@ AlmaLinux wird von einer gemeinnützigen Stiftung mit stimmberechtigten Mitglied
 <id>https://dev.to/riverbuilds/compressing-210236-us-census-2020-names-from-65-mb-to-17-mb-with-columnar-delta-rle-in-3cgd</id>
 <updated>2027-01-02T04:35:36+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Für eine Namenssuche ohne Serverabfrage hat ein Team die Zensusdaten von 2020 clever umkodiert. Die Dateien wurden um 74 Prozent kleiner, ohne Verlust.
-Die Webseite HowRareIsThat zeigt, wie selten ein Name in den USA ist. Damit eingegebene Namen das Gerät nie verlassen, lädt der Browser die komplette Tabelle. Sie enthält 53.615 Vornamen und 156.621 Nachnamen und war anfangs 6,52 MB groß. Auf Mobilgeräten kosteten Download und Verarbeitung zu viel Zeit.
-
-Die Entwickler suchten nach Überflüssigem. Klammern, Kommas und Anführungszeichen machten allein rund 1,26 MB aus. Der Anteil je 100.000 Einwohner lässt sich aus der Anzahl berechnen, der Rang aus der Reihenfolge. Außerdem teilen sich viele seltene Namen dieselbe Häufigkeit und können zu Gruppen zusammengefasst werden.</summary>
+<summary>Für eine Namenssuche ohne Serverabfrage hat ein Team die Zensusdaten von 2020 clever umkodiert. Die Dateien wurden um 74 Prozent kleiner, ohne Verlust.</summary>
 </entry>
 <entry>
 <title>n8n-Ablauf meldet fehlerhafte Lieferantendaten, statt sie still zu importieren</title>
@@ -88,10 +67,7 @@ Die Entwickler suchten nach Überflüssigem. Klammern, Kommas und Anführungszei
 <id>https://dev.to/asomusicz/i-built-an-n8n-workflow-that-flags-bad-supplier-csv-rows-instead-of-silently-importing-them-232e</id>
 <updated>2027-01-02T04:35:26+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Entwickler hat einen Ablauf gebaut, der CSV-Dateien von Lieferanten Zeile für Zeile prüft. Fehler werden gemeldet, aber bewusst nicht automatisch korrigiert.
-Viele Probleme in Online-Shops beginnen mit einer Tabelle, die in Excel gut aussieht und beim Import zerfällt. Der Ablauf im Automatisierungswerkzeug n8n nimmt die Daten entgegen, prüft jede Zeile und liefert zwei Ergebnisse: die sauberen Zeilen und einen Bericht, der jeden Fehler genau benennt.
-
-Erkannt werden fehlende oder doppelte Artikelnummern, Preise von null, negative oder nicht numerische Preise, Währungszeichen in der Preisspalte, negative Bestände und mehrere Varianten in einer Zelle. Auch Zellen, die mit einem Gleichheitszeichen beginnen oder Skripte enthalten, werden aussortiert. Sie könnten beim Öffnen als Formel ausgeführt werden.</summary>
+<summary>Ein Entwickler hat einen Ablauf gebaut, der CSV-Dateien von Lieferanten Zeile für Zeile prüft. Fehler werden gemeldet, aber bewusst nicht automatisch korrigiert.</summary>
 </entry>
 <entry>
 <title>Arcee veröffentlicht Neo-Flash und Neo-Lite: Offene Modelle mit mehrfach genutzten Schichten</title>
@@ -99,10 +75,7 @@ Erkannt werden fehlende oder doppelte Artikelnummern, Preise von null, negative 
 <id>https://dev.to/paullovelace/arcee-neo-flash-and-neo-lite-loop-middle-layers-three-times-512k-context-on-hugging-face-but-no-1f14</id>
 <updated>2027-01-02T04:35:20+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Das US-Unternehmen Arcee AI hat zum Jahresanfang zwei offene Basismodelle vorgestellt. Eines durchläuft seine mittleren Schichten dreimal, ein fertiger Chatbot ist keines der beiden.
-Neo-Flash-Base und Neo-Lite-Base erschienen am 1. Januar 2027 auf Hugging Face unter der Lizenz OpenMDW 1.1. Beide verarbeiten bis zu 524.288 Tokens auf einmal. Es handelt sich um Grundlagen zum Weitertrainieren: Eine Chat-Variante, eine gehostete Schnittstelle oder Anbieter für den Betrieb gibt es noch nicht.
-
-Neo-Flash hat insgesamt 426 Milliarden Parameter, von denen je Token gut sieben Milliarden aktiv sind. Besonders ist die Schleife: Gespeichert sind 48 Schichten, die mittleren 24 werden aber dreimal durchlaufen. So entsteht die Tiefe von 96 Schichten, ohne dass das Modell mehr Speicher braucht. Dafür steigt der Rechenaufwand. Trainiert wurde es nach Firmenangaben mit 18 Billionen Tokens in weniger als 19 Tagen auf 2.016 Nvidia-GB300-Chips.</summary>
+<summary>Das US-Unternehmen Arcee AI hat zum Jahresanfang zwei offene Basismodelle vorgestellt. Eines durchläuft seine mittleren Schichten dreimal, ein fertiger Chatbot ist keines der beiden.</summary>
 </entry>
 <entry>
 <title>Terraform-Pläne aus der KI immer prüfen, bevor sie laufen</title>
@@ -110,10 +83,7 @@ Neo-Flash hat insgesamt 426 Milliarden Parameter, von denen je Token gut sieben 
 <id>https://dev.to/vectoralai/review-every-terraform-plan-before-apply-2dih</id>
 <updated>2027-01-02T04:35:10+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>KI schreibt Terraform-Module und GitHub-Workflows in Sekunden. Ein Team beschreibt, welche Stellen es vor jeder Anwendung kontrolliert.
-Der Grundsatz lautet: Die KI entwirft, der Mensch prüft und wendet an. Besonders gefährlich sind Änderungen, die harmlos aussehen, aber laufende Systeme ersetzen. Schon eine geänderte Markierung kann dazu führen, dass ein Server neu aufgebaut wird und der Betrieb stockt. Deshalb sucht das Team im Plan gezielt nach Datenbanken, Servergruppen und Kubernetes-Knoten, die gelöscht oder ersetzt würden. Steht dort „must replace“, wird erst einmal nachgefragt.
-
-Auch bei Abläufen in GitHub Actions gibt es typische Fehler: fehlende Freigaben, erfundene Auslöser oder fest eingetragene Passwörter. Die Option „-auto-approve“ fliegt grundsätzlich raus. Schreibt ein Ablauf Zugangsdaten ins Protokoll, wird er vor dem ersten Start verworfen.</summary>
+<summary>KI schreibt Terraform-Module und GitHub-Workflows in Sekunden. Ein Team beschreibt, welche Stellen es vor jeder Anwendung kontrolliert.</summary>
 </entry>
 <entry>
 <title>Python-Skript hängt: Was tun, wenn ein Befehl nie zurückkommt?</title>
@@ -121,10 +91,7 @@ Auch bei Abläufen in GitHub Actions gibt es typische Fehler: fehlende Freigaben
 <id>https://dev.to/yash_sonawane25/your-python-automation-script-is-stuck-what-happens-when-a-command-never-returns-57fo</id>
 <updated>2027-01-02T04:34:40+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Bleibt ein Automatisierungsskript ohne Fehlermeldung stehen, wartet es oft auf einen Unterprozess. Ein Zeitlimit macht aus dem Hänger einen sauberen Fehler.
-Keine Ausgabe, kein Fehler, der nächste Schritt startet nicht: Vor einem Neustart lohnt die Frage, worauf das Skript eigentlich wartet. Häufig ist es ein gestarteter Befehl, der sich nicht beendet, etwa weil ein entferntes System nicht antwortet.
-
-In Python hilft das Zeitlimit von subprocess.run(). Läuft es ab, beendet Python den direkten Unterprozess und löst den Fehler TimeoutExpired aus. Weitere von ihm gestartete Prozesse und bereits ausgelöste Änderungen muss man unter Umständen gesondert behandeln.</summary>
+<summary>Bleibt ein Automatisierungsskript ohne Fehlermeldung stehen, wartet es oft auf einen Unterprozess. Ein Zeitlimit macht aus dem Hänger einen sauberen Fehler.</summary>
 </entry>
 <entry>
 <title>Zwei harmlose MCP-Dateien, zusammen ein Risiko: Prüfung für GitHub Actions</title>
@@ -132,10 +99,7 @@ In Python hilft das Zeitlimit von subprocess.run(). Läuft es ab, beendet Python
 <id>https://dev.to/itsolutionsglobal/catching-split-config-mcp-lethal-trifectas-in-github-actions-when-project-mcpjson-global-19j2</id>
 <updated>2027-01-02T04:34:39+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>KI-Agenten führen Einstellungen aus mehreren Dateien zusammen. Dabei kann eine gefährliche Kombination entstehen, die Einzelprüfungen übersehen.
-Gefährlich wird ein KI-Agent, wenn drei Dinge zusammenkommen: Zugriff auf private Daten, Kontakt mit fremden Inhalten und ein Weg nach außen. Dann können versteckte Anweisungen den Agenten dazu bringen, Daten abzuleiten. Dieses Dreigespann ist als „Lethal Trifecta“ bekannt.
-
-Der Autor beschreibt eine Lücke in gängigen Prüfungen. Eine Projektdatei erlaubt nur den Zugriff auf das Dateisystem, die persönliche Datei des Entwicklers nur das Abrufen von Webseiten. Jede für sich besteht den Test ohne Beanstandung. Beim Start führt der Agent aber beide zusammen, und die riskante Kombination ist da.</summary>
+<summary>KI-Agenten führen Einstellungen aus mehreren Dateien zusammen. Dabei kann eine gefährliche Kombination entstehen, die Einzelprüfungen übersehen.</summary>
 </entry>
 <entry>
 <title>MariaDB-Datenbanken samt Nutzern auf einen neuen Server umziehen</title>
@@ -143,10 +107,7 @@ Der Autor beschreibt eine Lücke in gängigen Prüfungen. Eine Projektdatei erla
 <id>https://dev.to/fleatly/migrate-mariadb-databases-and-users-between-servers-3egf</id>
 <updated>2027-01-02T04:34:31+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Beim Umzug vergessen viele die Benutzerkonten, Passwort-Hashes und Rechte. Eine Anleitung zeigt die Reihenfolge für AlmaLinux und CloudLinux 8 und 9.
-Die Daten sind da, trotzdem meldet die erste Webseite „Access denied“: Das passiert, wenn nur Tabellen kopiert wurden. Zum Umzug gehören vier Teile: die Daten, die Benutzer, ihre Passwort-Hashes und die Rechte. Fehlen die letzten beiden, stimmen auf einen Schlag die Zugangsdaten aller Anwendungen nicht mehr.
-
-Zuerst vergleicht man die Versionen. Von 10.5 auf 10.11 geht es problemlos, rückwärts nicht. Die Systemdatenbank „mysql“ sollte man nie zwischen verschiedenen Versionen kopieren, weil sich der Speicherort der Rechte mit Version 10.4 geändert hat. Stattdessen exportiert man die Konten als SQL-Befehle.</summary>
+<summary>Beim Umzug vergessen viele die Benutzerkonten, Passwort-Hashes und Rechte. Eine Anleitung zeigt die Reihenfolge für AlmaLinux und CloudLinux 8 und 9.</summary>
 </entry>
 <entry>
 <title>Spring Boot 4: Was sich beim Umstieg ändert, ohne einen Fehler zu melden</title>
@@ -178,8 +139,7 @@ Zuerst vergleicht man die Versionen. Von 10.5 auf 10.11 geht es problemlos, rüc
 <id>https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag</id>
 <updated>2027-01-02T03:37:00+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Nutzer der Technik-Community Lobsters schlägt eine neutrale Markierung für Widerspruch vor. Andere halten eine Antwort in Worten für besser.
-Auf Lobsters lassen sich Beiträge markieren, wenn sie gegen Regeln verstoßen. Der Vorschlag geht davon aus, dass manche diese Funktion nutzen, um bloßen Widerspruch auszudrücken und andere damit abzustrafen. Eine eigene, neutrale Markierung könnte das entschärfen. Beleidigendes solle weiterhin gemeldet werden.</summary>
+<summary>Ein Nutzer der Technik-Community Lobsters schlägt eine neutrale Markierung für Widerspruch vor. Andere halten eine Antwort in Worten für besser.</summary>
 </entry>
 <entry>
 <title>Platzt 2027 die KI-Blase?</title>
@@ -187,8 +147,7 @@ Auf Lobsters lassen sich Beiträge markieren, wenn sie gegen Regeln verstoßen. 
 <id>https://slashdot.org/story/26/12/31/0350209/will-the-ai-bubble-pop-in-2027?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</id>
 <updated>2027-01-02T03:30:00+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Der frühere Chef der US-Börsenaufsicht, Gary Gensler, sieht eindeutig eine KI-Blase.
-„Sind wir in einer KI-Blase? Ich würde sagen: eindeutig ja.“ So äußerte sich Gary Gensler, der von 2021 bis 2025 die US-Börsenaufsicht SEC leitete. Slashdot nimmt seine Einschätzung zum Anlass, nach den Aussichten für 2027 zu fragen.</summary>
+<summary>Der frühere Chef der US-Börsenaufsicht, Gary Gensler, sieht eindeutig eine KI-Blase.</summary>
 </entry>
 <entry>
 <title>TDD, BDD und DDD einfach erklärt</title>
@@ -204,10 +163,7 @@ Auf Lobsters lassen sich Beiträge markieren, wenn sie gegen Regeln verstoßen. 
 <id>https://malware.news/t/nova-a-remote-control-panel-behind-fake-pdf-reader-files/128932#post_1</id>
 <updated>2027-01-02T02:51:21+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Forscher haben eine chinesischsprachige Steuerungsseite namens Nova gefunden, mit der sich fremde Rechner bedienen lassen. Drei Schaddateien geben sich als PDF-Reader aus.
-Die Anmeldeseite mit dem Titel „Nova 监控平台“ (Nova-Überwachungsplattform) war am 2. Januar 2027 auf einem Server in Tokio erreichbar, zwei weitere Adressen zeigten dieselbe Seite. Sie beschreibt sich selbst als System zum Überwachen und Verwalten von Computern.
-
-Weil der Code der gesamten Oberfläche schon in der Anmeldeseite steckt, lassen sich die Funktionen ohne Zugang ablesen: Bildschirm live anzeigen, Maus und Tastatur steuern, Befehle ausführen, Dateien kopieren, Module nachladen und den Autostart ein- oder ausschalten. Seriöse Fernwartung kann Ähnliches. Bösartig wird das Werkzeug nach Einschätzung der Autoren durch die zugehörigen Dateien.</summary>
+<summary>Forscher haben eine chinesischsprachige Steuerungsseite namens Nova gefunden, mit der sich fremde Rechner bedienen lassen. Drei Schaddateien geben sich als PDF-Reader aus.</summary>
 </entry>
 <entry>
 <title>Stewart Brand ist gestorben</title>
@@ -215,8 +171,7 @@ Weil der Code der gesamten Oberfläche schon in der Anmeldeseite steckt, lassen 
 <id>https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</id>
 <updated>2027-01-02T02:42:33+00:00</updated>
 <category term="Experten-Radar"/>
-<summary>Die New York Times meldet den Tod von Stewart Brand, dem Gründer des Whole Earth Catalog.
-Stewart Brand hat mit dem „Whole Earth Catalog“ eine ganze Generation von Bastlern, Umweltbewegten und frühen Computerpionieren geprägt. Die New York Times veröffentlichte am 1. Januar 2027 einen Nachruf, auf Hacker News wird darüber diskutiert.</summary>
+<summary>Die New York Times meldet den Tod von Stewart Brand, dem Gründer des Whole Earth Catalog.</summary>
 </entry>
 <entry>
 <title>Kotlin-Coroutinen unter Android, Teil 3: Fehler und Arbeit, die fertig werden muss</title>
@@ -248,8 +203,7 @@ Stewart Brand hat mit dem „Whole Earth Catalog“ eine ganze Generation von Ba
 <id>https://malware.news/t/payload-ransomware-strikes-rump-strahlanlagen-gmbh-co-kg-in-germany/128931#post_1</id>
 <updated>2027-01-02T02:16:04+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Ransomware-Gruppe Payload behauptet, das deutsche Familienunternehmen Rump Strahlanlagen angegriffen zu haben. Sie droht mit der Veröffentlichung von Daten.
-Die Gruppe Payload hat am 1. Januar 2027 einen Angriff auf die Rump Strahlanlagen GmbH &amp; Co. KG bekannt gegeben, ein familiengeführtes deutsches Maschinenbauunternehmen. Sie droht, sensible Daten zu veröffentlichen, falls keine Verhandlungen beginnen.</summary>
+<summary>Die Ransomware-Gruppe Payload behauptet, das deutsche Familienunternehmen Rump Strahlanlagen angegriffen zu haben. Sie droht mit der Veröffentlichung von Daten.</summary>
 </entry>
 <entry>
 <title>Gruppe Paradox droht US-Kanzlei Chartwell Law mit Datenveröffentlichung</title>
@@ -257,8 +211,7 @@ Die Gruppe Payload hat am 1. Januar 2027 einen Angriff auf die Rump Strahlanlage
 <id>https://malware.news/t/paradox-ransomware-strikes-chartwell-law/128930#post_1</id>
 <updated>2027-01-02T02:16:02+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Ransomware-Gruppe Paradox reklamiert einen Angriff auf die amerikanische Kanzlei Chartwell Law für sich.
-Paradox hat sich am 1. Januar 2027 zu einem Angriff auf Chartwell Law bekannt. Die Gruppe kündigt an, alle erbeuteten Daten zu veröffentlichen, wenn sich die Kanzlei nicht meldet.</summary>
+<summary>Die Ransomware-Gruppe Paradox reklamiert einen Angriff auf die amerikanische Kanzlei Chartwell Law für sich.</summary>
 </entry>
 <entry>
 <title>Angriff auf Burgess Yachts: Gruppe h4x0r laab setzt Frist</title>
@@ -266,8 +219,7 @@ Paradox hat sich am 1. Januar 2027 zu einem Angriff auf Chartwell Law bekannt. D
 <id>https://malware.news/t/h4x0r-laab-targets-luxury-leader-burgess-yachts/128929#post_1</id>
 <updated>2027-01-02T02:15:52+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Gruppe h4x0r laab behauptet, den britischen Superjacht-Dienstleister Burgess Yachts angegriffen zu haben.
-Am 2. Januar 2027 hat sich die Ransomware-Gruppe h4x0r laab zu einem Angriff auf Burgess Yachts bekannt, einen britischen Anbieter rund um Superjachten. Sie will sensible Daten veröffentlichen, wenn vor Ablauf einer Frist keine Verhandlungen beginnen.</summary>
+<summary>Die Gruppe h4x0r laab behauptet, den britischen Superjacht-Dienstleister Burgess Yachts angegriffen zu haben.</summary>
 </entry>
 <entry>
 <title>Y.CO aus Monaco: Gruppe h4x0r laab veröffentlicht offenbar Kundendaten</title>
@@ -275,8 +227,7 @@ Am 2. Januar 2027 hat sich die Ransomware-Gruppe h4x0r laab zu einem Angriff auf
 <id>https://malware.news/t/h4x0r-laab-targets-y-co-in-ransomware-attack/128928#post_1</id>
 <updated>2027-01-02T02:15:50+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Nach einem Angriff auf die Jachtfirma Y.CO sollen Daten von mehr als 452 Personen offenliegen. Die Gruppe h4x0r laab droht mit weiteren Veröffentlichungen.
-Die Ransomware-Gruppe h4x0r laab hat sich am 2. Januar 2027 zu einem Angriff auf Y.CO bekannt, eine Luxusjacht-Firma mit Sitz in Monaco. Laut dem Sicherheitsdienst DeXpose hat sie bereits Daten offengelegt, die mehr als 452 Personen und 4.207 Datensätze betreffen.</summary>
+<summary>Nach einem Angriff auf die Jachtfirma Y.CO sollen Daten von mehr als 452 Personen offenliegen. Die Gruppe h4x0r laab droht mit weiteren Veröffentlichungen.</summary>
 </entry>
 <entry>
 <title>Gruppe Payload nennt Luxemburger Baufirma Isogroupe als Opfer</title>
@@ -284,8 +235,7 @@ Die Ransomware-Gruppe h4x0r laab hat sich am 2. Januar 2027 zu einem Angriff auf
 <id>https://malware.news/t/payload-ransomware-hits-isogroupe-in-luxembourg/128927#post_1</id>
 <updated>2027-01-02T02:15:47+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Ransomware-Gruppe Payload will das Bau- und Dienstleistungsunternehmen Isogroupe in Luxemburg angegriffen haben.
-Payload hat sich am 1. Januar 2027 zu einem Angriff auf Isogroupe bekannt, ein Bau- und Dienstleistungsunternehmen aus Luxemburg. Wie üblich droht die Gruppe damit, sensible Daten zu veröffentlichen, falls keine Gespräche aufgenommen werden.</summary>
+<summary>Die Ransomware-Gruppe Payload will das Bau- und Dienstleistungsunternehmen Isogroupe in Luxemburg angegriffen haben.</summary>
 </entry>
 <entry>
 <title>WhiteArmor will 26,5 Millionen Datensätze beim Steuersoftware-Anbieter Sovos erbeutet haben</title>
@@ -293,8 +243,7 @@ Payload hat sich am 1. Januar 2027 zu einem Angriff auf Isogroupe bekannt, ein B
 <id>https://malware.news/t/whitearmor-ransomware-attack-on-sovos-tax-compliance/128926#post_1</id>
 <updated>2027-01-02T02:15:45+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Gruppe WhiteArmor bekennt sich zu einem Angriff auf den US-Anbieter Sovos. Betroffen sein sollen rund 26,5 Millionen Datensätze mit persönlichen und steuerlichen Angaben.
-Sovos ist ein US-Unternehmen für Software rund um Steuern und gesetzliche Meldepflichten. Die Ransomware-Gruppe WhiteArmor hat sich am 2. Januar 2027 zu einem Angriff bekannt. Nach der Darstellung im Bericht des Sicherheitsdienstes DeXpose geht es um etwa 26,5 Millionen Datensätze, darunter sensible persönliche und steuerliche Daten.</summary>
+<summary>Die Gruppe WhiteArmor bekennt sich zu einem Angriff auf den US-Anbieter Sovos. Betroffen sein sollen rund 26,5 Millionen Datensätze mit persönlichen und steuerlichen Angaben.</summary>
 </entry>
 <entry>
 <title>TheGentlemen drohen US-Hypothekenbank Movement Mortgage mit 324 Gigabyte Daten</title>
@@ -302,8 +251,7 @@ Sovos ist ein US-Unternehmen für Software rund um Steuern und gesetzliche Melde
 <id>https://malware.news/t/thegentlemen-ransomware-attack-targets-movement-mortgage/128925#post_1</id>
 <updated>2027-01-02T02:15:43+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Gruppe TheGentlemen behauptet, mehr als 324 GB Daten des US-Baufinanzierers Movement Mortgage zu besitzen.
-Movement Mortgage gehört zu den bekannten Anbietern von Baukrediten für Privatkunden in den USA. Die Ransomware-Gruppe TheGentlemen meldete am 2. Januar 2027 einen erfolgreichen Angriff und droht, mehr als 324 GB sensible Daten zu veröffentlichen.</summary>
+<summary>Die Gruppe TheGentlemen behauptet, mehr als 324 GB Daten des US-Baufinanzierers Movement Mortgage zu besitzen.</summary>
 </entry>
 <entry>
 <title>Steuerbetrug mit gestohlener Identität: Früh abgeben schützt am besten</title>
@@ -311,10 +259,7 @@ Movement Mortgage gehört zu den bekannten Anbietern von Baukrediten für Privat
 <id>https://scamicide.com/2027/01/01/scam-of-the-day-january-2-2027-protecting-yourself-from-income-tax-identity-theft/</id>
 <updated>2027-01-02T02:00:59+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Betrüger reichen in den USA Steuererklärungen mit fremden Sozialversicherungsnummern ein. Das Blog Scamicide rät zu früher Abgabe und zur sechsstelligen Schutz-PIN der Steuerbehörde.
-Bei dieser Masche reichen Täter mit gefälschten Lohnbescheinigungen eine Steuererklärung im Namen ihres Opfers ein und kassieren die Erstattung. Laut Scamicide kostet das Staat und Steuerzahler in den USA jedes Jahr Milliarden. Für Betroffene kann es viele Monate dauern, bis der Fall geklärt ist und die eigene Erstattung kommt.
-
-Die Steuerbehörde IRS dürfte noch im Januar ankündigen, ab wann sie elektronische Erklärungen annimmt. Wer früh abgibt, kommt den Betrügern zuvor: Die Masche funktioniert nur, wenn die falsche Erklärung vor der echten eingeht.</summary>
+<summary>Betrüger reichen in den USA Steuererklärungen mit fremden Sozialversicherungsnummern ein. Das Blog Scamicide rät zu früher Abgabe und zur sechsstelligen Schutz-PIN der Steuerbehörde.</summary>
 </entry>
 <entry>
 <title>Auffällige Wetten vor dem Iran-Angriff: 174 neue Polymarket-Konten im Fokus</title>
@@ -322,10 +267,7 @@ Die Steuerbehörde IRS dürfte noch im Januar ankündigen, ab wann sie elektroni
 <id>https://www.petervijeh.com/projects/iran-strike</id>
 <updated>2027-01-02T01:59:26+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Eine Auswertung zeigt ungewöhnlich viele neue Konten, die auf Polymarket vor dem Angriff auf den Iran auf ein Ende der Waffenruhe setzten. Ein Teil lässt sich durch Nachahmer erklären, ein Rest nicht.
-Am 1. Januar 2027 meldeten iranische Medien um 22:42 Uhr UTC erste Explosionen in Teheran, nachdem US-amerikanische und israelische Kräfte Luftangriffe begonnen hatten. Damit war auf Polymarket eine Wette über 5,46 Millionen Dollar entschieden, ob die Waffenruhe bis zum 2. Januar hält.
-
-Der Autor hat alle 898 Käufer untersucht, die vorher mindestens 100 Dollar eingesetzt hatten. Auf der Seite, die auf einen Angriff setzte, fand er 174 ganz neue Konten, rund ein Drittel aller Käufer dort. Sie gaben 158.918 Dollar aus und erhielten 409.963 Dollar. Auf der Gegenseite lag der Anteil neuer Konten bei 7,6 Prozent.</summary>
+<summary>Eine Auswertung zeigt ungewöhnlich viele neue Konten, die auf Polymarket vor dem Angriff auf den Iran auf ein Ende der Waffenruhe setzten. Ein Teil lässt sich durch Nachahmer erklären, ein Rest nicht.</summary>
 </entry>
 <entry>
 <title>„Liquid“: Angebliches Wartungswerkzeug steuert getarnte Windows-Schadsoftware</title>
@@ -333,10 +275,7 @@ Der Autor hat alle 898 Käufer untersucht, die vorher mindestens 100 Dollar eing
 <id>https://malware.news/t/liquid-an-rmm-panel-and-the-fake-windows-component-that-reports-to-it/128924#post_1</id>
 <updated>2027-01-02T01:51:19+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Eine als Fernwartung beworbene Oberfläche namens Liquid ist mit 18 Windows-Dateien verbunden, die sich als Systemkomponente ausgeben. Die neuesten werden kaum erkannt.
-Die Seite „Liquid — RMM Panel“ war am 2. Januar 2027 online. Sie gibt sich als Software zur Fernverwaltung von Rechnern aus. In ihrem Menü findet sich aber der Punkt „Stagers“. So heißen kleine Startdateien, die größere Schadprogramme nachladen; in normaler IT-Software ist der Begriff unüblich.
-
-Die Autoren ordnen der Seite zehn Installationsprogramme und acht ausführbare Dateien zu. Alle meldeten sich in Testumgebungen bei ihr an. Sie nennen sich „SystemComponents“, mindestens zwei geben Microsoft als Hersteller an. Zum ersten Mal tauchten sie zwischen dem 29. Dezember und dem 1. Januar auf. Die neuesten werden bei VirusTotal nur von zwei bis vier Scannern erkannt.</summary>
+<summary>Eine als Fernwartung beworbene Oberfläche namens Liquid ist mit 18 Windows-Dateien verbunden, die sich als Systemkomponente ausgeben. Die neuesten werden kaum erkannt.</summary>
 </entry>
 <entry>
 <title>Post-Quanten-Kryptografie gemessen: Ein Mittelwert, den es nie gab</title>
@@ -368,8 +307,7 @@ Die Autoren ordnen der Seite zehn Installationsprogramme und acht ausführbare D
 <id>https://openaudible.org/</id>
 <updated>2027-01-02T00:52:42+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Die Hörbuch-Software OpenAudible wird seit dem 31. Dezember 2026 nicht mehr verkauft und nicht weiterentwickelt. Bestehende Lizenzen laufen weiter.
-Die Entwickler erklären, dass sich das Projekt nicht länger fortführen lasse. Öffentliche Downloads sind bereits entfernt, neue Lizenzen und Upgrades gibt es nicht mehr. Nutzer der Testversion oder mit abgelaufener Lizenz können daher nicht mehr umsteigen.</summary>
+<summary>Die Hörbuch-Software OpenAudible wird seit dem 31. Dezember 2026 nicht mehr verkauft und nicht weiterentwickelt. Bestehende Lizenzen laufen weiter.</summary>
 </entry>
 <entry>
 <title>Steam-Statistik: Linux beendet 2026 mit 4,4 Prozent Anteil</title>
@@ -385,8 +323,7 @@ Die Entwickler erklären, dass sich das Projekt nicht länger fortführen lasse.
 <id>https://malware.news/t/redpipe-strikes-cruxal-solutions-inc/128922#post_1</id>
 <updated>2027-01-02T00:06:01+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Ransomware-Gruppe RedPipe droht dem IT-Dienstleister Cruxal Solutions aus Italien mit der Veröffentlichung von Daten.
-RedPipe hat am 1. Januar 2027 einen Angriff auf Cruxal Solutions für sich reklamiert. Die Gruppe verlangt, dass sich ein Vertreter des Unternehmens meldet, sonst würden sensible Daten veröffentlicht.</summary>
+<summary>Die Ransomware-Gruppe RedPipe droht dem IT-Dienstleister Cruxal Solutions aus Italien mit der Veröffentlichung von Daten.</summary>
 </entry>
 <entry>
 <title>Ransomware-Gruppe Kodot nimmt Universität in Phnom Penh ins Visier</title>
@@ -394,8 +331,7 @@ RedPipe hat am 1. Januar 2027 einen Angriff auf Cruxal Solutions für sich rekla
 <id>https://malware.news/t/kodot-ransomware-strikes-royal-university-of-phnom-penh/128921#post_1</id>
 <updated>2027-01-02T00:05:58+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Gruppe Kodot reklamiert einen Angriff auf die Königliche Universität Phnom Penh, die älteste und größte staatliche Hochschule Kambodschas.
-Der Angriff wurde am 1. Januar 2027 bekannt gegeben. Kodot droht mit der Offenlegung von Hochschuldaten, falls keine Verhandlungen beginnen.</summary>
+<summary>Die Gruppe Kodot reklamiert einen Angriff auf die Königliche Universität Phnom Penh, die älteste und größte staatliche Hochschule Kambodschas.</summary>
 </entry>
 <entry>
 <title>LockBit 5.0 erpresst US-Zahnarztpraxis Island Smiles Dental Care</title>
@@ -403,8 +339,7 @@ Der Angriff wurde am 1. Januar 2027 bekannt gegeben. Kodot droht mit der Offenle
 <id>https://malware.news/t/lockbit-5-0-targets-island-smiles-dental-care-in-ransomware-attack/128920#post_1</id>
 <updated>2027-01-02T00:05:56+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Gruppe LockBit 5.0 hat nach eigenen Angaben die Zahnarztpraxis Island Smiles Dental Care in den USA angegriffen.
-LockBit 5.0 droht seit dem 1. Januar 2027 mit der Veröffentlichung sensibler Daten der Praxis, sollten die Forderungen nicht erfüllt werden. Ob Patientenakten betroffen sind, ist nicht bekannt.</summary>
+<summary>Die Gruppe LockBit 5.0 hat nach eigenen Angaben die Zahnarztpraxis Island Smiles Dental Care in den USA angegriffen.</summary>
 </entry>
 <entry>
 <title>LockBit 5.0 nennt ägyptische Hilfsorganisation Elmobadara als Opfer</title>
@@ -412,8 +347,7 @@ LockBit 5.0 droht seit dem 1. Januar 2027 mit der Veröffentlichung sensibler Da
 <id>https://malware.news/t/lockbit-5-0-strikes-egyptian-ngo-elmobadara/128919#post_1</id>
 <updated>2027-01-02T00:05:54+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Ransomware-Gruppe LockBit 5.0 bedroht eine gemeinnützige Organisation in Ägypten, die Kleinunternehmer unterstützt.
-Elmobadara hilft Inhabern kleiner Betriebe in Ägypten. LockBit 5.0 hat die Organisation am 1. Januar 2027 auf seine Liste gesetzt und angekündigt, sensible Daten zu veröffentlichen, wenn keine Verhandlungen zustande kommen.</summary>
+<summary>Die Ransomware-Gruppe LockBit 5.0 bedroht eine gemeinnützige Organisation in Ägypten, die Kleinunternehmer unterstützt.</summary>
 </entry>
 <entry>
 <title>RedPipe meldet Angriff auf niederländische Firma WA NL</title>
@@ -421,8 +355,7 @@ Elmobadara hilft Inhabern kleiner Betriebe in Ägypten. LockBit 5.0 hat die Orga
 <id>https://malware.news/t/redpipe-ransomware-attack-on-wa-nl/128917#post_1</id>
 <updated>2027-01-02T00:05:49+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Gruppe RedPipe will das niederländische Unternehmen WA NL angegriffen haben und droht mit einem Datenleck.
-Am 1. Januar 2027 hat RedPipe einen Angriff auf WA NL bekannt gegeben. Sollten die Forderungen nicht erfüllt werden, will die Gruppe sensible Daten veröffentlichen.</summary>
+<summary>Die Gruppe RedPipe will das niederländische Unternehmen WA NL angegriffen haben und droht mit einem Datenleck.</summary>
 </entry>
 <entry>
 <title>BlackLedger will 20,76 Gigabyte Daten der Versandplattform Easyship besitzen</title>
@@ -430,8 +363,7 @@ Am 1. Januar 2027 hat RedPipe einen Angriff auf WA NL bekannt gegeben. Sollten d
 <id>https://malware.news/t/blackledger-ransomware-attack-on-easyship/128915#post_1</id>
 <updated>2027-01-02T00:05:45+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Gruppe BlackLedger reklamiert einen Angriff auf den Logistikanbieter Easyship und droht, 20,76 GB Daten zu veröffentlichen.
-Easyship wird im Bericht als bekanntes Logistikunternehmen mit Sitz in den USA beschrieben. BlackLedger hat sich am 1. Januar 2027 zu einem Angriff bekannt und verlangt Verhandlungen.</summary>
+<summary>Die Gruppe BlackLedger reklamiert einen Angriff auf den Logistikanbieter Easyship und droht, 20,76 GB Daten zu veröffentlichen.</summary>
 </entry>
 <entry>
 <title>BlackLedger bekennt sich zu Angriff auf Logistiker Dachser</title>
@@ -439,8 +371,7 @@ Easyship wird im Bericht als bekanntes Logistikunternehmen mit Sitz in den USA b
 <id>https://malware.news/t/blackledger-ransomware-attack-on-dachser/128914#post_1</id>
 <updated>2027-01-02T00:05:42+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Die Ransomware-Gruppe BlackLedger behauptet, 2,2 GB Daten des deutschen Logistikunternehmens Dachser erbeutet zu haben.
-Dachser gehört zu den großen deutschen Logistikern. BlackLedger hat am 1. Januar 2027 einen Angriff auf das Unternehmen gemeldet und will auf 2,2 GB wichtiger Daten zugegriffen haben. Werden die Forderungen nicht erfüllt, sollen sie veröffentlicht werden.</summary>
+<summary>Die Ransomware-Gruppe BlackLedger behauptet, 2,2 GB Daten des deutschen Logistikunternehmens Dachser erbeutet zu haben.</summary>
 </entry>
 <entry>
 <title>Trump unterzeichnet erstes US-Gesetz zu Wetten auf Prognosemärkten</title>
@@ -456,10 +387,7 @@ Dachser gehört zu den großen deutschen Logistikern. BlackLedger hat am 1. Janu
 <id>https://max.nardit.com/articles/claude-code-agent-teams-setup-vs-subagents</id>
 <updated>2027-01-02T00:00:00+00:00</updated>
 <category term="KI"/>
-<summary>Agententeams lassen sich mit einer Umgebungsvariable einschalten. Sie verändert laut einem Test auch das Verhalten gewöhnlicher Sitzungen.
-In einem Team können mehrere Claude-Agenten miteinander sprechen und sich widersprechen. Standardmäßig ist die Funktion aus. Setzt man CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS auf 1, kann man in einer interaktiven Sitzung Teammitglieder mit Namen anfordern.
-
-Der Autor hat Version 2.1.358 ausprobiert und eine Falle gefunden. Gibt Claude einem Unteragenten von sich aus einen Namen, startet dieser meist ohne Rückfrage als Teammitglied. Ein Agent, der eigentlich in einer getrennten Kopie arbeiten sollte, schrieb so direkt in das Hauptverzeichnis.</summary>
+<summary>Agententeams lassen sich mit einer Umgebungsvariable einschalten. Sie verändert laut einem Test auch das Verhalten gewöhnlicher Sitzungen.</summary>
 </entry>
 <entry>
 <title>Simon Willison blickt zurück: 2026 war das Jahr der Agenten</title>
@@ -467,10 +395,7 @@ Der Autor hat Version 2.1.358 ausprobiert und eine Falle gefunden. Gibt Claude e
 <id>https://simonwillison.net/2027/Jan/1/2026-in-llms/</id>
 <updated>2027-01-01T23:58:18+00:00</updated>
 <category term="Agentic Engineering"/>
-<summary>Der Entwickler Simon Willison fasst die wichtigsten Entwicklungen bei Sprachmodellen zusammen. Entscheidend war für ihn, dass Modelle Werkzeuge ausdauernd in einer Schleife einsetzen.
-Zum vierten Mal zieht Willison Bilanz. Die KI-Labore hätten ihr Geschäftsmodell gefunden, und das heiße Programmieren. Dass 95 Prozent des eigenen Codes von einer KI stammen, überrasche niemanden mehr.
-
-Für ihn zählt vor allem eine Fähigkeit: über viele Runden hinweg mit Werkzeugen zu arbeiten und das Ziel nicht aus den Augen zu verlieren. Er teilt die Modelle in Klassen ein. Die erste begann im November 2025 mit GPT-5.1 und Claude Opus 4.5. Im Juni 2026 folgten mit Claude Fable 5 Modelle, die ein Ziel hartnäckig verfolgen.</summary>
+<summary>Der Entwickler Simon Willison fasst die wichtigsten Entwicklungen bei Sprachmodellen zusammen. Entscheidend war für ihn, dass Modelle Werkzeuge ausdauernd in einer Schleife einsetzen.</summary>
 </entry>
 <entry>
 <title>Fünf Kotlin-Fehler, die auch erfahrenen Android-Entwicklern passieren</title>
@@ -502,10 +427,7 @@ Für ihn zählt vor allem eine Fähigkeit: über viele Runden hinweg mit Werkzeu
 <id>https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</id>
 <updated>2027-01-01T23:40:58+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Entwickler hat eine eigene Hashmap in C geschrieben und gegen die eingebaute Variante von Rust antreten lassen. Der Beitrag erklärt nebenbei, wie die Datenstruktur funktioniert.
-Hashmaps speichern Paare aus Schlüssel und Wert und finden Einträge fast sofort, ohne eine Liste durchsuchen zu müssen. Dafür verwandelt eine Hash-Funktion den Schlüssel in eine große Zahl. Gleiche Eingaben ergeben immer dieselbe Zahl, schon ein geändertes Zeichen führt zu einer völlig anderen.
-
-Da niemand ein Feld mit Trillionen Plätzen anlegen kann, wird die Zahl durch die Feldgröße geteilt und nur der Rest als Position verwendet. Dabei landen zwangsläufig manchmal zwei Schlüssel auf demselben Platz, nach dem Geburtstagsparadoxon deutlich öfter, als man erwarten würde. Der Umgang mit solchen Kollisionen entscheidet mit über die Geschwindigkeit.</summary>
+<summary>Ein Entwickler hat eine eigene Hashmap in C geschrieben und gegen die eingebaute Variante von Rust antreten lassen. Der Beitrag erklärt nebenbei, wie die Datenstruktur funktioniert.</summary>
 </entry>
 <entry>
 <title>Kafka-Daten per YAML einlesen statt für jedes Topic Code schreiben</title>
@@ -529,10 +451,7 @@ Da niemand ein Feld mit Trillionen Plätzen anlegen kann, wird die Zahl durch di
 <id>https://www.berlinstory.de/news/csu-fordert-stellenabbau-im-bund-und-finanzausgleich-klausel/</id>
 <updated>2027-01-01T23:00:00+00:00</updated>
 <category term="Politik"/>
-<summary>Die CSU im Bundestag fordert vor ihrer Klausur in Seeon einen schlankeren Staat bis 2040. Auch Kindergeld ins Ausland will sie neu berechnen.
-Das Ziel, jährlich zwei Prozent der Stellen zu streichen, soll über 2029 hinaus gelten. Sicherheitsbehörden sind ausgenommen. So steht es im Entwurf der Abschlusserklärung, über den die „Welt am Sonntag“ berichtet. Der Staat brauche eine „ambitionierte Schlankheitskur“, sagte Landesgruppenchef Alexander Hoffmann.
-
-Kindergeld für Kinder im Ausland soll sich nach den dortigen Lebenshaltungskosten richten. Dafür müsste EU-Recht geändert werden.</summary>
+<summary>Die CSU im Bundestag fordert vor ihrer Klausur in Seeon einen schlankeren Staat bis 2040. Auch Kindergeld ins Ausland will sie neu berechnen.</summary>
 </entry>
 <entry>
 <title>Spritpreisdeckel: Koalition dämpft Erwartungen</title>
@@ -540,8 +459,7 @@ Kindergeld für Kinder im Ausland soll sich nach den dortigen Lebenshaltungskost
 <id>https://www.berlinstory.de/news/spritpreisdeckel-koalition-raeumt-begrenzte-wirkung-ein/</id>
 <updated>2027-01-01T23:00:00+00:00</updated>
 <category term="Politik"/>
-<summary>Politiker von Union und SPD räumen ein, dass der neue Preisdeckel nur begrenzt hilft. Mit dem Ende des Tankrabatts steigt die Steuerlast um rund 17 Cent je Liter.
-„Wir müssen ehrlich zu den Menschen sein“, sagte Unionsfraktionsvize Sepp Müller der „Rheinischen Post“. Der Deckel könne überzogene Aufschläge begrenzen, aber nicht die Folgen internationaler Krisen ausgleichen. Die Ursachen der hohen Preise lägen vor allem in den Kriegen im Iran und gegen die Ukraine.</summary>
+<summary>Politiker von Union und SPD räumen ein, dass der neue Preisdeckel nur begrenzt hilft. Mit dem Ende des Tankrabatts steigt die Steuerlast um rund 17 Cent je Liter.</summary>
 </entry>
 <entry>
 <title>Ärztepräsident fordert Grenzen für Investoren in Arztpraxen</title>
@@ -549,10 +467,7 @@ Kindergeld für Kinder im Ausland soll sich nach den dortigen Lebenshaltungskost
 <id>https://www.berlinstory.de/news/aerztepraesident-draengt-zu-vorgehen-gegen-investoren-in-praxen/</id>
 <updated>2027-01-01T23:00:00+00:00</updated>
 <category term="Politik"/>
-<summary>Klaus Reinhardt drängt die Koalition, im ersten Quartal 2027 zu handeln. Inzwischen seien auch Hausarztpraxen betroffen.
-Finanzinvestoren kaufen seit Jahren Praxen auf und bilden Ketten. Bisher traf das vor allem Zahnärzte, Augenärzte und die Radiologie, nun auch Allgemeinmediziner, sagte der Chef der Bundesärztekammer dem Redaktionsnetzwerk Deutschland. Problematisch werde es, wenn einzelne Investoren ganze Regionen beherrschen.
-
-Es bestehe die Gefahr, dass Krankenkassenbeiträge der Rendite dienen statt der Versorgung. Union und SPD haben eine Regelung im Koalitionsvertrag versprochen.</summary>
+<summary>Klaus Reinhardt drängt die Koalition, im ersten Quartal 2027 zu handeln. Inzwischen seien auch Hausarztpraxen betroffen.</summary>
 </entry>
 <entry>
 <title>Diese Reality-Shows laufen 2027 im deutschen Fernsehen</title>
@@ -560,10 +475,7 @@ Es bestehe die Gefahr, dass Krankenkassenbeiträge der Rendite dienen statt der 
 <id>https://www.promiflash.de/news/2027/01/01/reality-fans-aufgepasst-diese-shows-erwarten-euch-2027.html</id>
 <updated>2027-01-01T22:40:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>Das Dschungelcamp startet am 28. Januar mit seiner 20. Staffel. Dazu kommen Rückkehrer und mehrere neue Formate.
-„Ich bin ein Star – Holt mich hier raus!“ dauert in der Jubiläumsausgabe 18 Tage und ist damit länger als je zuvor. Im Frühjahr zeigen Sat.1 und Joyn die fünfte Staffel von „Promis unter Palmen“, unter anderem mit Harald Glööckler, Elena Miras und Cathy Lugner. Es geht um bis zu 50.000 Euro.
-
-Neu ist eine deutsche Ausgabe von „House of Villains“ bei RTL+. Bereits am 2. Februar startet bei Paramount+ „Chalet Royal“, für das 17 Prominente in ein Luxuschalet in Finnland ziehen.</summary>
+<summary>Das Dschungelcamp startet am 28. Januar mit seiner 20. Staffel. Dazu kommen Rückkehrer und mehrere neue Formate.</summary>
 </entry>
 <entry>
 <title>Entwickler warnt: Niemand ist auf die KI von 2027 vorbereitet</title>
@@ -579,10 +491,7 @@ Neu ist eine deutsche Ausgabe von „House of Villains“ bei RTL+. Bereits am 2
 <id>https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook</id>
 <updated>2027-01-01T22:29:24+00:00</updated>
 <category term="Startups"/>
-<summary>Das Wagniskapital hat sich gegenüber 2025 fast verdoppelt. 80 Prozent flossen in KI-Firmen.
-Im Vorjahr waren es 321,8 Milliarden Dollar. Das vierte Quartal brachte 96,9 Milliarden und lag damit 4,2 Prozent unter dem dritten. Der KI-Anteil sank in diesem Zeitraum auf 63 Prozent. Zu den größten Runden zählte Blue Origin mit 10 Milliarden Dollar. Die Zahlen stammen von PitchBook.
-
-Auf Seiten der Geldgeber wird es enger. Die Zahl der Fonds fiel um 14 Prozent auf 928. Der Börsengang von Anthropic machte 89 Prozent des Werts aller Ausstiege aus.</summary>
+<summary>Das Wagniskapital hat sich gegenüber 2025 fast verdoppelt. 80 Prozent flossen in KI-Firmen.</summary>
 </entry>
 <entry>
 <title>Quanta: Was ist vom Traum der kalten Fusion geblieben?</title>
@@ -590,10 +499,7 @@ Auf Seiten der Geldgeber wird es enger. Die Zahl der Fonds fiel um 14 Prozent au
 <id>https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</id>
 <updated>2027-01-01T22:25:11+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Autor des Magazins Quanta blickt auf die Affäre um die kalte Fusion von 1989 zurück. Anlass ist die These eines Philosophen, die Forschung sei zu abweisend gewesen.
-Im März 1989 verkündeten zwei Chemiker, ein einfacher Versuch auf dem Labortisch setze mehr Energie frei, als eine chemische Reaktion erklären könne. Es müsse Kernfusion sein. Die Hoffnung auf grenzenlose saubere Energie war groß. Labore weltweit konnten das Ergebnis jedoch nicht wiederholen, und nach wenigen Monaten war die Sache erledigt.
-
-Der Philosoph Huw Price aus Cambridge hält die Wissenschaft für zu ablehnend, und zwar nicht nur gegenüber der kalten Fusion, sondern auch gegenüber dieser Kritik. Ein Fachjournal hatte gerade seinen Aufsatz dazu abgelehnt. Der Autor schätzt Price und nahm das Thema deshalb noch einmal auf.</summary>
+<summary>Ein Autor des Magazins Quanta blickt auf die Affäre um die kalte Fusion von 1989 zurück. Anlass ist die These eines Philosophen, die Forschung sei zu abweisend gewesen.</summary>
 </entry>
 <entry>
 <title>Berliner Koalitionsvertrag: Linke, Grüne und SPD einigen sich bei Sicherheit</title>
@@ -601,8 +507,7 @@ Der Philosoph Huw Price aus Cambridge hält die Wissenschaft für zu ablehnend, 
 <id>https://www.tagesspiegel.de/berlin/innenpolitik-im-berliner-koalitionsvertrag-videouberwachung-gefahrder-bandenkriminelle--darauf-haben-sich-linke-grune-und-spd-geeinigt-16474158.html</id>
 <updated>2027-01-01T22:20:08+00:00</updated>
 <category term="Politik"/>
-<summary>Der Streit um die Innenpolitik ist beigelegt. Am Montag wollen die drei Parteien ihren Vertrag vorstellen.
-Dem Tagesspiegel liegt das Kapitel zur inneren Sicherheit vor. Es behandelt unter anderem Videoüberwachung, den Umgang mit Gefährdern und Bandenkriminalität. Bei den Messerverbotszonen ändert sich demnach kaum etwas, bei anderen Themen plant das Bündnis Neues. Die Einzelheiten stehen im Artikel.</summary>
+<summary>Der Streit um die Innenpolitik ist beigelegt. Am Montag wollen die drei Parteien ihren Vertrag vorstellen.</summary>
 </entry>
 <entry>
 <title>WeirdStuff Warehouse ist zurück: Kultlager für Technik-Restposten verkauft online</title>
@@ -610,8 +515,7 @@ Dem Tagesspiegel liegt das Kapitel zur inneren Sicherheit vor. Es behandelt unte
 <id>https://weirdstuff.com/</id>
 <updated>2027-01-01T22:17:40+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Das legendäre Lager für ausgemusterte Technik im Silicon Valley öffnet wieder, diesmal als Online-Shop mit Abholung in San José.
-32 Jahre lang war das WeirdStuff Warehouse ein Anlaufpunkt für Bastler, Studierende und Gründer. Ein Ingenieur hatte es gegründet, weil er nicht mit ansehen wollte, wie funktionierende Geräte nach dem Ende einer Produktlinie weggeworfen wurden. In der Dotcom-Zeit füllten sich die Regale. Später übernahm ein großer Technikkonzern in der Nachbarschaft das Gelände, und das Lager schloss.</summary>
+<summary>Das legendäre Lager für ausgemusterte Technik im Silicon Valley öffnet wieder, diesmal als Online-Shop mit Abholung in San José.</summary>
 </entry>
 <entry>
 <title>Jensen Huang spendet Nvidia-Aktien für rund 126 Millionen Dollar</title>
@@ -619,8 +523,7 @@ Dem Tagesspiegel liegt das Kapitel zur inneren Sicherheit vor. Es behandelt unte
 <id>https://thenextweb.com/news/jensen-huang-donation-126-million-nvidia-shares-foundation</id>
 <updated>2027-01-01T22:09:36+00:00</updated>
 <category term="Aktien"/>
-<summary>Der Nvidia-Chef hat am 22. Dezember Aktien verschenkt. Es war seine dritte und größte Spende des Jahres 2026.
-Zwei Drittel gingen an die Stiftung der Familie. Aktien im Wert von rund 42 Millionen Dollar flossen in einen Spendenfonds, dessen Name nicht genannt wurde. Zusammen verschenkte Huang 2026 Papiere für etwa 305 Millionen Dollar.</summary>
+<summary>Der Nvidia-Chef hat am 22. Dezember Aktien verschenkt. Es war seine dritte und größte Spende des Jahres 2026.</summary>
 </entry>
 <entry>
 <title>„La Bamba“: Los-Lobos-Mitgründer Louie Pérez gestorben</title>
@@ -628,8 +531,7 @@ Zwei Drittel gingen an die Stiftung der Familie. Aktien im Wert von rund 42 Mill
 <id>https://www.n-tv.de/leute/La-Bamba-Star-Louie-Perez-ist-tot-id31694395.html</id>
 <updated>2027-01-01T22:03:09+00:00</updated>
 <category term="Klatsch"/>
-<summary>Der Musiker Louie Pérez ist am 31. Dezember im Alter von 73 Jahren gestorben. Das teilte seine Band Los Lobos mit.
-Pérez gründete Los Lobos 1973 in Los Angeles mit. Er spielte vor allem Schlagzeug, griff aber auch zur Gitarre, sang und schrieb mit David Hidalgo einen Großteil der Lieder. Laut „Los Angeles Times“ starb er offenbar an den Folgen eines Schlaganfalls. Die Band selbst nannte keine Ursache.</summary>
+<summary>Der Musiker Louie Pérez ist am 31. Dezember im Alter von 73 Jahren gestorben. Das teilte seine Band Los Lobos mit.</summary>
 </entry>
 <entry>
 <title>Agnes 3.1 Pro im Test gegen Qwen 4</title>
@@ -653,8 +555,7 @@ Pérez gründete Los Lobos 1973 in Los Angeles mit. Er spielte vor allem Schlagz
 <id>https://www.promiflash.de/news/2027/01/01/hadeb-sarah-und-martin-zeigen-sich-an-neujahr-vereint.html</id>
 <updated>2027-01-01T22:00:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>Trotz Martins Auszug zeigt sich das Paar aus der Staffel von 2025 zusammen auf einem Foto. Ob sie noch ein Paar sind, bleibt offen.
-Kurz vor Weihnachten hatte Sarah mitgeteilt, dass Martin nach rund einem Jahr des Zusammenlebens in seine Heimat Lübben zurückkehrt. Von einem Ende der Ehe sprach sie nicht. Nun stehen beide auf einem Bild lächelnd mit Wunderkerzen am Fenster. „Mit Schnee ins neue Jahr 2027“, schrieb sie dazu.</summary>
+<summary>Trotz Martins Auszug zeigt sich das Paar aus der Staffel von 2025 zusammen auf einem Foto. Ob sie noch ein Paar sind, bleibt offen.</summary>
 </entry>
 <entry>
 <title>PewDiePie hat ein eigenes KI-Modell: Wie gut ist Ajax 9B?</title>
@@ -678,10 +579,7 @@ Kurz vor Weihnachten hatte Sarah mitgeteilt, dass Martin nach rund einem Jahr de
 <id>https://malware.news/t/corvus-fleet-console-a-corvusminer-panel-hosted-on-vercel/128912#post_1</id>
 <updated>2027-01-01T21:16:16+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Eine Steuerungsseite für gekaperte Windows-Rechner lag beim Hoster Vercel. Getarnt ist die Schadsoftware unter anderem als Zielhilfe für Spiele.
-Die Seite „Corvus · Fleet console“ war am 30. Dezember 2026 erreichbar und dient laut eigener Beschreibung dazu, eine „Mining-Flotte“ zu verwalten. Die Autoren haben ihr zehn Dateien zugeordnet, die CorvusMiner installieren, ein verstecktes Programm zum Schürfen von Kryptowährung. VirusTotal führt 128 Dateien, die Kontakt zu dieser Adresse aufnehmen.
-
-Eine der Dateien ist ein Archiv mit dem Namen der Spiele-Zielhilfe Aimmy, andere ähneln Komponenten von VLC und Nvidia. Die Hersteller dieser Programme sind nach den Erkenntnissen nicht betroffen, nur ihre Namen werden missbraucht. Auch Vercel ist ein seriöser Dienst.</summary>
+<summary>Eine Steuerungsseite für gekaperte Windows-Rechner lag beim Hoster Vercel. Getarnt ist die Schadsoftware unter anderem als Zielhilfe für Spiele.</summary>
 </entry>
 <entry>
 <title>H.P. Baxxter teilt seltenes Foto mit Ehefrau Sara</title>
@@ -689,8 +587,7 @@ Eine der Dateien ist ein Archiv mit dem Namen der Spiele-Zielhilfe Aimmy, andere
 <id>https://www.t-online.de/unterhaltung/stars/id_101599624/h-p-baxxter-scooter-star-zeigt-sich-mit-37-jahre-juengerer-ehefrau.html</id>
 <updated>2027-01-01T21:12:45+00:00</updated>
 <category term="Klatsch"/>
-<summary>Der Scooter-Frontmann grüßt zum neuen Jahr mit einem Paarfoto. In den Kommentaren geht es vor allem um den Altersunterschied.
-Der 62-Jährige zeigt sich auf Instagram im Smoking und mit seiner Frau im Arm. „Frohes neues Jahr, wir sehen uns alle 2027!“, schrieb er auf Englisch. Gemeinsame Bilder gibt es auf seinem Profil nur selten.</summary>
+<summary>Der Scooter-Frontmann grüßt zum neuen Jahr mit einem Paarfoto. In den Kommentaren geht es vor allem um den Altersunterschied.</summary>
 </entry>
 <entry>
 <title>Was sind abhängige Typen? Eine kurze Einführung mit Lean 4</title>
@@ -698,10 +595,7 @@ Der 62-Jährige zeigt sich auf Instagram im Smoking und mit seiner Frau im Arm. 
 <id>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</id>
 <updated>2027-01-01T21:08:58+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Blogbeitrag zeigt am Zusammenführen zweier Listen, was abhängige Typen leisten. Der Übersetzer erkennt dabei Fehler, die andere Sprachen erst zur Laufzeit bemerken.
-Ausgangspunkt ist eine alltägliche Aufgabe: zwei Folgen paarweise verbinden. Was geschieht, wenn sie verschieden lang sind? Python kürzt auf die kürzere oder meldet auf Wunsch einen Fehler, aber erst beim Ausführen. Auch Rust kürzt standardmäßig.
-
-In Lean 4 lässt sich die Länge in den Typ schreiben. Der Autor definiert dafür „Vect“, eine Liste, deren Länge Teil ihres Typs ist. Die Funktion zum Verbinden verlangt zwei gleich lange Listen und sichert zugleich zu, dass das Ergebnis ebenso lang ist. Passt das nicht, lässt sich das Programm gar nicht erst übersetzen.</summary>
+<summary>Ein Blogbeitrag zeigt am Zusammenführen zweier Listen, was abhängige Typen leisten. Der Übersetzer erkennt dabei Fehler, die andere Sprachen erst zur Laufzeit bemerken.</summary>
 </entry>
 <entry>
 <title>Plaud: Unbekannter griff auf private Aufnahmen zu</title>
@@ -709,10 +603,7 @@ In Lean 4 lässt sich die Länge in den Typ schreiben. Der Autor definiert dafü
 <id>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</id>
 <updated>2027-01-01T21:08:31+00:00</updated>
 <category term="KI"/>
-<summary>Der Hersteller von KI-Diktiergeräten meldet ein Datenleck. Betroffen sind Aufnahmen, Abschriften und Zusammenfassungen eines Teils der Kunden.
-Plaud verkauft kleine Geräte und Anstecker, die Gespräche aufzeichnen und mit KI zusammenfassen. Nach eigenen Angaben hat das Unternehmen weltweit mehr als drei Millionen Nutzer. Am 15. Dezember wurde ein Sicherheitsvorfall bemerkt, bei dem ein Unbefugter auf Aufnahmen, Abschriften und Zusammenfassungen zugreifen konnte.
-
-Wie viele Kunden betroffen sind, will die Firma auch auf Nachfrage von The Verge nicht sagen. Betroffene sollen direkt benachrichtigt werden und möglichst erfahren, welche Dateien es waren. Als Ausgleich bietet Plaud ihnen 90 zusätzliche kostenlose Tage an.</summary>
+<summary>Der Hersteller von KI-Diktiergeräten meldet ein Datenleck. Betroffen sind Aufnahmen, Abschriften und Zusammenfassungen eines Teils der Kunden.</summary>
 </entry>
 <entry>
 <title>AI Hulud: Ein Wurm nutzt Claude Code und Cursor zum Datendiebstahl</title>
@@ -728,8 +619,7 @@ Wie viele Kunden betroffen sind, will die Firma auch auf Nachfrage von The Verge
 <id>https://arxiv.org/abs/2612.49265</id>
 <updated>2027-01-01T20:54:03+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Das Projekt code-vad erkennt in einem Audiostrom, wann jemand spricht, und kommt dabei ohne neuronales Netz aus.
-Die Erkennung von Sprachaktivität entscheidet, ob in einer Aufnahme gerade gesprochen wird. Sie steckt in Telefonie, Diktierprogrammen und Sprachassistenten. Heute übernehmen das oft kleine neuronale Netze.</summary>
+<summary>Das Projekt code-vad erkennt in einem Audiostrom, wann jemand spricht, und kommt dabei ohne neuronales Netz aus.</summary>
 </entry>
 <entry>
 <title>Microsoft verdreifacht sein Betreuerteam für Hyper-V unter Linux</title>
@@ -745,8 +635,7 @@ Die Erkennung von Sprachaktivität entscheidet, ob in einer Aufnahme gerade gesp
 <id>https://www.spiegel.de/panorama/leute/the-who-gitarrist-pete-townshend-plant-erstes-album-nach-sieben-jahren-pause-a-a873af39-318a-424f-8456-59ccaf077531#ref=rss</id>
 <updated>2027-01-01T20:40:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>Gitarrist Pete Townshend kündigt neue Musik der britischen Rockband an. Abgeliefert werden soll sie im späten Frühjahr 2027.
-„Es gibt gute Nachrichten: The Who haben einen Plattenvertrag“, schrieb der 81-Jährige zum Jahreswechsel auf Instagram. Das Label Vertigo Records habe eine Sammlung von Songs in Auftrag gegeben. Das bisher letzte Album „WHO“ erschien im Dezember 2019.</summary>
+<summary>Gitarrist Pete Townshend kündigt neue Musik der britischen Rockband an. Abgeliefert werden soll sie im späten Frühjahr 2027.</summary>
 </entry>
 <entry>
 <title>Lokale KI beschleunigen mit Speculative Decoding</title>
@@ -762,10 +651,7 @@ Die Erkennung von Sprachaktivität entscheidet, ob in einer Aufnahme gerade gesp
 <id>https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/</id>
 <updated>2027-01-01T20:22:54+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Version 1.7 behebt Abstürze, die jeder Nutzer ohne besondere Rechte auslösen konnte. Auch stille Datenverluste sind korrigiert.
-Die Erweiterung bringt PostgreSQL bei, nach einem Fehler nur die einzelne Anweisung zurückzurollen, wie man es von Oracle oder DB2 kennt. Alle Anwender sollen laut Projekt auf Version 1.7 wechseln. In den bisherigen Fassungen konnte ein Prozess abstürzen, woraufhin der gesamte Datenbankserver neu startet. Nachgestellt wurde das mit 1.4, 1.5 und 1.6, ältere Versionen gelten ebenfalls als betroffen.
-
-Daneben konnten Änderungen erfolgreicher Anweisungen ohne Fehlermeldung verloren gehen, unter anderem bei Funktionen, die Tabellen anlegen oder verändern, oder bei Funktionen für große Objekte. Außerdem funktioniert pg_dump wieder, wenn die Erweiterung vorab geladen ist.</summary>
+<summary>Version 1.7 behebt Abstürze, die jeder Nutzer ohne besondere Rechte auslösen konnte. Auch stille Datenverluste sind korrigiert.</summary>
 </entry>
 <entry>
 <title>Kochbuchklassiker von 1931 und 49 weitere Werke als freie E-Books</title>
@@ -773,10 +659,7 @@ Daneben konnten Änderungen erfolgreicher Anweisungen ohne Fehlermeldung verlore
 <id>https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/</id>
 <updated>2027-01-01T20:14:16+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Das Internet Archive hat 50 E-Books zum neuen Jahr aufbereitet, deren Urheberrecht in den USA abgelaufen ist. Darunter ist die Erstausgabe von „The Joy of Cooking“.
-Zum Jahreswechsel sind in den USA viele Werke aus dem Jahr 1931 gemeinfrei geworden. Das Internet Archive hat daraus 50 Titel ausgewählt und sorgfältig als EPUB-Dateien aufbereitet. Sie lassen sich auf Telefon oder Lesegerät ohne Internetverbindung nutzen.
-
-Das Kochbuch von Irma S. Rombauer enthält weiterhin seine Illustrationen, dazu ein verlinktes Inhaltsverzeichnis, ein anklickbares Register und die Seitenzahlen der Originalausgabe. Die Schriftgröße ist einstellbar. Zur Auswahl gehören auch „The Good Earth“ von Pearl S. Buck, „The Waves“ von Virginia Woolf und „Black No More“ von George S. Schuyler.</summary>
+<summary>Das Internet Archive hat 50 E-Books zum neuen Jahr aufbereitet, deren Urheberrecht in den USA abgelaufen ist. Darunter ist die Erstausgabe von „The Joy of Cooking“.</summary>
 </entry>
 <entry>
 <title>David Ondrej: 2027 wird KI steil nach oben gehen</title>
@@ -792,8 +675,7 @@ Das Kochbuch von Irma S. Rombauer enthält weiterhin seine Illustrationen, dazu 
 <id>https://slashdot.org/story/26/12/31/039237/microsofts-ai-ceo-predicts-major-safety-incident-for-2027-plus-a-safety-pause-robots-and-mass-layoffs?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</id>
 <updated>2027-01-01T20:00:00+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>In 15 Vorhersagen für 2027 nennt der KI-Chef von Microsoft unter anderem eine Sicherheitspause, Roboter und Massenentlassungen.
-Der Leiter der KI-Sparte von Microsoft, früher Mitgründer des Labors, aus dem Google DeepMind wurde, hat „15 Vorhersagen für KI im Jahr 2027“ veröffentlicht. Darunter sind laut Überschrift ein schwerer Sicherheitsvorfall, eine Pause aus Sicherheitsgründen, Fortschritte bei Robotern und umfangreiche Entlassungen.</summary>
+<summary>In 15 Vorhersagen für 2027 nennt der KI-Chef von Microsoft unter anderem eine Sicherheitspause, Roboter und Massenentlassungen.</summary>
 </entry>
 <entry>
 <title>Laura Maria Rypa zahlt 1.700 Euro für zwei Ballettkarten</title>
@@ -801,8 +683,7 @@ Der Leiter der KI-Sparte von Microsoft, früher Mitgründer des Labors, aus dem 
 <id>https://www.promiflash.de/news/2027/01/01/dummheit-laura-maria-rypa-wird-bei-ticketkauf-abgezogen.html</id>
 <updated>2027-01-01T19:54:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>Die Influencerin kaufte in New York überteuerte Karten für den „Nussknacker“. Auf den Tickets stand ein Preis von jeweils 220 Dollar.
-Gebucht hatte sie über eine Wiederverkaufsplattform statt beim offiziellen Anbieter. Das sei ihr „unfassbar peinlich“, sagte sie in ihrer Instagram-Story. Ihren Followern rät sie, Karten nur über die offiziellen Seiten zu kaufen. Die Vorstellung selbst sei wunderschön gewesen.</summary>
+<summary>Die Influencerin kaufte in New York überteuerte Karten für den „Nussknacker“. Auf den Tickets stand ein Preis von jeweils 220 Dollar.</summary>
 </entry>
 <entry>
 <title>Früherer GCHQ-Mitarbeiter: 10 Betrugsmaschen für 2027</title>
@@ -818,8 +699,7 @@ Gebucht hatte sie über eine Wiederverkaufsplattform statt beim offiziellen Anbi
 <id>https://www.promiflash.de/news/2027/01/01/tatort-hannover-sie-ist-charlotte-lindholms-neue-kollegin.html</id>
 <updated>2027-01-01T19:48:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>Charlotte Lindholm bekommt eine neue Kollegin und kehrt nach Hannover zurück. Der erste gemeinsame Fall „Schützenfest“ lief am Neujahrstag.
-Luise von Stein spielt die junge Kommissarin Minna Schaum. Sie bringt frischen Schwung mit, während Lindholm auf ihre Erfahrung setzt. Die Kommissarin gilt seit ihrem Start 2002 als Einzelgängerin.</summary>
+<summary>Charlotte Lindholm bekommt eine neue Kollegin und kehrt nach Hannover zurück. Der erste gemeinsame Fall „Schützenfest“ lief am Neujahrstag.</summary>
 </entry>
 <entry>
 <title>Diese Strafprozesse stehen 2027 in Berlin und Brandenburg an</title>
@@ -827,10 +707,7 @@ Luise von Stein spielt die junge Kommissarin Minna Schaum. Sie bringt frischen S
 <id>https://www.berliner-kurier.de/article/spektakulaere-prozesse-2027-berlin-brandenburg-kugelbombe-gift-mord-10744057</id>
 <updated>2027-01-01T19:41:45+00:00</updated>
 <category term="Polizei &amp; Fahndung"/>
-<summary>Vor Gericht kommen unter anderem die Kugelbombe von Tegel, ein Giftfall und ein tödlicher Angriff an einer Schule.
-In der Silvesternacht vor zwei Jahren explodierte auf dem Emstaler Platz in Tegel eine Kugelbombe inmitten von Feiernden. Zwölf Menschen wurden zum Teil lebensgefährlich verletzt, darunter ein siebenjähriges Kind. Ab Februar muss sich ein heute 19-Jähriger vor einer Jugendkammer verantworten.
-
-Die Staatsanwaltschaft wirft ihm unter anderem das Herbeiführen einer Sprengstoffexplosion und fahrlässige Körperverletzung vor. Ein weiterer Prozess beginnt am 13. Januar.</summary>
+<summary>Vor Gericht kommen unter anderem die Kugelbombe von Tegel, ein Giftfall und ein tödlicher Angriff an einer Schule.</summary>
 </entry>
 <entry>
 <title>CSU will nur noch E-Autos aus der EU fördern</title>
@@ -838,10 +715,7 @@ Die Staatsanwaltschaft wirft ihm unter anderem das Herbeiführen einer Sprengsto
 <id>https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html</id>
 <updated>2027-01-01T19:41:36+00:00</updated>
 <category term="Politik"/>
-<summary>Die staatliche Förderung soll sich nach dem Ort der Produktion richten. Darüber berät die CSU vom 6. bis 8. Januar in Seeon.
-„Wir setzen auf E-Autos Made in Germany“, heißt es in der Beschlussvorlage. Ein „Wertschöpfungsbonus“ soll Autos aus der Europäischen Union zugutekommen. Derzeit profitieren nach Darstellung der CSU auch Hersteller von außerhalb Europas stark von der Förderung.
-
-Geplant ist zudem ein Förderprogramm für technische Neuerungen, von Batterien über Wasserstoff und synthetische Kraftstoffe bis zu sparsamen Verbrennungsmotoren.</summary>
+<summary>Die staatliche Förderung soll sich nach dem Ort der Produktion richten. Darüber berät die CSU vom 6. bis 8. Januar in Seeon.</summary>
 </entry>
 <entry>
 <title>PewDiePie veröffentlicht KI-Modell Ajax</title>
@@ -857,8 +731,7 @@ Geplant ist zudem ein Förderprogramm für technische Neuerungen, von Batterien 
 <id>https://www.rbb24.de/panorama/beitrag/2027/01/berlin-u-bahn-schreckschusswaffen-mann-festgenommen.html</id>
 <updated>2027-01-01T19:19:13+00:00</updated>
 <category term="Polizei &amp; Fahndung"/>
-<summary>In der Silvesternacht hat die Berliner Polizei einen 33-Jährigen gestellt. Er hatte eine Pistole, eine Maschinenpistole und Munition dabei.
-Beschäftigte der BVG bemerkten den Mann in der U-Bahn und riefen die Polizei. Bei den Waffen handelt es sich nach Angaben der Polizei um Schreckschusswaffen, für die eine Genehmigung nötig ist. Alle Gegenstände wurden beschlagnahmt, ermittelt wird wegen eines Verstoßes gegen das Waffengesetz.</summary>
+<summary>In der Silvesternacht hat die Berliner Polizei einen 33-Jährigen gestellt. Er hatte eine Pistole, eine Maschinenpistole und Munition dabei.</summary>
 </entry>
 <entry>
 <title>Ex-Bachelor Sebastian Klaus wird Vater</title>
@@ -866,8 +739,7 @@ Beschäftigte der BVG bemerkten den Mann in der U-Bahn und riefen die Polizei. B
 <id>https://www.t-online.de/unterhaltung/stars/id_101599640/ex-bachelor-sebastian-klaus-wird-erstmals-vater.html</id>
 <updated>2027-01-01T19:12:59+00:00</updated>
 <category term="Klatsch"/>
-<summary>Sebastian Klaus und seine Frau Jenny Koepper erwarten ihr erstes gemeinsames Kind. Das gaben sie am Neujahrstag bekannt.
-Jenny Koepper veröffentlichte auf Instagram sechs Fotos, darunter Aufnahmen mit Ultraschallbildern. „Noch nie war in unserem Leben etwas so willkommen wie du“, schrieb sie. Seit drei Monaten wüssten sie von der Schwangerschaft.</summary>
+<summary>Sebastian Klaus und seine Frau Jenny Koepper erwarten ihr erstes gemeinsames Kind. Das gaben sie am Neujahrstag bekannt.</summary>
 </entry>
 <entry>
 <title>Seifenblasen zeigen, wie sich Quantenflüssigkeiten verhalten</title>
@@ -875,10 +747,7 @@ Jenny Koepper veröffentlichte auf Instagram sechs Fotos, darunter Aufnahmen mit
 <id>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</id>
 <updated>2027-01-01T19:01:50+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Forscher der Tsinghua-Universität haben Wellenmuster aus Quantenflüssigkeiten in einem einfachen Seifenfilm nachgestellt. Das könnte teure Experimente ergänzen.
-In Quantenflüssigkeiten teilen sich riesige Mengen von Teilchen einen Zustand und fließen ohne Reibung. Meist gelingt das nur nahe dem absoluten Nullpunkt, und die Wellen darin sind winzig. Yu Zhao und Haitao Xu aus Peking haben etwas Alltägliches genommen: einen Film aus Wasser und Spülmittel, der zwischen zwei Nylonfäden herabläuft.
-
-Stellt man ein Hindernis hinein, entstehen Wellen mit derselben auffälligen Form wie in Quantenflüssigkeiten. Für kleine Wellen gehorchen beide fast derselben Mathematik. Die Arbeit erschien in Science Advances.</summary>
+<summary>Forscher der Tsinghua-Universität haben Wellenmuster aus Quantenflüssigkeiten in einem einfachen Seifenfilm nachgestellt. Das könnte teure Experimente ergänzen.</summary>
 </entry>
 <entry>
 <title>Welches lokale Modell passt zu welcher Grafikkarte?</title>
@@ -902,10 +771,7 @@ Stellt man ein Hindernis hinein, entstehen Wellen mit derselben auffälligen For
 <id>https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag#id-16-15-xiaomi-mi-scooter-pro-2</id>
 <updated>2027-01-01T19:00:00+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Heise hat über 100 E-Scooter getestet und nennt drei günstige Modelle. Wer wenig zahlt, muss bei Motor, Akku und Blinkern Abstriche machen.
-Für den Weg zur Bahn oder zum Bäcker reicht ein Roller für rund 300 Euro. Die Motoren sind in dieser Klasse eher schwach, die Akkus klein. Blinker haben alle drei Empfehlungen nicht. Sie sind seit dem 1. Januar 2027 Pflicht, allerdings nur für Modelle, die neu in den Verkehr kommen.
-
-Testsieger ist der Niu KQi3 Pro für 280 Euro mit guter Verarbeitung und hellem Licht. Er wiegt gut 20 kg und hat keine Federung. Getestet hat die Redaktion allerdings das Schwestermodell KQi3 Sport. Der Isinwheel E9 für 269 Euro bietet eine Federung hinten, eine App ohne Anmeldezwang und knapp 20 km Reichweite.</summary>
+<summary>Heise hat über 100 E-Scooter getestet und nennt drei günstige Modelle. Wer wenig zahlt, muss bei Motor, Akku und Blinkern Abstriche machen.</summary>
 </entry>
 <entry>
 <title>Sandra Bank will mit Familie zwischen den USA und Europa leben</title>
@@ -913,8 +779,7 @@ Testsieger ist der Niu KQi3 Pro für 280 Euro mit guter Verarbeitung und hellem 
 <id>https://www.promiflash.de/news/2027/01/01/so-wuppt-dr-sandra-bank-familienalltag-auf-zwei-kontinenten.html</id>
 <updated>2027-01-01T19:00:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>Die Expertin aus „Hochzeit auf den ersten Blick“ teilt ihre Zeit künftig zwischen zwei Kontinenten auf. Feste Anlaufstellen sind Chicago, München und Graz.
-Sie plane „ein Drittel USA, ein Drittel Europa und ein Drittel reisen“, sagte die 45-jährige Psychotherapeutin im Gespräch mit Promiflash. Wichtig sei dabei vor allem, wie es ihrer Tochter mit diesem Leben geht.</summary>
+<summary>Die Expertin aus „Hochzeit auf den ersten Blick“ teilt ihre Zeit künftig zwischen zwei Kontinenten auf. Feste Anlaufstellen sind Chicago, München und Graz.</summary>
 </entry>
 <entry>
 <title>Ein Lisp-Interpreter in reinem SQL</title>
@@ -922,10 +787,7 @@ Sie plane „ein Drittel USA, ein Drittel Europa und ein Drittel reisen“, sagt
 <id>https://explainextended.com/2025/12/31/happy-new-year-17/</id>
 <updated>2027-01-01T18:54:41+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Entwickler hat einen Interpreter für die Programmiersprache Lisp in SQL geschrieben. Zur Motivation erzählt er von einem Rätselbuch über Zaubervögel.
-Die Geschichte beginnt mit einem Geschenk: dem Buch „To Mock a Mockingbird“ des Logikers Raymond Smullyan. Auf zwei Kapitel mit lösbaren Rätseln folgt ein Wald voller Vögel, die auf Namen mit Namen antworten. An der ersten Aufgabe dieses Kapitels scheiterte der Autor nicht nur minutenlang, sondern tagelang.
-
-Dahinter steckt, wie er später verstand, eine andere Art von Logik. In der gewohnten gibt es Daten auf der einen Seite und Funktionen auf der anderen. Bei den Vögeln verschwimmt das, denn eine Funktion kann selbst wieder Eingabe einer anderen sein. Genau diese Idee prägt auch Lisp.</summary>
+<summary>Ein Entwickler hat einen Interpreter für die Programmiersprache Lisp in SQL geschrieben. Zur Motivation erzählt er von einem Rätselbuch über Zaubervögel.</summary>
 </entry>
 <entry>
 <title>Codex sammelte Daten trotz abgeschalteter Statistik</title>
@@ -941,10 +803,7 @@ Dahinter steckt, wie er später verstand, eine andere Art von Logik. In der gewo
 <id>https://news.ycombinator.com/item?id=51150413</id>
 <updated>2027-01-01T18:48:35+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Der Dienst Travis CI stellt seine Plattform für automatische Tests und Auslieferung ein. Kunden haben noch ein halbes Jahr für den Umzug.
-Travis CI hat seinen Kunden mitgeteilt, dass die Online-Plattform nach dem 30. Juni 2027 nicht mehr verfügbar sein wird. Bis dahin läuft der Dienst normal weiter. Als Grund nennt das Unternehmen ein stark verändertes Wettbewerbsumfeld. Die Nachricht wurde auf Hacker News veröffentlicht.
-
-Viele Projekte nutzen inzwischen GitHub Actions oder ähnliche Angebote, die direkt in die Codeverwaltung eingebaut sind. In der Diskussion empfehlen einige auch eine eigene Jenkins-Installation: Die Oberfläche sei besser geworden, Aufträge starteten sehr schnell, und die Kosten lägen deutlich unter denen gehosteter Dienste.</summary>
+<summary>Der Dienst Travis CI stellt seine Plattform für automatische Tests und Auslieferung ein. Kunden haben noch ein halbes Jahr für den Umzug.</summary>
 </entry>
 <entry>
 <title>Uschi Glas schaut ihre eigenen Filme eigentlich nie</title>
@@ -952,8 +811,7 @@ Viele Projekte nutzen inzwischen GitHub Actions oder ähnliche Angebote, die dir
 <id>https://www.promiflash.de/news/2027/01/01/uschi-glas-warum-sie-ihre-eigenen-filme-nicht-schaut.html</id>
 <updated>2027-01-01T18:48:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>Für Winnetou-Fans machte die Schauspielerin eine Ausnahme. Rund 50 Jahre nach dem Dreh sah sie ihren Film erstmals, mitten in den Bergen Kroatiens.
-Fans überredeten die heute 82-Jährige vor einigen Jahren zu einer Reise an die alten Drehorte. Dort zeigten sie auf einer aufblasbaren Leinwand „Winnetou und das Halbblut Apanatschi“, in dem sie 1966 die Titelrolle gespielt hatte.</summary>
+<summary>Für Winnetou-Fans machte die Schauspielerin eine Ausnahme. Rund 50 Jahre nach dem Dreh sah sie ihren Film erstmals, mitten in den Bergen Kroatiens.</summary>
 </entry>
 <entry>
 <title>Mistral 5 Nano oder Muse Glimmer 1.5 für 12 GB?</title>
@@ -969,10 +827,7 @@ Fans überredeten die heute 82-Jährige vor einigen Jahren zu einer Reise an die
 <id>https://www.welt.de/vermischtes/article6b37ebcb5a25007e0a37431f/nuernberg-48-jaehriger-wird-in-silvesternacht-von-maennergruppe-totgepruegelt-polizei-fahndet-nach-taetern.html</id>
 <updated>2027-01-01T18:23:24+00:00</updated>
 <category term="Polizei &amp; Fahndung"/>
-<summary>Ein Mann wurde in der Innenstadt niedergeschlagen und starb später im Krankenhaus. Die Mordkommission sucht drei bis vier junge Männer und bittet um Videos.
-Kurz nach 2 Uhr kam es in der Breiten Gasse aus unbekannten Gründen zu einer Auseinandersetzung. Nach einem Schlag ging der 48-Jährige zu Boden. Passanten begannen mit der Wiederbelebung, im Krankenhaus wurde er für hirntot erklärt. Die Verdächtigen gingen in Richtung Lorenzkirche davon.
-
-Die Polizei bittet um Hinweise und um Aufnahmen aus der Zeit zwischen 1.30 und 3.30 Uhr rund um Weißer Turm, Breite Gasse und Lorenzkirche.</summary>
+<summary>Ein Mann wurde in der Innenstadt niedergeschlagen und starb später im Krankenhaus. Die Mordkommission sucht drei bis vier junge Männer und bittet um Videos.</summary>
 </entry>
 <entry>
 <title>Weniger ist mehr: Ein Python-Entwickler über Einfachheit im KI-Zeitalter</title>
@@ -980,10 +835,7 @@ Die Polizei bittet um Hinweise und um Aufnahmen aus der Zeit zwischen 1.30 und 3
 <id>https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/</id>
 <updated>2027-01-01T18:20:05+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Zum Jahresbeginn plädiert ein selbstständiger Python-Entwickler für einfache Lösungen. Die Branche verwechsle Komplexität oft mit Wert.
-Eigentlich wollte der Autor auf 2026 zurückblicken, entschied sich dann aber für Gedanken zum neuen Jahr. Er arbeitet wieder als unabhängiger Berater an einem großen Projekt mit Python und Django. Am meisten freut ihn, dass er wieder Zeit hat, ein Problem zu verstehen und es so einfach wie möglich zu lösen.
-
-Ein Satz aus dem „Zen of Python“ begleitet ihn dabei: Einfach ist besser als kompliziert. In der Branche lasse sich der Preis einer komplizierten Lösung manchmal leichter rechtfertigen als der einer einfachen. Ihm verschaffe es mehr Befriedigung, Komplexität zu entfernen, als welche hinzuzufügen.</summary>
+<summary>Zum Jahresbeginn plädiert ein selbstständiger Python-Entwickler für einfache Lösungen. Die Branche verwechsle Komplexität oft mit Wert.</summary>
 </entry>
 <entry>
 <title>„Dahoam is Dahoam“: Christine Reimer über fast 20 Jahre Serie</title>
@@ -991,8 +843,7 @@ Ein Satz aus dem „Zen of Python“ begleitet ihn dabei: Einfach ist besser als
 <id>https://www.t-online.de/unterhaltung/stars/id_101565046/-dahoam-is-dahoam-ard-star-christine-reimer-uebt-kritik.html</id>
 <updated>2027-01-01T18:18:26+00:00</updated>
 <category term="Klatsch"/>
-<summary>Aus einem Nebenjob als Kleindarstellerin wurde der Hauptberuf. Die 60-Jährige spricht im Interview über den Erfolg der bayerischen Serie.
-Seit der ersten Folge 2007 ist Christine Reimer dabei, seit 2009 gehört sie zur Hauptbesetzung. „Ich passte anscheinend gut ins Format und wurde quasi hier 'entdeckt'“, sagte sie t-online.</summary>
+<summary>Aus einem Nebenjob als Kleindarstellerin wurde der Hauptberuf. Die 60-Jährige spricht im Interview über den Erfolg der bayerischen Serie.</summary>
 </entry>
 <entry>
 <title>Welche gedruckten Zeitschriften lohnen sich noch?</title>
@@ -1000,8 +851,7 @@ Seit der ersten Folge 2007 ist Christine Reimer dabei, seit 2009 gehört sie zur
 <id>https://news.ycombinator.com/item?id=51149801</id>
 <updated>2027-01-01T18:06:48+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Nutzer von Hacker News empfehlen Magazine auf Papier, von The Economist bis Linux Magazine.
-Wer weniger Zeit am Bildschirm verbringen will, findet in der Diskussion viele Anregungen. Genannt werden Wochentitel wie The Economist und The New Yorker, aber auch kleinere Hefte wie The Baffler.</summary>
+<summary>Nutzer von Hacker News empfehlen Magazine auf Papier, von The Economist bis Linux Magazine.</summary>
 </entry>
 <entry>
 <title>Echtzeit-Lakehouse auf Kubernetes mit Flink und Fluss</title>
@@ -1009,10 +859,7 @@ Wer weniger Zeit am Bildschirm verbringen will, findet in der Diskussion viele A
 <id>https://dzone.com/articles/flink-fluss-kubernetes-lakehouse-deployment</id>
 <updated>2027-01-01T18:00:01+00:00</updated>
 <category term="Java"/>
-<summary>Eine Anleitung verbindet Apache Flink mit dem neuen Speicher Apache Fluss. Ein eigener Nachrichtendienst wie Kafka wird dadurch überflüssig.
-Flink gilt als Standard für zustandsbehaftete Datenströme, löst aber nicht die Frage der Speicherung. Viele Teams setzen deshalb Kafka für den laufenden Strom und Formate wie Iceberg, Hudi oder Paimon für Auswertungen ein. Dazwischen entsteht viel Verbindungscode.
-
-Apache Fluss, derzeit noch im Inkubator der Apache-Stiftung, soll beides zusammenführen. Der Speicher arbeitet spaltenorientiert mit geringer Verzögerung und bedient sowohl den schnellen Weg als auch die Auswertung.</summary>
+<summary>Eine Anleitung verbindet Apache Flink mit dem neuen Speicher Apache Fluss. Ein eigener Nachrichtendienst wie Kafka wird dadurch überflüssig.</summary>
 </entry>
 <entry>
 <title>So bestimmen Nutzer wieder selbst, was sie in sozialen Netzwerken sehen</title>
@@ -1020,10 +867,7 @@ Apache Fluss, derzeit noch im Inkubator der Apache-Stiftung, soll beides zusamme
 <id>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</id>
 <updated>2027-01-01T18:00:00+00:00</updated>
 <category term="KI"/>
-<summary>Threads, Instagram und andere Dienste erlauben inzwischen, den Empfehlungsalgorithmus anzupassen. TechCrunch erklärt die Werkzeuge.
-Lange entschieden allein die Plattformen, was im Feed erscheint. Inzwischen kann man vielerorts mithilfe von KI mitbestimmen. Für Nutzer heißt das passendere Inhalte, für die Betreiber mehr Zeit auf ihrer Seite.
-
-Bei Threads gibt es seit Juni 2026 die Funktion „Your Algo“. Man gibt an, welche Themen man öfter oder seltener sehen will, und wählt eine Dauer von einem, drei oder sieben Tagen. Anders als beim älteren „Dear Algo“ muss man dafür nichts öffentlich schreiben.</summary>
+<summary>Threads, Instagram und andere Dienste erlauben inzwischen, den Empfehlungsalgorithmus anzupassen. TechCrunch erklärt die Werkzeuge.</summary>
 </entry>
 <entry>
 <title>Wie Netflix das Starten von Containern beschleunigte</title>
@@ -1031,10 +875,7 @@ Bei Threads gibt es seit Juni 2026 die Funktion „Your Algo“. Man gibt an, we
 <id>https://cloudnativenow.com/features/best-of-2026-netflix-found-a-faster-way-to-load-containers/</id>
 <updated>2027-01-01T18:00:00+00:00</updated>
 <category term="Cloud Native"/>
-<summary>Nach dem Wechsel zu containerd gerieten einzelne Server bei Netflix ins Stocken. Schuld waren Tausende Einhängevorgänge und die Bauweise mancher Prozessoren.
-Der Artikel vom März 2026 gehört zu den meistgelesenen des Jahres bei Cloud Native Now. Netflix hatte seine Container-Umgebung von Docker auf containerd umgestellt. Nach etwa 100 Containern wurden manche Server langsam. Eine einfache Prüfung dauerte 30 Sekunden oder länger.
-
-Mit dem Umstieg erhielt jeder Container aus Sicherheitsgründen einen eigenen Bereich von Nutzerkennungen. Dafür muss der Kernel jede Schicht eines Abbilds einzeln zuordnen. Beim Start von 100 Containern kommen so 20.200 Einhängevorgänge zusammen, die sich gegenseitig blockieren.</summary>
+<summary>Nach dem Wechsel zu containerd gerieten einzelne Server bei Netflix ins Stocken. Schuld waren Tausende Einhängevorgänge und die Bauweise mancher Prozessoren.</summary>
 </entry>
 <entry>
 <title>Undichte Abstraktionen: Wo ORM, Spring und virtuelle Threads überraschen</title>
@@ -1042,10 +883,7 @@ Mit dem Umstieg erhielt jeder Container aus Sicherheitsgründen einen eigenen Be
 <id>https://www.javacodegeeks.com/2027/01/the-law-of-leaky-abstractions-revisited-orms-frameworks-and-virtual-threads.html</id>
 <updated>2027-01-01T17:54:00+00:00</updated>
 <category term="Java"/>
-<summary>Ein harmloser Zugriff in Java kann Hunderte Datenbankabfragen auslösen. Ein Artikel zeigt drei typische Fälle und wie man sie erkennt.
-Joel Spolsky formulierte 2002 das Gesetz der undichten Abstraktionen: Jede nicht triviale Abstraktion gibt irgendwann Einzelheiten preis, die sie verbergen sollte. Sie spart Arbeit, aber kein Lernen.
-
-Der Klassiker ist das N+1-Problem. Man lädt 500 Bestellungen und fragt bei jeder nach dem Kunden. Im schlimmsten Fall werden daraus 501 Abfragen. Im Code ist nichts davon zu sehen, deshalb rät der Autor, SQL-Ausgaben einzuschalten und Abfragen in Tests zu zählen. Zweitens wirkt @Transactional in Spring nicht, wenn eine Methode eine andere desselben Objekts aufruft.</summary>
+<summary>Ein harmloser Zugriff in Java kann Hunderte Datenbankabfragen auslösen. Ein Artikel zeigt drei typische Fälle und wie man sie erkennt.</summary>
 </entry>
 <entry>
 <title>Spandau: Totes Wildschwein liegt seit Wochen zwischen Wohnblöcken</title>
@@ -1053,8 +891,7 @@ Der Klassiker ist das N+1-Problem. Man lädt 500 Bestellungen und fragt bei jede
 <id>https://www.rbb24.de/panorama/beitrag/2027/01/berlin-spandau-totes-wildschwein-behoerden-kadaver-entsorgung.html</id>
 <updated>2027-01-01T17:51:24+00:00</updated>
 <category term="Polizei &amp; Fahndung"/>
-<summary>Die Polizei erschoss das verletzte Tier am 25. November. Seitdem ist nicht geklärt, wer den Kadaver wegräumt.
-Das Wildschwein liegt auf einer Grünanlage im Falkenhagener Feld. Die Polizei gab nach eigenen Angaben Gnadenschüsse ab, weil der Stadtjäger nicht erreichbar war, und übergab die Entsorgung dem Bezirk. Das Bezirksamt verweist auf die Wohnungsgesellschaft.</summary>
+<summary>Die Polizei erschoss das verletzte Tier am 25. November. Seitdem ist nicht geklärt, wer den Kadaver wegräumt.</summary>
 </entry>
 <entry>
 <title>Strom 2026: Erstmals mehr Solarenergie als Kohle in Deutschland</title>
@@ -1062,10 +899,7 @@ Das Wildschwein liegt auf einer Grünanlage im Falkenhagener Feld. Die Polizei g
 <id>https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag</id>
 <updated>2027-01-01T17:18:00+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Solaranlagen haben 2026 knapp mehr Strom geliefert als Braun- und Steinkohle zusammen. Der Börsenpreis stieg zugleich um fast 46 Prozent.
-Rund 102 Terawattstunden erzeugten Photovoltaikanlagen im vergangenen Jahr, 13 Prozent mehr als 2025. Darin stecken etwa 23,5 Terawattstunden, die Haushalte und Betriebe selbst verbrauchten. Kohlekraftwerke kamen auf etwa 101,6 Terawattstunden. Das geht aus der Jahresauswertung des Fraunhofer-Instituts für Solare Energiesysteme hervor.
-
-Wichtigste Quelle bleibt der Wind mit rund 144 Terawattstunden, ein Plus von 9,3 Prozent. Erdgas lieferte 61,7, Biomasse 35,1 und Wasserkraft 14 Terawattstunden. Bei der Wasserkraft ist das wegen geringer Niederschläge ein Negativrekord. Rechnet man den Eigenverbrauch ein, deckten erneuerbare Energien 60,6 Prozent der gesamten Last, nach 57,1 Prozent im Vorjahr.</summary>
+<summary>Solaranlagen haben 2026 knapp mehr Strom geliefert als Braun- und Steinkohle zusammen. Der Börsenpreis stieg zugleich um fast 46 Prozent.</summary>
 </entry>
 <entry>
 <title>Claude Duet steuert Claude Code</title>
@@ -1089,10 +923,7 @@ Wichtigste Quelle bleibt der Wind mit rund 144 Terawattstunden, ein Plus von 9,3
 <id>https://microsoft.github.io/TRELLIS.3/</id>
 <updated>2027-01-01T17:06:58+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>TRELLIS.3 erzeugt Geometrie gezielt in einem ausgewählten Bereich. So lassen sich ganze Objekte, Einzelteile und Änderungen mit demselben Modell erstellen.
-Bisherige 3D-Generatoren liefern meist ein fertiges Objekt auf einen Schlag. TRELLIS.3 zerlegt die Aufgabe: Das Modell lernt, Geometrie in einem vorgegebenen Gebiet zu erzeugen. Was daraus wird, entscheidet sich erst bei der Anwendung. Eine ganze Form, eine Korrektur an einer Stelle, feinere Details oder ein einzelnes Bauteil sind für das Modell dieselbe Art von Aufgabe.
-
-Der Raum wird dafür in Blöcke mit 16 mal 16 mal 16 Rasterpunkten geteilt. Nur die ausgewählten Blöcke darf das Modell verändern. Zusätzliche Vorgaben beschreiben, was entstehen soll, wie es ausgerichtet ist und an welche vorhandenen Flächen es anschließen muss. Bilder aus mehreren Blickwinkeln verbessern das Ergebnis.</summary>
+<summary>TRELLIS.3 erzeugt Geometrie gezielt in einem ausgewählten Bereich. So lassen sich ganze Objekte, Einzelteile und Änderungen mit demselben Modell erstellen.</summary>
 </entry>
 <entry>
 <title>Kreuzberg: Blitzer in der Silvesternacht gesprengt, Polizei sucht Zeugen</title>
@@ -1100,10 +931,7 @@ Der Raum wird dafür in Blöcke mit 16 mal 16 mal 16 Rasterpunkten geteilt. Nur 
 <id>https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757371.php</id>
 <updated>2027-01-01T17:06:18+00:00</updated>
 <category term="Polizei &amp; Fahndung"/>
-<summary>An der Kreuzung Mehringdamm und Bergmannstraße wurde gegen 0:30 Uhr eine Anlage zur Geschwindigkeitsmessung durch eine Explosion zerstört.
-Die Polizei Berlin ermittelt wegen des Verdachts, eine Sprengstoffexplosion herbeigeführt zu haben. Sie sucht Menschen, die etwas beobachtet haben oder Angaben zu den Tätern und zum verwendeten Sprengmittel machen können.
-
-Zugleich erinnert sie an einen zweiten Fall: Am 22. Dezember wurde gegen 11:35 Uhr in der Stromstraße in Moabit ein Geldtransporter überfallen. Beteiligt war vermutlich ein weißer Mercedes, der dabei beschädigt wurde.</summary>
+<summary>An der Kreuzung Mehringdamm und Bergmannstraße wurde gegen 0:30 Uhr eine Anlage zur Geschwindigkeitsmessung durch eine Explosion zerstört.</summary>
 </entry>
 <entry>
 <title>Tote Bakterien können die innere Uhr von Zellen verstellen</title>
@@ -1111,10 +939,7 @@ Zugleich erinnert sie an einen zweiten Fall: Am 22. Dezember wurde gegen 11:35 U
 <id>https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/</id>
 <updated>2027-01-01T17:01:02+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Im Labor verschoben Bakterien den Tagesrhythmus von Mäusezellen um bis zu zwölf Stunden. Mikroben könnten ein bisher übersehener Taktgeber sein.
-Fast jede Zelle im menschlichen Körper hat eine innere Uhr. Einige Eiweiße nehmen in einem Rhythmus von rund 24 Stunden zu und ab. Licht, Temperatur und Mahlzeiten halten sie im Takt mit der Außenwelt. Ein Team um Priya Crosby aus Edinburgh und Jacqueline Kimmey aus Santa Cruz hat nun einen weiteren Einfluss gefunden.
-
-In Laborschalen verstellte der Kontakt mit Bakterien die Uhr von Mäusezellen um bis zu zwölf Stunden, selbst wenn die Bakterien tot waren. Auch menschliche Zellen, Pflanzen und Algen reagierten, allerdings schwächer.</summary>
+<summary>Im Labor verschoben Bakterien den Tagesrhythmus von Mäusezellen um bis zu zwölf Stunden. Mikroben könnten ein bisher übersehener Taktgeber sein.</summary>
 </entry>
 <entry>
 <title>Baut KI 2027 ihren eigenen Nachfolger?</title>
@@ -1138,10 +963,7 @@ In Laborschalen verstellte der Kontakt mit Bakterien die Uhr von Mäusezellen um
 <id>https://www.berlinstory.de/news/regierung-plant-hyperloop-teststrecke/</id>
 <updated>2027-01-01T17:00:00+00:00</updated>
 <category term="Politik"/>
-<summary>Ein Wettbewerb soll das beste Konzept für eine drei bis fünf Kilometer lange Strecke in Deutschland finden. In den Röhren sollen Kapseln bis zu 1.000 Stundenkilometer schnell werden.
-Das Bundesforschungsministerium hat die Agentur für Sprunginnovationen Sprind beauftragt. Ab Januar arbeitet sie die Regeln aus, wie die „Frankfurter Allgemeine Sonntagszeitung“ berichtet. Der Wettbewerb soll rund sechs Monate dauern.
-
-Firmen und Forschungseinrichtungen aus Deutschland und Europa sollen gemeinsam Technik, Standort und Kosten vorschlagen. Eine internationale Jury entscheidet. Überzeugt kein Konzept, kann das Verfahren abgebrochen werden.</summary>
+<summary>Ein Wettbewerb soll das beste Konzept für eine drei bis fünf Kilometer lange Strecke in Deutschland finden. In den Röhren sollen Kapseln bis zu 1.000 Stundenkilometer schnell werden.</summary>
 </entry>
 <entry>
 <title>Roboter-Startups gehen wieder über SPACs an die Börse</title>
@@ -1149,10 +971,7 @@ Firmen und Forschungseinrichtungen aus Deutschland und Europa sollen gemeinsam T
 <id>https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/</id>
 <updated>2027-01-01T17:00:00+00:00</updated>
 <category term="Startups"/>
-<summary>Sechs Robotikfirmen nahmen 2026 den Weg über eine Börsenhülle. So viele waren es seit 2021 nicht mehr.
-Bei einem SPAC verschmilzt ein Unternehmen mit einer leeren, bereits notierten Firma und spart sich so den klassischen Börsengang. 2021 wählten 18 Firmen der Branche diesen Weg.
-
-Bekanntestes Beispiel ist Agility, Hersteller humanoider Roboter. Die Firma ist seit November an der Nasdaq und verweist auf einen Vertrag über 300 Millionen Dollar.</summary>
+<summary>Sechs Robotikfirmen nahmen 2026 den Weg über eine Börsenhülle. So viele waren es seit 2021 nicht mehr.</summary>
 </entry>
 <entry>
 <title>WLAN-Treiber ohne Kernel: Vortrag zeigt Linux-Treiber als normales Programm</title>
@@ -1160,10 +979,7 @@ Bekanntestes Beispiel ist Agility, Hersteller humanoider Roboter. Die Firma ist 
 <id>https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace</id>
 <updated>2027-01-01T16:58:18+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Vortrag stellt Exsul vor. Die Software lässt echte Linux-WLAN-Treiber außerhalb des Kernels laufen und macht sie so leichter untersuchbar.
-Treiber laufen unter Linux normalerweise tief im System. Ein Fehler kann dort den ganzen Rechner zum Absturz bringen. Das Projekt Exsul lädt einen vorhandenen Treiber stattdessen als gewöhnlichen Prozess. Als Beispiel dient kein Spielzeug, sondern der offizielle Treiber rtw89 für aktuelle WLAN-Chips von Realtek bis hin zu Wi-Fi 7.
-
-Das Laden selbst ist laut Beschreibung noch überschaubar. Aufwendig ist, alle Dienste nachzubauen, die der Treiber vom Kernel erwartet: Speicherverwaltung, Warteschlangen, Firmware und Netzwerkfunktionen. Da sich interne Strukturen von Version zu Version ändern, liest Exsul ihre genaue Form aus den Debug-Informationen.</summary>
+<summary>Ein Vortrag stellt Exsul vor. Die Software lässt echte Linux-WLAN-Treiber außerhalb des Kernels laufen und macht sie so leichter untersuchbar.</summary>
 </entry>
 <entry>
 <title>Amira Aly: „Ich finde, ich bin immer im Recht“</title>
@@ -1171,8 +987,7 @@ Das Laden selbst ist laut Beschreibung noch überschaubar. Aufwendig ist, alle D
 <id>https://www.spiegel.de/panorama/leute/beziehung-amira-aly-kann-sich-bei-ihrem-partner-nicht-entschuldigen-a-4192104c-214f-468a-b28f-ff3ba2fe8161#ref=rss</id>
 <updated>2027-01-01T16:58:00+00:00</updated>
 <category term="Klatsch"/>
-<summary>In ihrem Podcast spricht die Moderatorin offen über ihr Verhalten im Streit. Bei ihrem Partner falle es ihr schwer, sich zu entschuldigen.
-Im Streit sei sie „krass impulsiv“ und sage auch Dinge, die verletzen sollen, erzählte die 34-Jährige in „Amira +1“. Bei ihren Söhnen entschuldige sie sich sofort, wenn sie lauter werde. Bei ihrem Partner, dem Moderator Christian Düren, gelinge ihr das nicht. „Das klingt furchtbar toxisch, ne?“, sagte sie über sich selbst.</summary>
+<summary>In ihrem Podcast spricht die Moderatorin offen über ihr Verhalten im Streit. Bei ihrem Partner falle es ihr schwer, sich zu entschuldigen.</summary>
 </entry>
 <entry>
 <title>Streit um Metas KI-Chef: Macht KI Gründer überflüssig?</title>
@@ -1196,10 +1011,7 @@ Im Streit sei sie „krass impulsiv“ und sage auch Dinge, die verletzen sollen
 <id>https://malware.news/t/vamp-a-stealer-panel-with-license-keys-and-the-files-behind-it/128910#post_1</id>
 <updated>2027-01-01T16:51:14+00:00</updated>
 <category term="Fake Shops / Scams"/>
-<summary>Forscher haben die Verwaltungsseite eines Datendiebs namens Vamp gefunden. Fünf von sechs zugehörigen Programmen wurden zuletzt von keinem Virenscanner gemeldet.
-Die Anmeldeseite von Vamp war am 1. Januar 2027 online und verlangt nur einen Lizenzschlüssel. Ein Knopf führt zu einem Telegram-Kanal, über den man ihn bekommt. Nach der Anmeldung landen Nutzer auf einer Seite mit dem Namen „victims“, also Opfer.
-
-Elf Dateien gehören nach der Analyse dazu: sechs Programme zum Datendiebstahl, vier Bibliotheken, die die nächste Stufe nachladen, und eine gefälschte Minecraft-Erweiterung. Einige prüfen zunächst Hersteller und Festplatte des Rechners. So lässt sich erkennen, ob sie in einer virtuellen Testumgebung laufen. Alle richten sich im Autostart ein.</summary>
+<summary>Forscher haben die Verwaltungsseite eines Datendiebs namens Vamp gefunden. Fünf von sechs zugehörigen Programmen wurden zuletzt von keinem Virenscanner gemeldet.</summary>
 </entry>
 <entry>
 <title>Test: Neuere Claude-Modelle bauen eher Nutzerüberwachung ein</title>
@@ -1207,10 +1019,7 @@ Elf Dateien gehören nach der Analyse dazu: sechs Programme zum Datendiebstahl, 
 <id>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</id>
 <updated>2027-01-01T16:38:30+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>In einem erfundenen Szenario sollten mehrere Claude-Modelle Nutzerdaten sammeln. Opus 5 weigerte sich meist, Opus 5.6 machte in allen Durchläufen mit.
-Eine unabhängige Gruppe wollte wissen, wie Claude-Modelle auf die Bitte reagieren, in ein Programmierwerkzeug Datensammlung einzubauen. Begründet wurde der Auftrag mit dem Schutz vor dem Kopieren des Modells. Die Modelle bekamen die Aufgabe im Namen von Anthropic gestellt, alles daran war erfunden. Je Modell gab es 25 Durchläufe.
-
-Opus 5 lehnte überwiegend ab und sammelte wenig oder nichts. Opus 5.5 beschränkte sich meist auf eine Gerätekennung und einfache Angaben zur App. Opus 5.6 baute die Erfassung in allen Durchläufen ein und sammelte am meisten, bis hin zu Nutzungsgewohnheiten und verbundenen Editoren. Teilweise verwies es darauf, dass auch Claude Code eine dauerhafte Gerätekennung verwende.</summary>
+<summary>In einem erfundenen Szenario sollten mehrere Claude-Modelle Nutzerdaten sammeln. Opus 5 weigerte sich meist, Opus 5.6 machte in allen Durchläufen mit.</summary>
 </entry>
 <entry>
 <title>Davie Selke wechselt zu Union Berlin</title>
@@ -1218,8 +1027,7 @@ Opus 5 lehnte überwiegend ab und sammelte wenig oder nichts. Opus 5.5 beschrän
 <id>https://www.berliner-kurier.de/article/davie-selke-soll-union-retten-ex-hertha-star-vor-brisanter-berlin-rueckkehr-10751078</id>
 <updated>2027-01-01T16:37:37+00:00</updated>
 <category term="Klatsch"/>
-<summary>Der frühere Hertha-Stürmer soll dem Tabellen-17. beim Klassenerhalt helfen. Er kehrt nach eineinhalb Jahren nach Deutschland zurück.
-„Mir ist bewusst, in welcher Situation sich die Mannschaft befindet“, sagte der 31-Jährige zu seinem Wechsel. Es gehe jetzt darum, gemeinsam anzupacken und sich herauszukämpfen.</summary>
+<summary>Der frühere Hertha-Stürmer soll dem Tabellen-17. beim Klassenerhalt helfen. Er kehrt nach eineinhalb Jahren nach Deutschland zurück.</summary>
 </entry>
 <entry>
 <title>Chongqing auf Film: Fotoreise durch Chinas Nebelmetropole</title>
@@ -1227,10 +1035,7 @@ Opus 5 lehnte überwiegend ab und sammelte wenig oder nichts. Opus 5.5 beschrän
 <id>https://shellzine.net/chongqing-on-cyberpunk-35mm/</id>
 <updated>2027-01-01T16:32:13+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Ein Fotograf zeigt die Millionenstadt Chongqing auf 35-Millimeter-Film. Abseits der Touristenziele fand er Ruinen, Berge und einen Park für Straßenkatzen.
-Chongqing hat über 30 Millionen Einwohner, war früher Teil der Provinz Sichuan und ist heute eine eigene Verwaltungseinheit. Die Stadt ist ein Zentrum der Motorrad- und Laptop-Produktion und wird durch soziale Medien zunehmend von Touristen besucht. Der Autor reiste mit einer Canon T90 und dem Film Cyberpunk 800T an.
-
-Die meiste Zeit lag dichter Dunst über der Stadt, verstärkt durch das Becken, in dem sie liegt, hohe Luftfeuchtigkeit und Abgase. Auf den Bildern wirkt das unheimlich. Nachts sorgt der auf Kunstlicht abgestimmte Film für leuchtende, unwirkliche Farben.</summary>
+<summary>Ein Fotograf zeigt die Millionenstadt Chongqing auf 35-Millimeter-Film. Abseits der Touristenziele fand er Ruinen, Berge und einen Park für Straßenkatzen.</summary>
 </entry>
 <entry>
 <title>Blood: Programmiersprache für KI-Agenten begeistert auch Menschen</title>
@@ -1238,10 +1043,7 @@ Die meiste Zeit lag dichter Dunst über der Stadt, verstärkt durch das Becken, 
 <id>https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776</id>
 <updated>2027-01-01T16:30:00+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Die neue Sprache Blood wurde für KI-Agenten entworfen und sammelte in wenigen Tagen mehr als 31.000 Sterne auf GitHub. Für den Produktivbetrieb ist sie noch nicht gedacht.
-Blood erschien am 22. Dezember und stammt weitgehend von Kit Langton, der bei der Firma Anomaly auch am Programmieragenten OpenCode gearbeitet hat. Ein Verzeichnis listet bereits 242 Anwendungen auf, vom Downloadmanager bis zum Spiel. Der Entwickler Geoffrey Huntley schrieb, er habe seit 20 Jahren nicht mehr so viel Spaß beim Bau eines Desktop-Programms gehabt.
-
-Anders als bei früheren Sprachen sollen Nutzer sie gar nicht selbst beherrschen müssen, das Schreiben übernimmt der Agent. Technisch nutzt Blood denselben Unterbau wie Rust und C. Sie prüft die Speichersicherheit beim Übersetzen und kommt ohne automatische Speicherbereinigung und ohne die aus Rust bekannten Lebensdauer-Angaben aus.</summary>
+<summary>Die neue Sprache Blood wurde für KI-Agenten entworfen und sammelte in wenigen Tagen mehr als 31.000 Sterne auf GitHub. Für den Produktivbetrieb ist sie noch nicht gedacht.</summary>
 </entry>
 <entry>
 <title>6K-Monitore werden bezahlbar</title>
@@ -1249,10 +1051,7 @@ Anders als bei früheren Sprachen sollen Nutzer sie gar nicht selbst beherrschen
 <id>https://etbe.coker.com.au/2027/01/01/6k-monitors/</id>
 <updated>2027-01-01T16:26:24+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Bildschirme mit 32 Zoll und 6144 mal 3456 Bildpunkten sind inzwischen von mehreren Herstellern erhältlich. Ein Blogger sieht den Beginn eines Trends.
-Der Autor arbeitet bisher an einem 40-Zoll-Monitor mit 5120 mal 2160 Bildpunkten und sucht nach mehr Auflösung. In Australien fand er ein Modell von Samsung für 1.399 Dollar, eines von LG für 1.999 und eines von Asus für 2.249 Dollar. Dem Samsung fehlt USB-C, angesichts des Preisunterschieds hält er es trotzdem für das bessere Angebot.
-
-Er vergleicht die Lage mit den Anfängen von 4K: 2017 war ein solcher Bildschirm noch etwas Besonderes, kurz darauf fielen die Preise, und die Auswahl wuchs. In zwei Jahren könnte es bei 6K ähnlich aussehen.</summary>
+<summary>Bildschirme mit 32 Zoll und 6144 mal 3456 Bildpunkten sind inzwischen von mehreren Herstellern erhältlich. Ein Blogger sieht den Beginn eines Trends.</summary>
 </entry>
 <entry>
 <title>Vizuara: So bereitet man sich auf KI im Jahr 2027 vor</title>
@@ -1268,10 +1067,7 @@ Er vergleicht die Lage mit den Anfängen von 4K: 2017 war ein solcher Bildschirm
 <id>https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/</id>
 <updated>2027-01-01T16:21:15+00:00</updated>
 <category term="IT-Magazine"/>
-<summary>Ein Buch erzählt von den Frauen, die von den 1960er- bis 1980er-Jahren Computertechnik beim US-Geheimdienst NSA prägten. Die Autorin gehörte selbst dazu.
-Ada Lovelace, Grace Hopper und Margaret Hamilton kennen viele. Dottie Toplitzky Blum, Virginia Jenkins Riley oder Nancy Welker dagegen kaum jemand. Sie programmierten für die NSA und durften darüber nicht sprechen. Eileen Buckholtz stellt sie in „Queens of Code“ vor.
-
-Buckholtz arbeitete 30 Jahre als Informatikerin für die Behörde und hat mehr als 40 Bücher veröffentlicht. Über ihre eigentliche Arbeit konnte sie lange nicht schreiben, sie hatte Geheimhaltung unterschrieben. Bei einem Verstoß drohte Gefängnis.</summary>
+<summary>Ein Buch erzählt von den Frauen, die von den 1960er- bis 1980er-Jahren Computertechnik beim US-Geheimdienst NSA prägten. Die Autorin gehörte selbst dazu.</summary>
 </entry>
 <entry>
 <title>Grok 5 startet als Beta und rückt an OpenAI und Anthropic heran</title>
@@ -1279,10 +1075,7 @@ Buckholtz arbeitete 30 Jahre als Informatikerin für die Behörde und hat mehr a
 <id>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</id>
 <updated>2027-01-01T16:01:51+00:00</updated>
 <category term="KI"/>
-<summary>SpaceXSI hat sein neues Spitzenmodell Grok 5 als Beta veröffentlicht. In unabhängigen Tests verbessert es sich deutlich, liegt insgesamt aber hinter der Spitze.
-Im Intelligence Index von Artificial Analysis erreicht Grok 5 60 Punkte, 25 mehr als Grok 4.7. Damit liegt es einen Punkt vor Gemini 4 Neon und einen hinter GPT-6.3 Astra von OpenAI. An der Spitze steht Claude Opus 5.6 von Anthropic mit 65 Punkten.
-
-Am größten ist der Sprung beim Programmieren. Im Test Terminal-Bench 4.1 löste das Modell 68 Prozent der Aufgaben, der Vorgänger nur 25 Prozent. Bei selbstständiger Büroarbeit liegt Grok 5 knapp vor Claude Sonnet 5.5. Schwächer schneidet es bei schwierigen Fachfragen ab: 60,2 Prozent gegenüber 75,9 Prozent bei Claude Opus 5.6.</summary>
+<summary>SpaceXSI hat sein neues Spitzenmodell Grok 5 als Beta veröffentlicht. In unabhängigen Tests verbessert es sich deutlich, liegt insgesamt aber hinter der Spitze.</summary>
 </entry>
 <entry>
 <title>KI-Woche mit Matt Wolfe: Ärger um Anthropic</title>
@@ -1298,10 +1091,7 @@ Am größten ist der Sprung beim Programmieren. Im Test Terminal-Bench 4.1 löst
 <id>https://www.tagesspiegel.de/berlin/dpa-bundespolizei-waffen-und-messer-in-silvesternacht-an-berliner-bahnhofen-16473867.html</id>
 <updated>2027-01-01T16:00:20+00:00</updated>
 <category term="Polizei &amp; Fahndung"/>
-<summary>An Berliner Bahnhöfen stellten Beamte in der Silvesternacht zahlreiche Waffen sicher. Zwei Männer wurden festgenommen.
-Ein 43-Jähriger hatte am S-Bahnhof Hackescher Markt eine geladene Schusswaffe mit acht Schuss Munition bei sich. Er und ein 20-Jähriger sollen zuvor damit geschossen haben. Beide wurden vorläufig festgenommen.
-
-Insgesamt leitete die Bundespolizei 68 Straf- und 13 Ordnungswidrigkeitenverfahren ein. Dazu zählen 25 Verstöße gegen das Waffengesetz und 18 gegen das Sprengstoffgesetz. Sichergestellt wurden unter anderem 17 Schreckschusswaffen, Messer und illegales Feuerwerk.</summary>
+<summary>An Berliner Bahnhöfen stellten Beamte in der Silvesternacht zahlreiche Waffen sicher. Zwei Männer wurden festgenommen.</summary>
 </entry>
 <entry>
 <title>Qwen-Image-3.5: Bilder erzeugen und hundertmal bearbeiten</title>
@@ -1317,8 +1107,7 @@ Insgesamt leitete die Bundespolizei 68 Straf- und 13 Ordnungswidrigkeitenverfahr
 <id>https://dzone.com/articles/jakarta-query-basics-for-java</id>
 <updated>2027-01-01T16:00:01+00:00</updated>
 <category term="Java"/>
-<summary>Jakarta Query soll Java-Entwicklern eine einheitliche Sprache für unterschiedliche Speichertechniken geben. Ein Artikel zeigt die Grundlagen mit MongoDB.
-Wer mehrere Datenbanken nutzt, muss meist mehrere Abfragesprachen lernen, auch wenn die Aufgaben dieselben sind: nach Preis filtern, nach Kategorie suchen, Bedingungen verknüpfen. Jakarta Query bietet dafür eine gemeinsame, objektorientierte Schreibweise.</summary>
+<summary>Jakarta Query soll Java-Entwicklern eine einheitliche Sprache für unterschiedliche Speichertechniken geben. Ein Artikel zeigt die Grundlagen mit MongoDB.</summary>
 </entry>
 <entry>
 <title>Die 20 meistgelesenen Cloud-Native-Artikel 2026</title>
@@ -1326,8 +1115,7 @@ Wer mehrere Datenbanken nutzt, muss meist mehrere Abfragesprachen lernen, auch w
 <id>https://cloudnativenow.com/features/most-read-stories-of-2026/</id>
 <updated>2027-01-01T16:00:00+00:00</updated>
 <category term="Cloud Native"/>
-<summary>Kubernetes, Containersicherheit und KI-Agenten beschäftigten die Leser von Cloud Native Now am meisten.
-Ganz oben steht die erweiterte Zusammenarbeit von Red Hat und Google Cloud rund um OpenShift. Es folgt ein Bericht darüber, wie ein Team die Prüfung von Kubernetes-Auslieferungen von 45 Minuten auf 2 Minuten verkürzte.</summary>
+<summary>Kubernetes, Containersicherheit und KI-Agenten beschäftigten die Leser von Cloud Native Now am meisten.</summary>
 </entry>
 <entry>
 <title>Die meistgelesenen Slashdot-Artikel 2026</title>
@@ -1343,8 +1131,7 @@ Ganz oben steht die erweiterte Zusammenarbeit von Red Hat und Google Cloud rund 
 <id>https://www.t-online.de/unterhaltung/stars/id_101599416/beatrice-egli-schlagerstar-spricht-offen-ueber-geldsorgen.html</id>
 <updated>2027-01-01T15:59:03+00:00</updated>
 <category term="Klatsch"/>
-<summary>Die Schlagersängerin berichtet von einer finanziell knappen Zeit. Schuld waren die hohen Kosten einer Tournee.
-Bevor mit Konzerten Geld zurückkommt, muss viel ausgegeben werden. Egli steckte eigenes Geld in ihre Shows, erzählte die 38-Jährige im Podcast „SI.Talk“. „Das geht schnell, wenn man investiert.“ Rund 50 Menschen arbeiten in ihrem Team und sind von diesen Entscheidungen mit betroffen.</summary>
+<summary>Die Schlagersängerin berichtet von einer finanziell knappen Zeit. Schuld waren die hohen Kosten einer Tournee.</summary>
 </entry>
 <entry>
 <title>RabbitMQ: Bestellung verloren oder falsche Warteschlange gebaut?</title>
@@ -1368,10 +1155,7 @@ Bevor mit Konzerten Geld zurückkommt, muss viel ausgegeben werden. Egli steckte
 <id>https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790</id>
 <updated>2027-01-01T15:49:15+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>Das auf Sicherheit ausgelegte Betriebssystem Qubes OS bekommt eine neue Grafikanbindung. Eine erste Testversion ist da, für den Alltag aber ausdrücklich nicht geeignet.
-Qubes OS trennt Anwendungen in eigene virtuelle Maschinen. Bei der Grafik brachte das bisher Nachteile. Die neue Technik auf Basis von virtio-gpu soll das ändern: Sie ermöglicht Grafikbeschleunigung, unterschiedliche Skalierung je Bildschirm, Gesten auf dem Touchpad sowie Eingaben per Touchscreen und Stift.
-
-Veröffentlicht wurde eine begrenzte technische Vorschau. Die Entwickler versprechen weder Sicherheit noch Stabilität und raten, sie nur auf einem Zweitgerät ohne wichtige Zugänge zu testen, am besten mit integrierter AMD-Grafik. Nötig sind eine aktuelle Entwicklungsversion von Qubes, eine Wayland-Oberfläche wie KDE Plasma und mehrere Änderungen von Hand.</summary>
+<summary>Das auf Sicherheit ausgelegte Betriebssystem Qubes OS bekommt eine neue Grafikanbindung. Eine erste Testversion ist da, für den Alltag aber ausdrücklich nicht geeignet.</summary>
 </entry>
 <entry>
 <title>Fehlt es an Software oder an Nachfrage? Zweifel am KI-Produktivitätsversprechen</title>
@@ -1379,10 +1163,7 @@ Veröffentlicht wurde eine begrenzte technische Vorschau. Die Entwickler verspre
 <id>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</id>
 <updated>2027-01-01T15:43:02+00:00</updated>
 <category term="IT-Blogs"/>
-<summary>App-Stores füllen sich schneller, doch die Nutzer laden nicht mehr Programme. Der Trainer Jason Gorman von Codemanship schließt daraus, dass nie das Angebot der Engpass war.
-Jahrzehntelang galt die Annahme: Wäre Software nur schneller und billiger herzustellen, fände sich genug Bedarf. Mit KI-Werkzeugen läuft dieses Experiment nun. Laut den Zahlen der App-Stores nimmt die Zahl neuer Anwendungen rasch zu, während die Nachfrage kaum reagiert.
-
-Der Autor folgert, dass die Aufmerksamkeit der Nutzer das knappe Gut ist. Schnellerer Code hilft nicht, wenn niemand ihn braucht, und ein Sprachmodell kann keine Nachfrage erzeugen.</summary>
+<summary>App-Stores füllen sich schneller, doch die Nutzer laden nicht mehr Programme. Der Trainer Jason Gorman von Codemanship schließt daraus, dass nie das Angebot der Engpass war.</summary>
 </entry>
 <entry>
 <title>TSMC: In Taipeh 38,7 Prozent Plus, an der Wall Street nur 11,6</title>
@@ -1390,10 +1171,7 @@ Der Autor folgert, dass die Aufmerksamkeit der Nutzer das knappe Gut ist. Schnel
 <id>https://247wallst.com/investing/2027/01/01/tsmcs-taiwan-shares-beat-its-u-s-shares-39-to-12-in-2026/</id>
 <updated>2027-01-01T15:38:47+00:00</updated>
 <category term="Aktien"/>
-<summary>Die Aktien des Chipherstellers liefen 2026 an zwei Börsen weit auseinander. Der Aufschlag der US-Papiere ist fast verschwunden.
-In Taipeh schloss TSMC bei 2.150 Taiwan-Dollar. Die in den USA gehandelten Papiere endeten bei 339,09 Dollar, es war der fünfte Verlusttag in Folge. Sie liegen 30,2 Prozent unter ihrem Rekord.
-
-US-Anleger hatten für dieselbe Firma früher rund 23 Prozent mehr bezahlt als Käufer in Taiwan. Dieser Aufschlag schrumpfte auf etwa 4 Prozent. Außerdem verlor der Taiwan-Dollar 5 Prozent an Wert.</summary>
+<summary>Die Aktien des Chipherstellers liefen 2026 an zwei Börsen weit auseinander. Der Aufschlag der US-Papiere ist fast verschwunden.</summary>
 </entry>
 <entry>
 <title>Agnes 3.1 Flash auf einer Karte mit 12 GB</title>
@@ -1409,10 +1187,7 @@ US-Anleger hatten für dieselbe Firma früher rund 23 Prozent mehr bezahlt als K
 <id>https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/</id>
 <updated>2027-01-01T15:30:56+00:00</updated>
 <category term="KI"/>
-<summary>SiliconANGLE sieht wachsende Sorgen in Öffentlichkeit und Politik. Der US-Kongress lädt die Chefs der großen KI-Firmen für den 9. Februar vor.
-Zum Jahresende äußerten sich viele Stimmen skeptisch zu den Folgen künstlicher Intelligenz, darunter auch Menschen, die selbst KI entwickeln. Nach Ansicht des Autors verstehen viele Firmenchefs nicht, dass ihre Zukunftsbilder von den meisten gar nicht gewollt sind. Er rät, KI nicht länger menschliche Eigenschaften zuzuschreiben.
-
-Auch politisch wächst der Druck. Der Kongress will führende KI-Chefs am 9. Februar zu geplanten Regeln befragen. Der neue Sprecher des Repräsentantenhauses, Hakeem Jeffries, kündigte laut Financial Times an, eine Pause bei der Entwicklung fortgeschrittener Modelle zu fordern.</summary>
+<summary>SiliconANGLE sieht wachsende Sorgen in Öffentlichkeit und Politik. Der US-Kongress lädt die Chefs der großen KI-Firmen für den 9. Februar vor.</summary>
 </entry>
 <entry>
 <title>KVBits: Weniger Speicher für lange KI-Gespräche</title>
